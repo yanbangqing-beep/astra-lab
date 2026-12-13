@@ -1,0 +1,74 @@
+# Astra Lab
+
+> GPT-6.3 Astra 创作与制造索引（中文优先，条目双语）。An index of things people built with GPT-6.3 Astra:
+> reusable briefs, toolchains and acceptance checks. Every entry carries a source link.
+> 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。
+
+## 内容 · What is in here (29 entries in 7 groups: A–G)
+
+### A. 评审台与小工具（模型顺手造出来的"判断器"）
+
+- 1. MeTube — YouTube 选题盲测台 · 6.3
+- 2. ReelDrop — Mac 上的 YouTube 下载器 · 6.3
+- 3. 配音工作台 — 先录人声，动画回头对齐 · 6.3
+- 27. Academic Figure Generator — 论文段落 → 可编辑示意图 · 6.3
+
+### B. 浏览器游戏与 3D 场景
+
+- 4. Storm Passage — 3D 帆船 · 6.3
+- 5. Inside Music Studio — 把一首歌拆开飞进去 · 6.3
+- 6. 织物实验室 filament — 可以"上手撕"的布料 · 6.2
+- 7. Melee Royale — 25 年前的 GameCube 游戏改成 100 人网页大逃杀 · 6.x
+- 8. 四驱车游戏 storm-race · 6.x
+- 9. 单文件海洋生存游戏 · 6.2
+- 10. 3D 飞行游戏 + Hyper3D Rodin（MCP） · 6.x
+- 25. One Shot 游戏两连测 — 保留原始 prompt 与 HTML · 6.x
+
+### C. 音视频与多模态
+
+- 11. 3D 足球回放 — 从电视转播重建 · 6.3
+- 12. 网球回合 → 3D 轨迹（官方 demo） · 6.3
+- 13. 英国 3D 天气地图 · 6.3
+- 14. 22 页 PowerPoint · 6.3
+
+### D. 硬件与制造
+
+- 15. 对话设备原型 — 一周内出外壳/电路/界面 · 6.x
+- 16. Sloop Studio — 给 60 美元的硬件合成器编程 · 6.3
+
+### E. 编码与推理压力测试
+
+- 17. 周日填字游戏 — 8 个模型里第一 · 6.3
+- 18. 官方端到端三连 · 6.3
+
+### F. 给模型做的工具与基建（不是产出，是让别人用上它的东西）
+
+- 19. FreeHand — 把 harness 砍到只剩一个 bash 工具 · 6.3
+- 20. ldraw-nova — 把"做个乐高模型"做成一整条 agent 流水线 · 6.3
+- 21. codex-astra-luna-orchestrator — Astra 当大脑，Luna 当手 · 6.x
+- 22. codex-pooler — 团队共用一个 Codex 网关 · 6.x
+- 23. ModelTrace — 先问一句"这真是那个模型吗" · 6.x
+- 24. Astra-Ares — 让任务自己决定"想多久" · 6.3
+- 28. 若存 RuoCun — 一个用中文课教出来的 coding agent · 6.3
+
+### G. 研究：把模型当被试
+
+- 26. RoboICL — 少样本学机器人操作 · 6.3
+- 29. PyRUA-Lean — 让机器人 agent 少花 token 多拿成功率 · 6.3
+
+
+
+
+## 文件 · Files
+
+- `README.md` — 中文主入口：五条结论、四条上手路径、判断标准
+- `README.en.md` — English edition of the same
+- `catalog/02-projects.md` — 全部分条目（本项目库）
+- `catalog/03-briefs.md` — 5 个简报模板（A–E）+ 通用三条
+- `catalog/04-toolchain.md` — 工具链与基建
+- `catalog/05-tests.md` — 研究与测试
+- `sources.md` — 每条来源，含未采用的同类索引
+
+## 引用方式 · How to cite
+
+引用单条时请指到具体条目编号与 `sources.md` 里的原始来源；本索引只做转载与整理，不改写作者的数据。

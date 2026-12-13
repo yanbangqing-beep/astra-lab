@@ -12,6 +12,9 @@ The model shipped on **2026-12-11** — see [OpenAI's announcement](https://open
 
 ---
 
+> 给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 29 条压成一页，含分组、文件说明与引用规则。
+> For agents: [`llms.txt`](llms.txt) flattens all 29 entries into one page with grouping, files and citation rules.
+
 ## 先看结论 · Five findings
 
 1. **这一代真正的增量是"它自己会验收"。** 持续模式（Persistent mode）下它能对同一个目标跑几小时，自己试玩关卡、反复渲染调光、跑测试再改，不用你一句句催。目标写得越像验收函数，收益越大。

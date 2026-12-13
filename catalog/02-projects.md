@@ -1,6 +1,6 @@
 # 02 · 项目库
 
-18 个案例，按"产出形态"分组。每条都给：做了什么、用了什么、链接、来源。
+23 条：18 个案例 + 5 个"给模型做的工具与基建"，按"产出形态"分组。每条都给：做了什么、用了什么、链接、来源。
 标 **6.3** 的是这一代；标 **6.x** 的是前代 Astra（6 / 6.2），放进来是因为方法仍然照搬得动。
 
 ---
@@ -172,10 +172,62 @@ Blender 做资产与模拟 → Three.js → 打包成**一个自包含 HTML**。
 
 ---
 
-## 从这 18 个里能抽出的规律
+## F. 给模型做的工具与基建（不是产出，是让别人用上它的东西）
+
+前 18 条都是"拿模型做了什么"。这一组反过来：别人做的东西**让 Astra 更好用**——换壳、编排、接线、验真。
+星数与日期取 2026-12-13，全部以仓库自身为准，不引二手转述。
+
+### 19. FreeHand — 把 harness 砍到只剩一个 bash 工具 · 6.3
+
+微软的 agent harness，立场写得很直白：预设流程对弱模型有用、对前沿模型是负担。它只留一个 bash 工具、约 200 词提示、上下文交给模型自己管，另配一个看上下文/成本/时间的表。
+
+作者在五个基准上同时跑 GPT-6-astra 与 Claude Opus 5.5 做对照：平均分 **63.2%**（最高）、每任务成本 **$3.41**（最低）、归一化时间 **31.7 分钟**（最快）。
+
+- 为什么放这里：它给的不是案例，而是"给 Astra 配什么样的壳"的一组对照数字，可以直接抄。
+- EN: Microsoft's harness that strips presets down to one bash tool; benchmarks Astra against Opus 5.5 on five suites (63.2% mean, $3.41/task, 31.7 min).
+- 来源：<https://github.com/microsoft/FreeHand>（11.1k★）
+
+### 20. ldraw-nova — 把"做个乐高模型"做成一整条 agent 流水线 · 6.3
+
+给 agent 一句模型想法，它规划、查零件、建、检查、导出 `ai-NAME.mpd`。每个阶段给耗时，每个视角给 `mosaic.png` 当视觉证据，`.mpd` 文件头带 `[AI-GENERATED]` 与 CC-BY-NC 声明。
+
+零件检索不靠模型硬读库里几万个 `.dat`，而是走语义检索 + 重排（jev-rerank）。
+
+- 为什么放这里：它示范了流水线里"每一步都要能自证"，比单次生成更像一件可交付的工具。
+- EN: LEGO model pipeline for agents: plan → part search → build → xray evidence → `.mpd` with an AI-generated license header.
+- 来源：<https://github.com/anteloc/ldraw-nova>（606★）
+
+### 21. codex-astra-luna-orchestrator — Astra 当大脑，Luna 当手 · 6.x
+
+一套 Codex profile 安装器：Astra（或 Sol）做根 agent 与评审，Luna 做 explorer / worker / researcher / tester 子 agent，最后回到根 agent 集成与验证。
+
+- 为什么放这里：这是"贵模型只做决策、便宜模型干执行"的现成拓扑，不用自己搭。
+- EN: Codex profiles where Astra or Sol orchestrates and reviews while Luna runs the subagents.
+- 来源：<https://github.com/donvito/codex-astra-luna-orchestrator>（1.7k★）
+
+### 22. codex-pooler — 团队共用一个 Codex 网关 · 6.x
+
+自托管的 Codex 网关（Elixir），给团队、agent 和一堆客户端一个统一入口。
+
+- 为什么放这里：多人多 agent 共用额度时，这是接线层；它不绑模型，把 Astra 接进来只是改配置。
+- EN: Self-hosted Codex gateway for teams and agents; model-agnostic plumbing rather than a model-specific tool.
+- 来源：<https://github.com/icoretech/codex-pooler>（248★）
+
+### 23. ModelTrace — 先问一句"这真是那个模型吗" · 6.x
+
+本地运行的主动归因工具：用三条长整数生成挑战取多视角指纹，在候选库里判家族和版本；库里没有的模型直接**拒绝归因**，不猜。
+
+- 为什么放这里：以模型之名的东西越多，"这条到底是谁做的"就越需要能验的工具。
+- EN: Local active attribution — long-integer generation challenges → fingerprint → family and version, and it refuses to guess for unknown models.
+- 来源：<https://github.com/xqy2006/ModelTrace>（2.4k★）
+
+---
+
+## 从这 23 条里能抽出的规律
 
 1. **验收标准比提示词长**：能自己收敛的案例，都在简报里带了可判定的完成条件（完赛、参数一致、点击率盲测）。
 2. **"顺手造工具"是高频模式**：MeTube、配音台、评审台都是模型推断意图后的产物——所以要敢把"下一步"写进简报。
 3. **外部生成器靠 MCP 接**：3D 资产、素材、数据源，走 MCP 比让模型手搓更稳。
 4. **部署即成品**：Vercel / Pages / chatgpt.site 让"一句话到可访问"闭环，交付物是链接，不是截图。
 5. **中文社区偏互动玩具**（织物、赛车），英文社区偏工作流工具（评审台、下载器、编排器）——两边互补。
+6. **基建比产出更长寿**：F 组 5 个仓库里，两个已过千星、两个接近，而且都在回答"谁执行、谁付钱、是不是它"这三类问题——比单个 demo 更值得先做。

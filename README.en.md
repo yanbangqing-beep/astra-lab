@@ -2,7 +2,7 @@
 
 **A curated index of things built with GPT‑6.3 Astra** — projects, reusable briefs, toolchains, and acceptance checks. Bilingual: [中文主入口](README.md).
 
-> Updated 2026-12-13 · 18 projects · 5 brief templates · every entry sourced
+> Updated 2026-12-13 · 23 entries (18 builds + 5 tools and infrastructure) · 5 brief templates · every entry sourced
 
 GPT‑6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-astra`). This is not a news feed. It collects **samples you can hand back to the model**: what got built, with what stack, briefed how, and how "done" was judged.
 
@@ -18,7 +18,7 @@ GPT‑6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-a
 
 ---
 
-## Three ways in
+## Four ways in
 
 | You want to build | Start with | Typical output |
 | --- | --- | --- |
@@ -26,13 +26,14 @@ GPT‑6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-a
 | A browser game or 3D scene | [Projects · games](catalog/02-projects.md) + Persistent mode | Three.js game, interactive 3D replay |
 | Video, animation, narration | [Projects · A/V](catalog/02-projects.md) + native A/V input | animation, lip/timing alignment, re-edits |
 | Hardware or physical prototypes | [Brief E](catalog/03-briefs.md) | enclosure/PCB/firmware prototype (human review still required) |
+| Making the model itself easier to use: shell, orchestration, plumbing, verification | [Tools and infrastructure · group F](catalog/02-projects.md#f-给模型做的工具与基建不是产出是让别人用上它的东西) | harness config, multi-agent topology, self-hosted gateway, attribution tool |
 
 ---
 
 ## Contents
 
 - [01 · What the model actually does](catalog/01-official.md)
-- [02 · Project library](catalog/02-projects.md) — 18 cases, grouped by output type
+- [02 · Project library](catalog/02-projects.md) — 23 entries: 18 builds + 5 tools and infrastructure, grouped by output type
 - [03 · Brief templates](catalog/03-briefs.md) — five copy-paste briefs with acceptance checks
 - [04 · Toolchain](catalog/04-toolchain.md) — Codex, MCP, stacks, deployment
 - [05 · Quota and cost](catalog/05-cost.md) — official numbers vs community measurements

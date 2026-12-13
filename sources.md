@@ -22,12 +22,18 @@
 | S16 | [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 索引 | 12-13 | 反向核对总量（1000+ 案例），未逐条收录 |
 | S17 | [yihui-dev/awesome-gpt-astra-6-3](https://github.com/yihui-dev/awesome-gpt-astra-6-3) | 索引 | 12-13 | 145 条视频索引，未逐条收录 |
 | S18 | [VentureBeat 报道](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode) | 二手 | 12-11 | **未读取正文**（429），仅标题用于交叉核对 |
+| S19 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 仓库 | 12-13 | README 原文；63.2% / $3.41 / 31.7 min 为其自测，未复现 |
+| S20 | [anteloc/ldraw-nova](https://github.com/anteloc/ldraw-nova) | 仓库 | 12-13 | README 原文；产出格式与零件检索方式直接引用 |
+| S21 | [donvito/codex-astra-luna-orchestrator](https://github.com/donvito/codex-astra-luna-orchestrator) | 仓库 | 12-13 | README 原文；编排拓扑照其图示转述 |
+| S22 | [icoretech/codex-pooler](https://github.com/icoretech/codex-pooler) | 仓库 | 12-13 | 仅描述与 topics，未读实现 |
+| S23 | [xqy2006/ModelTrace](https://github.com/xqy2006/ModelTrace) | 仓库 | 12-13 | README 前段；拒绝归因为其自述行为 |
 
 ## 核实说明
 
 - 官方能力与入口（S1、S2）读了原文；API 模型名与 24h beta 来自 S2 正文。
 - "855 份简报、约 4/5 偏好"出自 S5 转述官方数据，未在 S1 正文中逐字确认，引用时注明。
 - 18 个案例中有 10 个来自 S5 的同一篇实测（作者一人），样本集中，不代表分布。
+- 19–23 属「工具与基建」，取自各仓库自身 README，**未安装、未跑过**；星数为 2026-12-13 时点。
 - S16/S17 是聚合列表，数量级用于判断"热度"，未采信其中任何单条事实。
 - 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
 

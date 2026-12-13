@@ -1,6 +1,7 @@
 # 02 · 项目库
 
-23 条：18 个案例 + 5 个"给模型做的工具与基建"，按"产出形态"分组。每条都给：做了什么、用了什么、链接、来源。
+26 条：18 个案例 + 5 个"给模型做的工具与基建" + 3 条本轮新增（研究 / 新游戏 / 编排），按"产出形态"分组。每条都给：做了什么、用了什么、链接、来源。
+**编号按收录时间排，分组按产出形态**，所以个别组的编号不连续——顺手补进来的新条目不会让旧编号全体移位。
 标 **6.3** 的是这一代；标 **6.x** 的是前代 Astra（6 / 6.2），放进来是因为方法仍然照搬得动。
 
 ---
@@ -95,6 +96,14 @@ Blender 做资产与模拟 → Three.js → 打包成**一个自包含 HTML**。
 - 意义：**MCP 是"制造"的关键接口**——模型不只写代码，还能调外部生成器。
 - EN: Wiring a 3D-asset generator into Codex over MCP so the model builds its own models.
 - 来源：<https://x.com/alex_prompter/status/2101609011238060251>（2026-09-20）
+
+### 25. One Shot 游戏两连测 — 保留原始 prompt 与 HTML · 6.x
+
+两次 one-shot 出游戏，把 prompt 与产物（可跑的单文件 HTML + 源码）一起留在仓库里：一个半流体西瓜物理游戏，一个移动端 3D 单键飞行游戏（Xhigh，约 21 分钟出片）。
+
+- 为什么放这里：案例库缺的正是"原始要求长什么样"，这里连 prompt 一起给了。
+- EN: Two one-shot game builds with the original prompts kept alongside the runnable single-file HTML.
+- 来源：<https://github.com/Ayi1337/gpt6-astra-one-shot-games>（60★）
 
 ---
 
@@ -221,9 +230,30 @@ Blender 做资产与模拟 → Three.js → 打包成**一个自包含 HTML**。
 - EN: Local active attribution — long-integer generation challenges → fingerprint → family and version, and it refuses to guess for unknown models.
 - 来源：<https://github.com/xqy2006/ModelTrace>（2.4k★）
 
+### 24. Astra-Ares — 让任务自己决定"想多久" · 6.3
+
+一个参考实现：跑 Codex 任务时，按当前任务动态调 Astra / Sol / Luna 的推理强度（reasoning effort），而不是全流程用一个档位。
+
+- 为什么放这里：推理强度是最容易被忽略的成本开关；作者把它做成了任务中途可变的。
+- 注意：作者自己标了 **experimental**，且它跑的是一个打了补丁的 Codex CLI，不是原版。
+- EN: Experimental reference implementation that adapts reasoning effort for Astra, Sol and Luna while a Codex task runs; ships a patched Codex CLI.
+- 来源：<https://github.com/miuuyy/Astra-Ares>（315★）
+
+## G. 研究：把模型当被试
+
+不是"做出一个东西"，而是拿 Astra 当实验对象，并且把代码、数据、失败都放出来——这类条目比 demo 更能说明能力边界。
+
+### 26. RoboICL — 少样本学机器人操作 · 6.3
+
+阿西莫夫式的"给几个例子就学"：让多模态模型在 RoboDojo 基准上做少样本机器人操作。据其 README，Open 类只用交互记忆、其他类别只给一条示范；论文 `arXiv:2609.34261`，项目页另放 929 条 rollout 供回看。
+
+- 为什么放这里：这是本库第一条"评测他人能力"的条目，也是唯一给出大规模失败样本的地方。
+- 注意：数字出自其自家项目页，我们没跑；"interaction memory alone" 的说法以论文为准（本页不转述未读过的正文）。
+- EN: Few-shot robot manipulation with Astra on RoboDojo — interaction memory alone on Open, one demo elsewhere; 929 rollouts published.
+- 来源：<https://github.com/Mosi-AI/RoboICL>（282★）
 ---
 
-## 从这 23 条里能抽出的规律
+## 从这 26 条里能抽出的规律
 
 1. **验收标准比提示词长**：能自己收敛的案例，都在简报里带了可判定的完成条件（完赛、参数一致、点击率盲测）。
 2. **"顺手造工具"是高频模式**：MeTube、配音台、评审台都是模型推断意图后的产物——所以要敢把"下一步"写进简报。
@@ -231,3 +261,4 @@ Blender 做资产与模拟 → Three.js → 打包成**一个自包含 HTML**。
 4. **部署即成品**：Vercel / Pages / chatgpt.site 让"一句话到可访问"闭环，交付物是链接，不是截图。
 5. **中文社区偏互动玩具**（织物、赛车），英文社区偏工作流工具（评审台、下载器、编排器）——两边互补。
 6. **基建比产出更长寿**：F 组 5 个仓库里，两个已过千星、两个接近，而且都在回答"谁执行、谁付钱、是不是它"这三类问题——比单个 demo 更值得先做。
+7. **保留原始 prompt 的仓库更容易被复述**：25 号连 prompt 一起留档，这种仓库别人转发时不用再替你补上下文。

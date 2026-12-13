@@ -27,6 +27,11 @@
 | S21 | [donvito/codex-astra-luna-orchestrator](https://github.com/donvito/codex-astra-luna-orchestrator) | 仓库 | 12-13 | README 原文；编排拓扑照其图示转述 |
 | S22 | [icoretech/codex-pooler](https://github.com/icoretech/codex-pooler) | 仓库 | 12-13 | 仅描述与 topics，未读实现 |
 | S23 | [xqy2006/ModelTrace](https://github.com/xqy2006/ModelTrace) | 仓库 | 12-13 | README 前段；拒绝归因为其自述行为 |
+| S24 | [MartinDelophy/awesome-gpt-6-astra](https://github.com/MartinDelophy/awesome-gpt-6-astra) | 索引 | 12-13 | 479★，同类索引（游戏为主），未逐条采用 |
+| S25 | [zjwzcx/Awesome-Astra-Embodied-AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI) | 索引 | 12-13 | 1.3k★，同类索引（具身智能），未逐条采用 |
+| S26 | [miuuyy/Astra-Ares](https://github.com/miuuyy/Astra-Ares) | 仓库 | 12-13 | 24 号条目；README 前段，作者自标 experimental |
+| S27 | [Mosi-AI/RoboICL](https://github.com/Mosi-AI/RoboICL) | 仓库 | 12-13 | 26 号条目；仅读 README 与项目页标题，未读论文正文 |
+| S28 | [Ayi1337/gpt6-astra-one-shot-games](https://github.com/Ayi1337/gpt6-astra-one-shot-games) | 仓库 | 12-13 | 25 号条目；prompt 与产物均取自仓库 |
 
 ## 核实说明
 
@@ -34,6 +39,7 @@
 - "855 份简报、约 4/5 偏好"出自 S5 转述官方数据，未在 S1 正文中逐字确认，引用时注明。
 - 18 个案例中有 10 个来自 S5 的同一篇实测（作者一人），样本集中，不代表分布。
 - 19–23 属「工具与基建」，取自各仓库自身 README，**未安装、未跑过**；星数为 2026-12-13 时点。
+- 24–26 同上，均未安装未跑；26 号引的是项目页自述，论文正文未读。
 - S16/S17 是聚合列表，数量级用于判断"热度"，未采信其中任何单条事实。
 - 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
 

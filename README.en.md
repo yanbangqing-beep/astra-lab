@@ -2,7 +2,7 @@
 
 **A curated index of things built with GPT‑6.3 Astra** — projects, reusable briefs, toolchains, and acceptance checks. Bilingual: [中文主入口](README.md).
 
-> Updated 2026-12-13 · 23 entries (18 builds + 5 tools and infrastructure) · 5 brief templates · every entry sourced
+> Updated 2026-12-13 · 26 entries (18 builds + 5 tools and infrastructure + 3 research/new games/orchestration) · 5 brief templates · every entry sourced
 
 GPT‑6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-astra`). This is not a news feed. It collects **samples you can hand back to the model**: what got built, with what stack, briefed how, and how "done" was judged.
 
@@ -33,7 +33,7 @@ GPT‑6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-a
 ## Contents
 
 - [01 · What the model actually does](catalog/01-official.md)
-- [02 · Project library](catalog/02-projects.md) — 23 entries: 18 builds + 5 tools and infrastructure, grouped by output type
+- [02 · Project library](catalog/02-projects.md) — 26 entries: 18 builds + 5 tools and infrastructure + 3 new, grouped by output type
 - [03 · Brief templates](catalog/03-briefs.md) — five copy-paste briefs with acceptance checks
 - [04 · Toolchain](catalog/04-toolchain.md) — Codex, MCP, stacks, deployment
 - [05 · Quota and cost](catalog/05-cost.md) — official numbers vs community measurements
@@ -58,6 +58,10 @@ That pattern — *infer the real intent, build the judging surface first* — re
 **Out:** benchmark screenshots · unverifiable claims · "it's insane" reposts · dead links.
 
 If a case only has a demo video and no working URL, it is labelled `video`, never `playable`.
+
+## Cadence
+
+Weekly scan: run `python3 scripts/find-candidates.py` (wide searches → dedupe → drop entries already in the catalog and categories this index does not carry → sort by stars), then review by hand before anything is added.
 
 ## Contributing
 

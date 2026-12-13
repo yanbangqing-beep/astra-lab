@@ -3,7 +3,7 @@
 **GPT-6.3 Astra 创作与制造索引** — 中文优先，条目双语。
 **An index of things people built with GPT‑6.3 Astra** — reusable briefs, toolchains and acceptance checks.
 
-> 更新：2026-12-13 · 23 条（18 个案例 + 5 个工具与基建）· 5 个简报模板 · 每条都带来源
+> 更新：2026-12-13 · 26 条（18 个案例 + 5 个工具与基建 + 3 条研究/新游戏/编排）· 5 个简报模板 · 每条都带来源
 > Updated 2026-12-13 · 23 entries (18 builds + 5 tools and infrastructure) · 5 brief templates · every entry sourced
 
 模型于 **2026-12-11** 发布，在 ChatGPT、Codex 和 API 上线（模型名 `gpt-6.3-astra`）。这个仓库不追新闻，只收集**能被再次派活的样本**：别人做成了什么、用了什么栈、简报怎么写的、怎么判断做完了。
@@ -37,7 +37,7 @@ The model shipped on **2026-12-11** — see [OpenAI's announcement](https://open
 ## 目录 · Contents
 
 - [01 · 官方能力速查](catalog/01-official.md) — 发布信息、能力边界、持续模式怎么开
-- [02 · 项目库](catalog/02-projects.md) — 23 条：18 个案例 + 5 个工具与基建，按"网页/游戏/音视频/3D/硬件/基建"分组
+- [02 · 项目库](catalog/02-projects.md) — 26 条：18 个案例 + 5 个工具与基建 + 3 条新增，按"网页/游戏/音视频/3D/硬件/基建/研究"分组
 - [03 · 简报模板](catalog/03-briefs.md) — 5 个可直接复制的派单写法，附验收标准
 - [04 · 工具链](catalog/04-toolchain.md) — Codex、MCP、常用栈与部署
 - [05 · 额度与成本](catalog/05-cost.md) — 套餐、实测账本、什么时候会烧空
@@ -70,7 +70,7 @@ Will Francis 想给 YouTube 选题做标题和封面测试。他的做法不是"
 
 ## 更新节奏 · Cadence
 
-每周扫描一次新增产出：追加进 [项目库](catalog/02-projects.md)，更新顶部计数与日期；`scripts/check-links.sh` 负责查失效链接（x.com / reddit 等有反爬的站点会跳过）。投稿走 [issue 表单](.github/ISSUE_TEMPLATE/submit-project.yml)。
+每周扫描一次新增产出：先跑 `python3 scripts/find-candidates.py`（宽范围搜 → 去重 → 剔掉已在库里的与不收的品类 → 按星数出表），人工复核后追加进 [项目库](catalog/02-projects.md)，更新顶部计数与日期；`scripts/check-links.sh` 负责查失效链接（x.com / reddit 等有反爬的站点会跳过）。投稿走 [issue 表单](.github/ISSUE_TEMPLATE/submit-project.yml)。
 
 ## 许可 · License
 

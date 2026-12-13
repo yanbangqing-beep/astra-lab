@@ -1,6 +1,6 @@
 # 02 · 项目库
 
-26 条：18 个案例 + 5 个"给模型做的工具与基建" + 3 条本轮新增（研究 / 新游戏 / 编排），按"产出形态"分组。每条都给：做了什么、用了什么、链接、来源。
+29 条：18 个案例 + 7 个"给模型做的工具与基建" + 4 条研究与测试，按"产出形态"分组。每条都给：做了什么、用了什么、链接、来源。
 **编号按收录时间排，分组按产出形态**，所以个别组的编号不连续——顺手补进来的新条目不会让旧编号全体移位。
 标 **6.3** 的是这一代；标 **6.x** 的是前代 Astra（6 / 6.2），放进来是因为方法仍然照搬得动。
 
@@ -36,6 +36,16 @@
 - 规模：用这套流程做了 10 条科学片 + 20 条艺术史片。
 - EN: Record narration at your own pace; the model retimes animation and captions to what you actually said.
 - 来源：同上
+
+---
+
+### 27. Academic Figure Generator — 论文段落 → 可编辑示意图 · 6.3
+
+本地优先、双语的科研插图工作台：导入论文、挑出章节，由 `gpt-6-astra`（`max` 推理）把方法与监督路径落成具体的图像分区与标注，再产出**可编辑**的图——FigureSpec 加本地 SVG / PDF / draw.io 渲染，带导出历史，而不是一张位图。
+
+- 为什么放这里：它把"画得像"换成了"结构可改"。科研图的返工点在改，不在第一稿。
+- EN: Local-first research-figure workbench: Astra (max reasoning) turns method sections into patches, labels and supervision paths, then renders editable SVG/PDF/draw.io with export history.
+- 来源：<https://github.com/Fanglei-Liu/Academic-Figure-Generator-OpenAI>（176★）
 
 ---
 
@@ -239,6 +249,17 @@ Blender 做资产与模拟 → Three.js → 打包成**一个自包含 HTML**。
 - EN: Experimental reference implementation that adapts reasoning effort for Astra, Sol and Luna while a Codex task runs; ships a patched Codex CLI.
 - 来源：<https://github.com/miuuyy/Astra-Ares>（315★）
 
+### 28. 若存 RuoCun — 一个用中文课教出来的 coding agent · 6.3
+
+Python 写的终端 coding agent 参考实现，配 21 章中文课程。作者自测 Terminal-Bench 2.1 通过 **71/89（79.78%）**，与官方榜 Codex + GPT-6 Astra（xhigh，85.8%）差约 5 题；再把账算清：89 题成本按低峰价 ¥31.07、高峰 ¥62.15，约为 Astra 榜单总费用的 **0.52%–1.04%**。
+
+- 为什么放这里：本库里少有的"能力差 6 个点、成本差两个数量级"的对照，而且两组数都写成可以复算的表。
+- 注意：71/89 是**项目自测**不是榜单成绩，作者自己也这么标。
+- EN: A Python terminal coding agent with a 21-chapter Chinese course; self-reported 71/89 on Terminal-Bench 2.1 versus Codex+Astra xhigh at 85.8%, at roughly 1% of that run's cost.
+- 来源：<https://github.com/hmmgotit/RuoCun>（156★）
+
+---
+
 ## G. 研究：把模型当被试
 
 不是"做出一个东西"，而是拿 Astra 当实验对象，并且把代码、数据、失败都放出来——这类条目比 demo 更能说明能力边界。
@@ -253,7 +274,16 @@ Blender 做资产与模拟 → Three.js → 打包成**一个自包含 HTML**。
 - 来源：<https://github.com/Mosi-AI/RoboICL>（282★）
 ---
 
-## 从这 26 条里能抽出的规律
+### 29. PyRUA-Lean — 让机器人 agent 少花 token 多拿成功率 · 6.3
+
+PyRUA 系列里的一个方向：与其让模型"调用工具"，不如让它直接写代码操作机器人。README 的对照数字是成功率 **63.1% → 71.7%**，同时 **LLM 调用少 49%**、**输入 token 少 65%**、每解决一个 episode 便宜 **2.2×**（对照是同一个 planner、同样的原语、走工具调用）。
+
+- 为什么放这里：这是"代码即动作"对"工具调用"的一次可量化比较，也是本库目前唯一把成功率、调用次数、成本三条同时给出的研究条目。
+- 注意：数字出自作者 README 的图注与正文，未复现；与 26 号 RoboICL 同属具身方向，但一个比"少样本"、一个比"输出形态"。
+- EN: Robot agents that act by writing code instead of calling tools: 63.1% → 71.7% success, 49% fewer LLM calls, 65% fewer input tokens, 2.2× cheaper per episode.
+- 来源：<https://github.com/DAGroup-PKU/PyRUA-Lean>（433★）
+
+## 从这 29 条里能抽出的规律
 
 1. **验收标准比提示词长**：能自己收敛的案例，都在简报里带了可判定的完成条件（完赛、参数一致、点击率盲测）。
 2. **"顺手造工具"是高频模式**：MeTube、配音台、评审台都是模型推断意图后的产物——所以要敢把"下一步"写进简报。
@@ -262,3 +292,4 @@ Blender 做资产与模拟 → Three.js → 打包成**一个自包含 HTML**。
 5. **中文社区偏互动玩具**（织物、赛车），英文社区偏工作流工具（评审台、下载器、编排器）——两边互补。
 6. **基建比产出更长寿**：F 组 5 个仓库里，两个已过千星、两个接近，而且都在回答"谁执行、谁付钱、是不是它"这三类问题——比单个 demo 更值得先做。
 7. **保留原始 prompt 的仓库更容易被复述**：25 号连 prompt 一起留档，这种仓库别人转发时不用再替你补上下文。
+8. **能算出「每题多少钱」的条目被引用得最多**：28 号把 89 题的成本算到 ¥31，29 号把每个 episode 便宜 2.2× 摆出来——上限之争最后都会落到账本上。

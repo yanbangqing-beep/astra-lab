@@ -32,6 +32,9 @@
 | S26 | [miuuyy/Astra-Ares](https://github.com/miuuyy/Astra-Ares) | 仓库 | 12-13 | 24 号条目；README 前段，作者自标 experimental |
 | S27 | [Mosi-AI/RoboICL](https://github.com/Mosi-AI/RoboICL) | 仓库 | 12-13 | 26 号条目；仅读 README 与项目页标题，未读论文正文 |
 | S28 | [Ayi1337/gpt6-astra-one-shot-games](https://github.com/Ayi1337/gpt6-astra-one-shot-games) | 仓库 | 12-13 | 25 号条目；prompt 与产物均取自仓库 |
+| S29 | [Fanglei-Liu/Academic-Figure-Generator-OpenAI](https://github.com/Fanglei-Liu/Academic-Figure-Generator-OpenAI) | 仓库 | 12-13 | 27 号条目；README 原文，未安装 |
+| S30 | [hmmgotit/RuoCun](https://github.com/hmmgotit/RuoCun) | 仓库 | 12-13 | 28 号条目；71/89 与成本为其自测自算 |
+| S31 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 仓库 | 12-13 | 29 号条目；63.1→71.7% 等取自 README 图注，未复现 |
 
 ## 核实说明
 
@@ -39,7 +42,7 @@
 - "855 份简报、约 4/5 偏好"出自 S5 转述官方数据，未在 S1 正文中逐字确认，引用时注明。
 - 18 个案例中有 10 个来自 S5 的同一篇实测（作者一人），样本集中，不代表分布。
 - 19–23 属「工具与基建」，取自各仓库自身 README，**未安装、未跑过**；星数为 2026-12-13 时点。
-- 24–26 同上，均未安装未跑；26 号引的是项目页自述，论文正文未读。
+- 24–29 同上，均未安装未跑；26 号引的是项目页自述，论文正文未读；28/29 的评测数为作者自测。
 - S16/S17 是聚合列表，数量级用于判断"热度"，未采信其中任何单条事实。
 - 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
 

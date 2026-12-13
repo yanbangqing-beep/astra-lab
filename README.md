@@ -22,7 +22,7 @@ The model shipped on **2026-12-11** — see [OpenAI's announcement](https://open
 
 ---
 
-## 三条上手路径 · Three ways in
+## 四条上手路径 · Four ways in
 
 | 你想做的 | 从哪开始 | 典型产出 |
 | --- | --- | --- |
@@ -66,6 +66,10 @@ Will Francis 想给 YouTube 选题做标题和封面测试。他的做法不是"
 ## 贡献 · Contributing
 
 开 issue 或 PR，附：产出链接、模型版本、作者、日期、一句话说明"它解决了什么"。缺任何一项都会被要求补齐，不猜。
+
+## 更新节奏 · Cadence
+
+每周扫描一次新增产出：追加进 [项目库](catalog/02-projects.md)，更新顶部计数与日期；`scripts/check-links.sh` 负责查失效链接（x.com / reddit 等有反爬的站点会跳过）。投稿走 [issue 表单](.github/ISSUE_TEMPLATE/submit-project.yml)。
 
 ## 许可 · License
 

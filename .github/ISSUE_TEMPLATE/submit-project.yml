@@ -1,0 +1,49 @@
+name: 提交一个项目
+description: 推荐一个用 GPT-6.3 Astra 做出来的东西
+title: "[project] "
+labels: ["submission"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 产出链接
+      description: 可访问的页面 / 仓库 / 视频。打不开的链接不会被收录。
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: 模型版本
+      options:
+        - "6.3（2026-12-11 之后）"
+        - "6.x（6 / 6.2，前代）"
+        - "不确定"
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者与原帖
+      description: 作者名 + 原帖链接（X / 博客都行）
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 它解决了什么
+      description: 一句话。写"做了什么"而不是"很震撼"。
+      placeholder: 例：把候选封面混进竞品信息流做盲测，用点击意愿选题。
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: 技术栈 / 简报方式
+      description: 知道就写，例如 Three.js、Blender、MCP、持续模式
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我确认链接可访问，且不是纯跑分或纯转发
+          required: true

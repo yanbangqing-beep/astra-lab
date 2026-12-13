@@ -1,0 +1,24 @@
+name: counts
+
+# 文字里的数字和文件里的条数是两处手写的，改一处忘另一处就是一次事故。
+on:
+  push:
+    paths:
+      - "**.md"
+      - "scripts/check-counts.py"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  counts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Catalogue entries and README claims must agree
+        run: python3 scripts/check-counts.py

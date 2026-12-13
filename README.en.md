@@ -59,6 +59,8 @@ That pattern — *infer the real intent, build the judging surface first* — re
 
 If a case only has a demo video and no working URL, it is labelled `video`, never `playable`.
 
+**Authors are told when they are indexed**: each new entry comes with a correction issue in the author's own repo — what we wrote, where the numbers came from (unreproduced by default), and an offer to reword or remove it.
+
 ## Cadence
 
 Weekly scan: run `python3 scripts/find-candidates.py` (wide searches → dedupe → drop entries already in the catalog and categories this index does not carry → sort by stars), then review by hand before anything is added.

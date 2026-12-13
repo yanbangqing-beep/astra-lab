@@ -1,0 +1,36 @@
+# 来源清单 · Sources
+
+抓取日期：2026-12-13。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
+
+| # | 来源 | 等级 | 日期 | 用在哪 |
+| --- | --- | --- | --- | --- |
+| S1 | [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) | 官方 | 12-11 | 能力、demo（货运网站/水下动画/网球 3D） |
+| S2 | [ChatGPT 文档：GPT-6.3 Astra](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra) | 官方 | 12-11 | 模型名、音视频理解、持续模式入口、24h beta |
+| S3 | [OpenAI 公告帖](https://x.com/OpenAI/status/2131466959531442389) | 官方 | 12-11 | 3 倍用量、端到端自述 |
+| S4 | [OpenAI：对话设备原型](https://x.com/OpenAI/status/2117692477947641954) | 官方 | 11-03 | 硬件案例（前代 Astra） |
+| S5 | [Will Francis 实测：10 个项目](https://willfrancis.com/gpt-6-3-astra-review/) | 一手 | 12-11 | MeTube、配音台、天气图、足球回放、ReelDrop、Inside Music、Sloop、填字、PowerPoint、Storm Passage；855 份简报盲测与 25% 提速数字 |
+| S6 | [Jiao669：Plus 额度实测](https://x.com/Jiao669/status/2131601705158459822) | 一手 | 12-12 | 5 小时池一上午打空 |
+| S7 | [NFT_Chen：持续模式技巧](https://x.com/NFT_Chen/status/2131471017881239907) | 一手 | 12-11 | 数学 67.3→78.5、内核 60.8→76.5（口径未公开） |
+| S8 | [andreysuperior：6.3 vs Opus 5.6](https://x.com/andreysuperior/status/2129701397130358853) | 一手 | 12-06 | 60min/$4.20 vs 66min/$9.80（预发布期） |
+| S9 | [liyue_ai：织物实验室](https://x.com/liyue_ai/status/2126338898959958133) | 一手 | 11-27 | 中文案例，6.2 |
+| S10 | [neelmango：Melee Royale](https://x.com/neelmango/status/2099529789833113601) | 一手 | 09-14 | 老游戏网页化，6.x |
+| S11 | [BubuStd：storm-race](https://x.com/BubuStd/status/2096587056755638553) | 一手 | 09-06 | 四驱车游戏，6.x |
+| S12 | [TokenGremlin：海洋生存游戏](https://x.com/TokenGremlin/status/2123973599488798865) | 一手 | 11-21 | 单文件 HTML + Blender，6.2 |
+| S13 | [alex_prompter：Hyper3D Rodin × Codex](https://x.com/alex_prompter/status/2101609011238060251) | 一手 | 09-20 | MCP 接 3D 生成器，6.x |
+| S14 | [MercuryNews26：发布要点摘要](https://x.com/MercuryNews26/status/2131621972220240082) | 二手 | 12-12 | 交叉核对发布日与能力描述 |
+| S15 | [Reddit r/OpenAI 讨论](https://www.reddit.com/r/OpenAI/comments/1yj3195/gpt63_astra_is_phenomenal/) | 二手 | 12-11 | 体感参考（未用于事实陈述） |
+| S16 | [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 索引 | 12-13 | 反向核对总量（1000+ 案例），未逐条收录 |
+| S17 | [yihui-dev/awesome-gpt-astra-6-3](https://github.com/yihui-dev/awesome-gpt-astra-6-3) | 索引 | 12-13 | 145 条视频索引，未逐条收录 |
+| S18 | [VentureBeat 报道](https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode) | 二手 | 12-11 | **未读取正文**（429），仅标题用于交叉核对 |
+
+## 核实说明
+
+- 官方能力与入口（S1、S2）读了原文；API 模型名与 24h beta 来自 S2 正文。
+- "855 份简报、约 4/5 偏好"出自 S5 转述官方数据，未在 S1 正文中逐字确认，引用时注明。
+- 18 个案例中有 10 个来自 S5 的同一篇实测（作者一人），样本集中，不代表分布。
+- S16/S17 是聚合列表，数量级用于判断"热度"，未采信其中任何单条事实。
+- 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
+
+## 版权
+
+项目名称、截图、视频归原作者。本仓库只做索引、翻译与要点转述；发现归属错误请开 issue。

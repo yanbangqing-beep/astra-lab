@@ -3,8 +3,8 @@
 **GPT-6.3 Astra 创作与制造索引** — 中文优先，条目双语。
 **An index of things people built with GPT‑6.3 Astra** — reusable briefs, toolchains and acceptance checks.
 
-> 更新：2026-12-13 · 29 条（18 个案例 + 7 个工具与基建 + 4 条研究与测试）· 5 个简报模板 · 每条都带来源
-> Updated 2026-12-13 · 29 entries (18 builds + 7 tools and infrastructure + 4 research and tests) · 5 brief templates · every entry sourced
+> 更新：2026-12-20 · 39 条（24 个案例 + 10 个工具与基建 + 5 条研究与测试）· 5 个简报模板 · 每条都带来源
+> Updated 2026-12-20 · 39 entries (24 builds + 10 tools and infrastructure + 5 research and tests) · 5 brief templates · every entry sourced
 
 模型于 **2026-12-11** 发布，在 ChatGPT、Codex 和 API 上线（模型名 `gpt-6.3-astra`）。这个仓库不追新闻，只收集**能被再次派活的样本**：别人做成了什么、用了什么栈、简报怎么写的、怎么判断做完了。
 
@@ -12,8 +12,8 @@ The model shipped on **2026-12-11** — see [OpenAI's announcement](https://open
 
 ---
 
-> 给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 29 条压成一页，含分组、文件说明与引用规则。
-> For agents: [`llms.txt`](llms.txt) flattens all 29 entries into one page with grouping, files and citation rules.
+> 给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 39 条压成一页，含分组、文件说明与引用规则。
+> For agents: [`llms.txt`](llms.txt) flattens all 39 entries into one page with grouping, files and citation rules.
 
 ## 先看结论 · Five findings
 
@@ -40,7 +40,7 @@ The model shipped on **2026-12-11** — see [OpenAI's announcement](https://open
 ## 目录 · Contents
 
 - [01 · 官方能力速查](catalog/01-official.md) — 发布信息、能力边界、持续模式怎么开
-- [02 · 项目库](catalog/02-projects.md) — 29 条：18 个案例 + 7 个工具与基建 + 4 条研究与测试，按"网页/游戏/音视频/3D/硬件/基建/研究"分组
+- [02 · 项目库](catalog/02-projects.md) — 39 条：24 个案例 + 10 个工具与基建 + 5 条研究与测试，按"网页/游戏/音视频/3D/硬件/基建/研究"分组
 - [03 · 简报模板](catalog/03-briefs.md) — 5 个可直接复制的派单写法，附验收标准
 - [04 · 工具链](catalog/04-toolchain.md) — Codex、MCP、常用栈与部署
 - [05 · 额度与成本](catalog/05-cost.md) — 套餐、实测账本、什么时候会烧空

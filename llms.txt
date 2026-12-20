@@ -4,7 +4,7 @@
 > reusable briefs, toolchains and acceptance checks. Every entry carries a source link.
 > 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。
 
-## 内容 · What is in here (29 entries in 7 groups: A–G)
+## 内容 · What is in here (39 entries in 7 groups: A–G)
 
 ### A. 评审台与小工具（模型顺手造出来的"判断器"）
 
@@ -23,6 +23,10 @@
 - 9. 单文件海洋生存游戏 · 6.2
 - 10. 3D 飞行游戏 + Hyper3D Rodin（MCP） · 6.x
 - 25. One Shot 游戏两连测 — 保留原始 prompt 与 HTML · 6.x
+- 30. Gensokyo-3D — 程序化生成的东方幻想乡，33 区 2,863 间室内 · 6.3
+- 31. salmon-run — 一片三文鱼在 WebGPU 里逆流而上 · 6.3
+- 32. DUT-Modeling — 24 小时持续模式，从空场景重建大连理工凌水校区 · 6.3
+- 33. astra-char-motion — 没有动捕和动画片段，让机器人走路打拳 · 6.3
 
 ### C. 音视频与多模态
 
@@ -30,11 +34,13 @@
 - 12. 网球回合 → 3D 轨迹（官方 demo） · 6.3
 - 13. 英国 3D 天气地图 · 6.3
 - 14. 22 页 PowerPoint · 6.3
+- 34. Liar Liar — 逐帧对"手势和嘴上说的对不上" · 6.3
 
 ### D. 硬件与制造
 
 - 15. 对话设备原型 — 一周内出外壳/电路/界面 · 6.x
 - 16. Sloop Studio — 给 60 美元的硬件合成器编程 · 6.3
+- 35. BarkLM — 树莓派 5 上 18 ms 听狗叫，再让 Astra 猜它要什么 · 6.3
 
 ### E. 编码与推理压力测试
 
@@ -50,11 +56,15 @@
 - 23. ModelTrace — 先问一句"这真是那个模型吗" · 6.x
 - 24. Astra-Ares — 让任务自己决定"想多久" · 6.3
 - 28. 若存 RuoCun — 一个用中文课教出来的 coding agent · 6.3
+- 36. 101-percent-of-astra-6.3 — 16 个 Agent Skills 给 Astra 换一套"工作习惯" · 6.3
+- 37. astra-lint — 在 Astra 读 AGENTS.md 之前先给规则做体检 · 6.3
+- 38. unity-codex-astra-games — 让 Codex 真去看 Unity 的 Game 视图 · 6.3
 
 ### G. 研究：把模型当被试
 
 - 26. RoboICL — 少样本学机器人操作 · 6.3
 - 29. PyRUA-Lean — 让机器人 agent 少花 token 多拿成功率 · 6.3
+- 39. awesome-astra-side-channel — 90 条侧信道动手测试：笔杆、按键声、反光、唇读 · 6.3
 
 
 

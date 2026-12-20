@@ -1,6 +1,6 @@
 # 02 · 项目库
 
-29 条：18 个案例 + 7 个"给模型做的工具与基建" + 4 条研究与测试，按"产出形态"分组。每条都给：做了什么、用了什么、链接、来源。
+39 条：24 个案例 + 10 个"给模型做的工具与基建" + 5 条研究与测试，按"产出形态"分组。每条都给：做了什么、用了什么、链接、来源。
 **编号按收录时间排，分组按产出形态**，所以个别组的编号不连续——顺手补进来的新条目不会让旧编号全体移位。
 标 **6.3** 的是这一代；标 **6.x** 的是前代 Astra（6 / 6.2），放进来是因为方法仍然照搬得动。
 
@@ -64,7 +64,7 @@
 
 用 Demucs 把立体声拆成 6 轨，做成"地形"：每条山脊是一件乐器，往上拖就是推音量；另有 16 个采样垫可直接改节奏。
 
-- 可玩：<https://inside-music.willfrancis.chatgpt.site/>
+- 可玩：inside-music.willfrancis.chatgpt.site（2026-12-20 复测 SSL 握手失败、无法连接，疑已下线；实测记录见来源文章）
 - EN: A song de-mixed into six terrain ridges you can fly through, plus 16 pads for remixing.
 - 来源：同上
 
@@ -115,6 +115,44 @@ Blender 做资产与模拟 → Three.js → 打包成**一个自包含 HTML**。
 - EN: Two one-shot game builds with the original prompts kept alongside the runnable single-file HTML.
 - 来源：<https://github.com/Ayi1337/gpt6-astra-one-shot-games>（60★）
 
+### 30. Gensokyo-3D — 程序化生成的东方幻想乡，33 区 2,863 间室内 · 6.3
+
+GPT-6.3 Astra 写出全部程序化建模脚本、C++/D3D11 实时漫游引擎和 76 个镜头的运镜代码，把"东方 Project 风格的幻想乡"做成能走进去的世界：33 处区域无缝连通、2,863 间室内可开门看门牌（旧都 1917 / 畜生界 224 / 人里 199 / 妖怪之山 122 / 红魔馆 103）。
+
+- 产出：4K 短片《花落之前》3 分 20 秒（Cycles 离线渲染）；Windows 漫游版 4.6 MB 启动器 + 10.6 GiB 8 个 pak，需 37 GiB 磁盘、首次解包 3–5 分钟，无签名会弹 Windows 保护提示。
+- 为什么放这里：环境搭建也是"程序化 + 验收"路线的完整公开工程——35 个 Blender 5.2.1 工程包、贴图改 Poly Haven CC0，键位表（T 步行 1.66 m/s、L 门牌簿、Tab 33 区、N→B 25 对结界、F 四档画质）都写明了。
+- 注意：作者 X @jinrui_chen1、B 站 ClayChallen；制作链路是"先生成概念图定调，再让模型写脚本"。
+- EN: A procedurally generated Touhou-style world: 33 seamless regions and 2,863 enterable rooms built from modeling scripts, a D3D11 walkthrough engine, and 76 camera moves written by the model, plus a 3:20 4K film rendered in Cycles.
+- 来源：<https://github.com/Chaotic-Pendulum/Gensokyo-3D>（100★，MIT）
+- 短片：<https://github.com/Chaotic-Pendulum/Gensokyo-3D/releases/tag/film-4k-v1.0>
+
+### 31. salmon-run — 一片三文鱼在 WebGPU 里逆流而上 · 6.3
+
+WebGPU 浏览器游戏：你是一片三文鱼，WASD / Shift / E / Space 操作，质量档 G，30 秒短片在 `/film.html`，单文件 HTML 下载后 `python3 serve.py` 本地跑。
+
+- 值得看的是成本账：作者在 Codex 里开发，约 **$193** 的 API 价、**98.73%** 输入 token 命中缓存（不含短片）——把"持续模式到底多烧钱"变成可复算的数。
+- EN: A WebGPU browser game where you are a salmon slice; the author reports about $193 in API cost with 98.73% of input tokens served from cache.
+- 来源：<https://github.com/petergpt/salmon-run>（35★，MIT）
+- 可玩：<https://salmon.petergostev.chatgpt.site/>
+
+### 32. DUT-Modeling — 24 小时持续模式，从空场景重建大连理工凌水校区 · 6.3
+
+2026-12-12 起在 Codex 持续模式里跑约 24 小时，从空 Blender 场景重建大连理工大学凌水主校区：907 MB 工程、22,527,472 面、20,476 个物件，Apple M5 10 核 GPU 上总装 85 秒，三个场景共享物件、35 镜头 5,400 帧。
+
+- 数据来源写得很直：地图用 OSM、高程用 Terrain Tiles zoom 13、建筑用校方公开照片与图纸；Blender 4.5.9 LTS。
+- EN: About 24 hours of Persistent mode rebuilt a full university campus in Blender: 907 MB, 22.5M faces, 20,476 objects, assembled in 85 seconds on an M5.
+- 来源：<https://github.com/ruihong1109-ctrl/DUT-Modeling>（16★，代码 MIT / 模型与渲染 CC BY 4.0）
+- 正片：<https://www.bilibili.com/video/BV15pCQzhEzy/>（作者「卑微小宏」；宣传片 BV1xoCUz6E51）
+
+### 33. astra-char-motion — 没有动捕和动画片段，让机器人走路打拳 · 6.3
+
+Unity 6000.7.0f1 实验：两次 `gpt-6.3-astra` xhigh session 写出 C# 控制器与全身程序化动作。`RobotController.cs` 用 CharacterController 按实际位移推进步态周期（撞墙脚就停），`RobotPose.cs` 每帧算姿态，腿用解析两骨 IK，髋/肩/臂错时，起跳由步相决定哪条腿在前。
+
+- 为什么放这里：README 保留了三次 review 的迭代 prompt（日文原意），能看到"哪里不像人"是怎么一轮轮被指出来的。
+- 注意：仓库**没有许可证文件**，转载或复用前先问作者。
+- EN: Two xhigh sessions wrote a Unity controller and full-body procedural motion with no mocap or clips; the README keeps the three review prompts that drove the iteration.
+- 来源：<https://github.com/keijiro/astra-char-motion>（11★）
+
 ---
 
 ## C. 音视频与多模态
@@ -149,6 +187,14 @@ Blender 做资产与模拟 → Three.js → 打包成**一个自包含 HTML**。
 - EN: A 22-slide deck where the model sourced imagery and built the reveal-then-chart narrative itself.
 - 来源：Will Francis 实测
 
+### 34. Liar Liar — 逐帧对"手势和嘴上说的对不上" · 6.3
+
+本地跑的视频审讯工具：给 YouTube 链接或上传 ≤2 GB / 2 小时视频，逐帧看手势、视线与话语是否一致；Local-first 的 Node 22.12+ / uv / FFmpeg / Praat / Deno 管线，32 秒样例，不设 `OPENAI_API_KEY` 时只做本地测量。
+
+- Tells 分五类：Mismatch（摇头附和）、In sync、Gaze shifts、Steady gaze、Blinks；另有"Spot the tell"小游戏与按人分组的 Focus。
+- EN: A local-first video review tool that flags frame-by-frame mismatches between gestures and speech; OpenAI API is optional and only used for the fallback pass.
+- 来源：<https://github.com/Vheissu/liarliar>（5★）
+
 ---
 
 ## D. 硬件与制造
@@ -165,9 +211,17 @@ Blender 做资产与模拟 → Three.js → 打包成**一个自包含 HTML**。
 
 一句话出第一版网页端音序器；把一段声音写进合成器空槽再读回，**71 个设置、16 步序列全部一致**。
 
-- 可玩：<https://sloop-studio.willfrancis.chatgpt.site/everything-in-its-right-place>（Radiohead 三个合成器声部，无原曲采样）
+- 可玩：sloop-studio.willfrancis.chatgpt.site/everything-in-its-right-place（Radiohead 三个合成器声部，无原曲采样；2026-12-20 复测 SSL 握手失败、无法连接，疑已下线）
 - EN: A web editor for a $60 hardware synth; round-trip of 71 params and 16 steps matched exactly.
 - 来源：Will Francis 实测
+
+### 35. BarkLM — 树莓派 5 上 18 ms 听狗叫，再让 Astra 猜它要什么 · 6.3
+
+7 级管线：100 ms 音频块 → 本地吠叫检测（F0/HNR/间隔）→ PCEN log-mel → 46 点狗脸 → `gpt-6.3-astra` 产出严格 JSON（intent/affect/phrase/cues）→ 解码成短语或诚实说"不确定" → Kennel 编队。
+
+- 8 类意图：alert / play / attention / hunger / outside / anxiety / greeting / pain；树莓派 5 上检测 18 ms；无 API key、断网或报错时回退 BarkNet-Edge。
+- EN: An 18 ms dog-bark detector on a Raspberry Pi 5 feeding a 46-point face and Astra's strict-JSON intent classifier, with an offline BarkNet-Edge fallback.
+- 来源：<https://github.com/GudevPatrik/BarkLM>（164★，MIT）
 
 ---
 
@@ -194,7 +248,7 @@ Blender 做资产与模拟 → Three.js → 打包成**一个自包含 HTML**。
 ## F. 给模型做的工具与基建（不是产出，是让别人用上它的东西）
 
 前 18 条都是"拿模型做了什么"。这一组反过来：别人做的东西**让 Astra 更好用**——换壳、编排、接线、验真。
-星数与日期取 2026-12-13，全部以仓库自身为准，不引二手转述。
+星数与日期取 2026-12-13 与 2026-12-20 两个抓取时点，全部以仓库自身为准，不引二手转述。
 
 ### 19. FreeHand — 把 harness 砍到只剩一个 bash 工具 · 6.3
 
@@ -258,6 +312,31 @@ Python 写的终端 coding agent 参考实现，配 21 章中文课程。作者�
 - EN: A Python terminal coding agent with a 21-chapter Chinese course; self-reported 71/89 on Terminal-Bench 2.1 versus Codex+Astra xhigh at 85.8%, at roughly 1% of that run's cost.
 - 来源：<https://github.com/hmmgotit/RuoCun>（156★）
 
+### 36. 101-percent-of-astra-6.3 — 16 个 Agent Skills 给 Astra 换一套"工作习惯" · 6.3
+
+按 OpenAI 官方文档搭的规则包：16 个 Agent Skills（9 个按名调用、7 个可自动触发）+ 10 条 AGENTS.md 规则 + `codex -p astra` profile（默认 medium effort）。
+
+- 为什么放这里：SOURCES.md 逐条标出处；install.sh / install.ps1 一次安装且幂等；CI 在 Ubuntu/Windows 跑过、macOS 15 手测——是这套"提示词工程"里少见的带测试的。
+- 注意：这是社区经验打包，不等于官方推荐配置；"101%" 是作者的修辞。
+- EN: A rules pack built from OpenAI docs: 16 Agent Skills, 10 AGENTS.md rules and a `codex -p astra` profile, with a per-claim SOURCES.md and CI on Ubuntu and Windows.
+- 来源：<https://github.com/51bodila/101-percent-of-astra-6.3>（1,290★，MIT）
+
+### 37. astra-lint — 在 Astra 读 AGENTS.md 之前先给规则做体检 · 6.3
+
+静态分析 + 启动 token profiler + 自动修复：`astra-lint check .` 扫 AGENTS.md、AGENTS.override.md、CODEX.md、.codex/config.toml、SKILL.md。零第三方依赖，Python 3.10+。
+
+- 自带示例仓库 bloated 得 0/100 分、14 条诊断（如 AS008 无效 `model_reasoning_effort 'ultra'`、AS004 跨文件冲突、AS006 空话 bullet）。
+- EN: Static analysis, a startup token profiler and an auto-fixer for AGENTS.md, config.toml and SKILL.md files; zero dependencies, Python 3.10+.
+- 来源：<https://github.com/Gipppp121/astra-lint>（4★，MIT）
+
+### 38. unity-codex-astra-games — 让 Codex 真去看 Unity 的 Game 视图 · 6.3
+
+12 个 Codex skills + 4 个 C# 工具给 Unity 6，经 MCP for Unity 检查场景、控制台和 Game 视图；附 GAME.md 范例（天空吊机游戏）与 9 个调试实验；`codex -m gpt-6.3-astra`。
+
+- 安装：`codex plugin marketplace add akhilm2223/unity-codex-astra-games`。
+- EN: Twelve Codex skills and four C# tools that let the agent inspect Unity 6 scenes, console and Game view through MCP for Unity, with a sample GAME.md and nine debugging experiments.
+- 来源：<https://github.com/akhilm2223/unity-codex-astra-games>（29★，MIT，作者 Akhil Mattaparthi / livewebtennis.com）
+
 ---
 
 ## G. 研究：把模型当被试
@@ -283,13 +362,23 @@ PyRUA 系列里的一个方向：与其让模型"调用工具"，不如让它直
 - EN: Robot agents that act by writing code instead of calling tools: 63.1% → 71.7% success, 49% fewer LLM calls, 65% fewer input tokens, 2.2× cheaper per episode.
 - 来源：<https://github.com/DAGroup-PKU/PyRUA-Lean>（433★）
 
-## 从这 29 条里能抽出的规律
+### 39. awesome-astra-side-channel — 90 条侧信道动手测试：笔杆、按键声、反光、唇读 · 6.3
+
+站内可播 51 条、共 90 条，按 `cases/` 分七类（handwriting、passcode、sound-alone、reflections-and-light、typing、lip-reading、pixelation）；每条带原始 X / YouTube / B站 / Reddit 链接、失败复现与 caveats。
+
+- 例：笔杆上半截猜字、按键声猜输入、视频遮屏后遮 PIN、反光/白纸盖摄像头、麻将声、52 秒播客盲测唇读 184 词 8.2% → 调 4 个开源工具后 71.7%、马赛克数字 7392 3 分钟、骰子。
+- 注意：这是"感知上限"的测试合集，不是越狱或绕过授权。
+- EN: A 90-case side-channel test collection, 51 playable on site, covering handwriting, passcodes, sounds, reflections, typing, lip-reading and pixelation, with original post links, failed reproductions and caveats.
+- 来源：<https://github.com/sumleo/awesome-astra-side-channel>（13★）
+- 网站：<https://sumleo.github.io/awesome-astra-side-channel/>
+
+## 从这 39 条里能抽出的规律
 
 1. **验收标准比提示词长**：能自己收敛的案例，都在简报里带了可判定的完成条件（完赛、参数一致、点击率盲测）。
 2. **"顺手造工具"是高频模式**：MeTube、配音台、评审台都是模型推断意图后的产物——所以要敢把"下一步"写进简报。
 3. **外部生成器靠 MCP 接**：3D 资产、素材、数据源，走 MCP 比让模型手搓更稳。
 4. **部署即成品**：Vercel / Pages / chatgpt.site 让"一句话到可访问"闭环，交付物是链接，不是截图。
 5. **中文社区偏互动玩具**（织物、赛车），英文社区偏工作流工具（评审台、下载器、编排器）——两边互补。
-6. **基建比产出更长寿**：F 组 5 个仓库里，两个已过千星、两个接近，而且都在回答"谁执行、谁付钱、是不是它"这三类问题——比单个 demo 更值得先做。
+6. **基建比产出更长寿**：F 组最早收录的工具仓库里，两个已过千星、两个接近，而且都在回答"谁执行、谁付钱、是不是它"这三类问题——比单个 demo 更值得先做。
 7. **保留原始 prompt 的仓库更容易被复述**：25 号连 prompt 一起留档，这种仓库别人转发时不用再替你补上下文。
 8. **能算出「每题多少钱」的条目被引用得最多**：28 号把 89 题的成本算到 ¥31，29 号把每个 episode 便宜 2.2× 摆出来——上限之争最后都会落到账本上。

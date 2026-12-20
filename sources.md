@@ -1,6 +1,6 @@
 # 来源清单 · Sources
 
-抓取日期：2026-12-13。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
+抓取日期：2026-12-20。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
 
 | # | 来源 | 等级 | 日期 | 用在哪 |
 | --- | --- | --- | --- | --- |
@@ -35,6 +35,16 @@
 | S29 | [Fanglei-Liu/Academic-Figure-Generator-OpenAI](https://github.com/Fanglei-Liu/Academic-Figure-Generator-OpenAI) | 仓库 | 12-13 | 27 号条目；README 原文，未安装 |
 | S30 | [hmmgotit/RuoCun](https://github.com/hmmgotit/RuoCun) | 仓库 | 12-13 | 28 号条目；71/89 与成本为其自测自算 |
 | S31 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 仓库 | 12-13 | 29 号条目；63.1→71.7% 等取自 README 图注，未复现 |
+| S32 | [Chaotic-Pendulum/Gensokyo-3D](https://github.com/Chaotic-Pendulum/Gensokyo-3D) | 仓库 | 12-20 | 30 号条目；README 原文与 4K 短片 release 页，未跑 |
+| S33 | [petergpt/salmon-run](https://github.com/petergpt/salmon-run) | 仓库 | 12-20 | 31 号条目；README 原文，官网 curl 200，$193 成本为作者自报 |
+| S34 | [ruihong1109-ctrl/DUT-Modeling](https://github.com/ruihong1109-ctrl/DUT-Modeling) | 仓库 | 12-20 | 32 号条目；README 原文，B 站链接 curl 200 |
+| S35 | [keijiro/astra-char-motion](https://github.com/keijiro/astra-char-motion) | 仓库 | 12-20 | 33 号条目；README 原文，仓库无 LICENSE |
+| S36 | [Vheissu/liarliar](https://github.com/Vheissu/liarliar) | 仓库 | 12-20 | 34 号条目；README 原文，未安装 |
+| S37 | [GudevPatrik/BarkLM](https://github.com/GudevPatrik/BarkLM) | 仓库 | 12-20 | 35 号条目；README 原文，未在树莓派上跑 |
+| S38 | [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) | 仓库 | 12-20 | 36 号条目；README 原文，SOURCES.md 未逐条核实 |
+| S39 | [Gipppp121/astra-lint](https://github.com/Gipppp121/astra-lint) | 仓库 | 12-20 | 37 号条目；README 原文，未安装 |
+| S40 | [akhilm2223/unity-codex-astra-games](https://github.com/akhilm2223/unity-codex-astra-games) | 仓库 | 12-20 | 38 号条目；README 原文，未在 Unity 里跑 |
+| S41 | [sumleo/awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel) | 仓库 | 12-20 | 39 号条目；README 与 cases/ 原文，90 条中 51 条站内可播，网站 curl 200 |
 
 ## 核实说明
 
@@ -43,6 +53,7 @@
 - 18 个案例中有 10 个来自 S5 的同一篇实测（作者一人），样本集中，不代表分布。
 - 19–23 属「工具与基建」，取自各仓库自身 README，**未安装、未跑过**；星数为 2026-12-13 时点。
 - 24–29 同上，均未安装未跑；26 号引的是项目页自述，论文正文未读；28/29 的评测数为作者自测。
+- 30–39 为 2026-12-20 周更新增，全部来自仓库 README 与 curl 实测链接，未安装、未复现；星数为 2026-12-20 时点；33 号仓库无许可证文件。
 - S16/S17 是聚合列表，数量级用于判断"热度"，未采信其中任何单条事实。
 - 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
 

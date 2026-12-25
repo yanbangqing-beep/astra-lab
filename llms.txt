@@ -4,7 +4,7 @@
 > reusable briefs, toolchains and acceptance checks. Every entry carries a source link.
 > 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。
 
-## 内容 · What is in here (39 entries in 7 groups: A–G)
+## 内容 · What is in here (43 entries in 7 groups: A–G; counts: 28 builds + 10 tools and infrastructure + 5 research and tests)
 
 ### A. 评审台与小工具（模型顺手造出来的"判断器"）
 
@@ -35,12 +35,16 @@
 - 13. 英国 3D 天气地图 · 6.3
 - 14. 22 页 PowerPoint · 6.3
 - 34. Liar Liar — 逐帧对"手势和嘴上说的对不上" · 6.3
+- 40. nano-code2video / nanolize — 用公开模型复现"GPT-Ada 同款"4K 代码→视频（混合模型 harness；Rally 40s/960 帧，515 agents / $4,518.60 / 33h，作者自报）· 6.3
+- 41. astra-3d-studio — 给编程 agent 的"3D 工作室"：一句话需求 → Three.js / Blender / Unreal 镜头（Astra 主建模 + Opus/Fable 混合团队；无 LICENSE）· 6.3
+- 42. 3D-Studio-Astra-6.3 — 让 Blender 镜头变成"灰模→线框→材质→成片"的分解动画（41 号同源衍生；无 LICENSE）· 6.3
 
 ### D. 硬件与制造
 
 - 15. 对话设备原型 — 一周内出外壳/电路/界面 · 6.x
 - 16. Sloop Studio — 给 60 美元的硬件合成器编程 · 6.3
 - 35. BarkLM — 树莓派 5 上 18 ms 听狗叫，再让 Astra 猜它要什么 · 6.3
+- 43. blood-pico — 用 Blood 语言在树莓派 Pico (RP2350) 上写 Game Boy 模拟器（Astra 证据仅作者 X 帖）· 6.3
 
 ### E. 编码与推理压力测试
 
@@ -71,13 +75,16 @@
 
 ## 文件 · Files
 
-- `README.md` — 中文主入口：五条结论、四条上手路径、判断标准
+- `README.md` — 中文主入口：一句话价值、最新开源项目、五条上手路径、5 个模板、结论与收录标准
 - `README.en.md` — English edition of the same
-- `catalog/02-projects.md` — 全部分条目（本项目库）
+- `catalog/01-official.md` — 发布信息、能力边界、持续模式怎么开
+- `catalog/02-projects.md` — 全部分条目（43 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可）
 - `catalog/03-briefs.md` — 5 个简报模板（A–E）+ 通用三条
 - `catalog/04-toolchain.md` — 工具链与基建
-- `catalog/05-tests.md` — 研究与测试
-- `sources.md` — 每条来源，含未采用的同类索引
+- `catalog/05-cost.md` — 套餐、社区实测成本账
+- `sources.md` — 每条来源（S1–S49），含未采用的同类索引与核实说明
+- `NOTIFY.md` — 已通知作者表
+- 脚本：`scripts/find-candidates.py`（每周扫描候选）、`scripts/check-counts.py`（计数一致性，CI）、`scripts/check-links.sh`（失效链接扫描）、`scripts/check-links.sh` 的每周 CI 在 `.github/workflows/link-check.yml`
 
 ## 引用方式 · How to cite
 

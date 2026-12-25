@@ -36,6 +36,10 @@
 他的用法是 ChatGPT 与 Claude 分摊任务（"同一批文件夹，两边都开"），主要就是为了绕额度。
 <https://willfrancis.com/gpt-6-3-astra-review/>
 
+**一部 40 秒 4K 单镜的账：515 个 agent 会话 · 6,281 M token · $4,518.60 · 33 小时** — NVlabs/nanolize，2026-12-25
+`README` 表给的是作者自报的整片数字（模型费按历史价、不含 GPU 费；GPU 工时 731.30 含等待与分配，`RESULTS.md` 另给渲染 91.33 GPU 小时）。这是**混合模型 harness**（Astra 只是部分席位，见 [项目库 40 号](02-projects.md#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63)），且有人工纠正与重跑；读的时候把"人做的部分"也算进成本。
+<https://github.com/NVlabs/nanolize> · <https://x.com/yukangchen_/status/2136144236978610311>
+
 ## 怎么省
 
 1. **方向用小样验证**：同一目标先用普通模式跑 10 分钟，确认路子对，再开 ∞。

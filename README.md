@@ -1,50 +1,70 @@
 # Astra Lab
 
-**GPT-6.3 Astra 创作与制造索引** — 中文优先，条目双语。
-**An index of things people built with GPT‑6.3 Astra** — reusable briefs, toolchains and acceptance checks.
+**把别人用 GPT-6.3 Astra 做成的开源项目、工具和派单写法，收成一份能直接复用的中文索引。** 每条都带来源、许可证与"能不能照着派活"的判断。
+**An index of things people built with GPT-6.3 Astra** — reusable briefs, toolchains and acceptance checks; Chinese-first, entries bilingual.
 
-> 更新：2026-12-20 · 39 条（24 个案例 + 10 个工具与基建 + 5 条研究与测试）· 5 个简报模板 · 每条都带来源
-> Updated 2026-12-20 · 39 entries (24 builds + 10 tools and infrastructure + 5 research and tests) · 5 brief templates · every entry sourced
+> 更新：2026-12-25 · 43 条（28 个案例 + 10 个工具与基建 + 5 条研究与测试）· 5 个简报模板 · 每条都带来源 · 今日新增 4 条开源项目（40–43）
+> Updated 2026-12-25 · 43 entries (28 builds + 10 tools and infrastructure + 5 research and tests) · 5 brief templates · every entry sourced · 4 new open-source projects today (40–43)
 
-模型于 **2026-12-11** 发布，在 ChatGPT、Codex 和 API 上线（模型名 `gpt-6.3-astra`）。这个仓库不追新闻，只收集**能被再次派活的样本**：别人做成了什么、用了什么栈、简报怎么写的、怎么判断做完了。
+模型于 **2026-12-11** 发布，在 ChatGPT、Codex 和 API 上线（模型名 `gpt-6.3-astra`）。这个仓库不追新闻，只收集**能被再次派活的样本**：别人做成了什么、用了什么栈、简报怎么写的、怎么判断做完了。数字默认是作者自报、我们未复现；核过的会写明。
 
 The model shipped on **2026-12-11** — see [OpenAI's announcement](https://openai.com/index/introducing-gpt-6-3-astra/). This repo collects samples you can hand to the model again: what was built, with what stack, briefed how, and how "done" was judged.
 
----
+> 给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 43 条压成一页，含分组、文件说明与引用规则。
+> For agents: [`llms.txt`](llms.txt) flattens all 43 entries into one page with grouping, files and citation rules.
 
-> 给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 39 条压成一页，含分组、文件说明与引用规则。
-> For agents: [`llms.txt`](llms.txt) flattens all 39 entries into one page with grouping, files and citation rules.
-
-## 先看结论 · Five findings
-
-1. **这一代真正的增量是"它自己会验收"。** 持续模式（Persistent mode）下它能对同一个目标跑几小时，自己试玩关卡、反复渲染调光、跑测试再改，不用你一句句催。目标写得越像验收函数，收益越大。
-2. **音视频成了原生输入。** 不用先转写成文字：能从语气变化、两人同时说话里抓信息，也能逐帧跟动作、把听到的和看到的对上。配音对齐、转播画面复原这类活因此变得可行。
-3. **网页与视觉设计的提升最直观。** 官方用 855 份网页简报做盲测，评审约 **4/5** 的情况选了新模型的设计；社区一致的体感是"vibe-coded 味"明显变少。
-4. **上限取决于你给不给验收标准。** 只给"做个游戏"，你会得到一个 demo；给出"28 次试跑都要完赛""71 个参数与 16 步序列要读回一致"，它才会自己往那个标准上收敛。
-5. **额度是真实约束。** Plus/Pro/Business 用量是上一代的 **3 倍**，API 两种模式都快 **25%**、单价不变；但社区实测重度使用一上午就能把 5 小时池打到 0%。持续模式尤其费 token。
+**站内导航**：[最新开源项目](#最新开源项目--latest-open-source-projects) · [五条上手路径](#五条上手路径--five-ways-in) · [目录](#目录--contents) · [简报模板](#5-个简报模板-ae) · [一个例子](#一个例子从我想做到派单--worked-example) · [收录标准](#收录标准--what-gets-in) · [更新节奏](#更新节奏--cadence) · [许可](#许可--license)
 
 ---
 
-## 四条上手路径 · Four ways in
+## 最新开源项目 · Latest open-source projects
+
+2026-12-25 新收录的 4 条（详见 [项目库](catalog/02-projects.md)）。每条一句话说清"是什么"，再给仓库。
+
+- **40 · [nano-code2video / nanolize](catalog/02-projects.md#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63)** — NVlabs 把"文字 brief → 4K 代码生成影片"做成了多智能体流水线；Rally in the Rain 单镜 40 秒，515 个 agent 会话 / $4,518.60 / 33 小时（混合模型，非 Astra 独家）。仓库：[NVlabs/nanolize](https://github.com/NVlabs/nanolize)（Apache-2.0）
+- **41 · [astra-3d-studio](catalog/02-projects.md#41-astra-3d-studio--给编程-agent-的3d-工作室一句话需求--threejs--blender--unreal-镜头--63)** — 给编程 agent 的"3D 工作室"：一句话需求 → Three.js / Blender / Unreal 镜头，15 个视觉 study、三遍对照；Astra 是主建模，Opus/Fable 也在团队里。仓库：[0xCodez/astra-3d-studio](https://github.com/0xCodez/astra-3d-studio)（无 LICENSE）
+- **42 · [3D-Studio-Astra-6.3](catalog/02-projects.md#42-3d-studio-astra-63--让-blender-镜头变成灰模线框材质成片的分解动画--63)** — 让 Blender 镜头变成"灰模 → 线框 → 材质 → 成片"的分解动画（8 帧起手、96 BPM 步点），附 20 秒样例片。仓库：[DipperPol/3D-Studio-Astra-6.3](https://github.com/DipperPol/3D-Studio-Astra-6.3)（无 LICENSE，41 号的同源衍生）
+- **43 · [blood-pico](catalog/02-projects.md#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63)** — 用 Blood 语言在树莓派 Pico (RP2350) 裸机上写 Game Boy 模拟器；Astra 的使用证据只在作者 X 帖。仓库：[chalkers/blood-pico](https://github.com/chalkers/blood-pico)（MIT）
+
+近期还有这些值得先看：**39** [awesome-astra-side-channel](catalog/02-projects.md#39-awesome-astra-side-channel--90-条侧信道动手测试笔杆按键声反光唇读--63)（90 条感知极限测试）· **38** [unity-codex-astra-games](catalog/02-projects.md#38-unity-codex-astra-games--让-codex-真去看-unity-的-game-视图--63)（让 Codex 看 Unity Game 视图）· **36** [101-percent-of-astra-6.3](catalog/02-projects.md#36-101-percent-of-astra-63--16-个-agent-skills-给-astra-换一套工作习惯--63)（16 个 Agent Skills 规则包）· **37** [astra-lint](catalog/02-projects.md#37-astra-lint--在-astra-读-agentsmd-之前先给规则做体检--63)（规则文件体检）· **32** [DUT-Modeling](catalog/02-projects.md#32-dut-modeling--24-小时持续模式从空场景重建大连理工凌水校区--63)（24 小时持续模式重建校区）
+
+---
+
+## 五条上手路径 · Five ways in
 
 | 你想做的 | 从哪开始 | 典型产出 |
 | --- | --- | --- |
 | 网页、小工具、内部评审台 | [简报模板 C](catalog/03-briefs.md) + [工具链](catalog/04-toolchain.md) | 单文件 HTML、Vercel/Pages 部署的站点 |
-| 浏览器游戏、3D 场景 | [项目库·游戏与 3D](catalog/02-projects.md) + 持续模式 | Three.js 网页游戏、可交互 3D 回放 |
-| 视频、动画、配音 | [项目库·音视频](catalog/02-projects.md) + 原生音视频输入 | 动画、口型对齐、素材再剪辑 |
-| 硬件、实体制造 | [简报模板 E](catalog/03-briefs.md) | 外壳/电路/固件原型（仍需人工评审） |
+| 浏览器游戏、3D 场景 | [项目库·游戏与 3D](catalog/02-projects.md#b) + 持续模式 | Three.js 网页游戏、可交互 3D 回放 |
+| 视频、动画、配音；代码生成 3D 影片 | [项目库·音视频](catalog/02-projects.md#c)（[40 nanolize](catalog/02-projects.md#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63) / [41](catalog/02-projects.md#41-astra-3d-studio--给编程-agent-的3d-工作室一句话需求--threejs--blender--unreal-镜头--63) / [42](catalog/02-projects.md#42-3d-studio-astra-63--让-blender-镜头变成灰模线框材质成片的分解动画--63)）+ 原生音视频输入 | 动画、口型对齐、素材再剪辑、Blender 影片 |
+| 硬件、实体制造 | [简报模板 E](catalog/03-briefs.md) + [项目库·D 组](catalog/02-projects.md#d)（[43 blood-pico](catalog/02-projects.md#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63)） | 外壳/电路/固件原型（仍需人工评审） |
 | 想让模型更好用：换壳、编排、接线、验真 | [工具与基建 F 组](catalog/02-projects.md#f-给模型做的工具与基建不是产出是让别人用上它的东西) | harness 配置、多 agent 拓扑、自托管网关、归因工具 |
+
+> 手机上表格会横向滚动；也可以直接点 [项目库目录](catalog/02-projects.md) 按组找条目。
+
+---
+
+## 5 个简报模板 A–E
+
+直接复制就能派单，每个都带"什么时候用 / 怎么算做完 / 常见失败"：[catalog/03-briefs.md](catalog/03-briefs.md)
+
+- **A · 结果倒推式**：你说不清要什么，但知道"拿到结果后我会做什么"——先让它造一个能让你做那个判断的东西（例：MeTube 盲测台）。
+- **B · 验收函数派单**：开持续模式前，把"什么算做完"写成可判定的数字（例：28 次试跑全部完赛）。
+- **C · 造一个评审台**：做审美/文案选择时，先造匿名的、可打乱的对比界面再让你选。
+- **D · 多模态对齐**：有参考视频/录音，要产出字幕、动画或剪辑点——以实际语速为准，给毫秒时间码与依据。
+- **E · 分段交付（3D / 硬件）**：实体或复杂装配分四段交付，每段给可验证产物（STL、框图、可点原型）。
 
 ---
 
 ## 目录 · Contents
 
 - [01 · 官方能力速查](catalog/01-official.md) — 发布信息、能力边界、持续模式怎么开
-- [02 · 项目库](catalog/02-projects.md) — 39 条：24 个案例 + 10 个工具与基建 + 5 条研究与测试，按"网页/游戏/音视频/3D/硬件/基建/研究"分组
-- [03 · 简报模板](catalog/03-briefs.md) — 5 个可直接复制的派单写法，附验收标准
+- [02 · 项目库](catalog/02-projects.md) — **43 条**：28 个案例 + 10 个工具与基建 + 5 条研究与测试，按"网页/游戏/音视频/3D/硬件/基建/研究"分组
+- [03 · 简报模板](catalog/03-briefs.md) — 5 个可直接复制的派单写法（A–E），附验收标准
 - [04 · 工具链](catalog/04-toolchain.md) — Codex、MCP、常用栈与部署
 - [05 · 额度与成本](catalog/05-cost.md) — 套餐、实测账本、什么时候会烧空
-- [来源清单](sources.md) — 全部 URL、日期、证据等级
+- [来源清单](sources.md) — 全部 URL、日期、证据等级（S1–S49）
+- [llms.txt](llms.txt) — 给 agent 的一页版
 - [English README](README.en.md)
 
 ---
@@ -75,7 +95,7 @@ Will Francis 想给 YouTube 选题做标题和封面测试。他的做法不是"
 
 ## 更新节奏 · Cadence
 
-每周扫描一次新增产出：先跑 `python3 scripts/find-candidates.py`（宽范围搜 → 去重 → 剔掉已在库里的与不收的品类 → 按星数出表），人工复核后追加进 [项目库](catalog/02-projects.md)，更新顶部计数与日期；`scripts/check-links.sh` 负责查失效链接（x.com / reddit 等有反爬的站点会跳过）。投稿走 [issue 表单](.github/ISSUE_TEMPLATE/submit-project.yml)。
+每周扫描一次新增产出：先跑 `python3 scripts/find-candidates.py`（宽范围搜 → 去重 → 剔掉已在库里的与不收的品类 → 按星数出表），人工复核后追加进 [项目库](catalog/02-projects.md)，更新顶部计数与日期；`scripts/check-counts.py` 拦计数漂移，`scripts/check-links.sh` 负责查失效链接（x.com / reddit 等有反爬的站点会跳过）。投稿走 [issue 表单](.github/ISSUE_TEMPLATE/submit-project.yml)。
 
 ## 许可 · License
 

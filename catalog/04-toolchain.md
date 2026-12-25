@@ -1,6 +1,6 @@
 # 04 · 工具链
 
-产出形态决定工具链。这份表是从 18 个案例里归纳出来的"最少必要栈"，不是全家桶。
+产出形态决定工具链。这份表是从最早的 18 条案例里归纳出来的"最少必要栈"，不是全家桶（后来补的 40–43 号走的是 Blender / 代码生成影片 / 裸机硬件，见 [02 · 项目库](02-projects.md) 对应组）。
 
 ## 入口
 
@@ -16,10 +16,12 @@
 
 | 层 | 常用 | 用在哪 |
 | --- | --- | --- |
-| 交互/3D | **Three.js** | 7 个游戏/3D 案例里 5 个用它；浏览器即开即玩 |
+| 交互/3D | **Three.js** | 最早的 B 组 7 个游戏/3D 案例里 5 个用它；浏览器即开即玩 |
 | 资产 | **Blender**（建模与模拟）+ 模型导出 glTF | 海洋生存游戏、飞行游戏 |
 | 音频 | **Demucs**（分轨） | Inside Music Studio 的 6 轨拆解 |
 | 外部生成器 | **MCP**（如 Hyper3D Rodin） | 让模型自己产 3D 模型再组装 |
+| 影视管线（40 号起） | **Blender 4.5 LTS Cycles** + Python 驱动 + 多 agent 评审 | 文字 brief → 镜头 → 成片；参考 [40 nano-code2video / nanolize](02-projects.md#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63) |
+| 裸机 / 硬件（43 号起） | **Blood 语言** + RP2350 + 无 OS | 不带 SDK 的固件、屏幕与输入；参考 [43 blood-pico](02-projects.md#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63) |
 | 交付 | **单文件 HTML** / Vercel / Cloudflare Pages / `*.chatgpt.site` | 交付物是链接，不是截图 |
 | 桌面小工具 | 原生 app（如 Mac 下载器） | 需要访问本地文件/系统能力时 |
 

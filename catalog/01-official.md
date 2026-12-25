@@ -1,6 +1,6 @@
 # 01 · 官方能力速查
 
-> 来源：[OpenAI 发布页](https://openai.com/index/introducing-gpt-6-3-astra/)、[ChatGPT 官方文档](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra)。抓取日期 2026-12-13。
+> 来源：[OpenAI 发布页](https://openai.com/index/introducing-gpt-6-3-astra/)、[ChatGPT 官方文档](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra)。抓取日期 2026-12-13（本页仍是发布期官方口径；社区实测见 [05 · 额度与成本](05-cost.md)，可复用样本见 [02 · 项目库](02-projects.md) 43 条）。
 
 ## 发布信息
 

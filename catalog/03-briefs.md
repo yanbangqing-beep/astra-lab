@@ -1,7 +1,7 @@
 # 03 · 简报模板
 
-五个可直接复制的派单写法。每个都写明：什么时候用、模板、怎么算做完、常见失败。
-中文模板可直接用；英文版在每节末尾给一句对应写法（`EN:`）。
+五个可直接复制的派单写法（A–E 编号与数量不变）。每个都写明：什么时候用、模板、怎么算做完、常见失败。
+中文模板可直接用；英文版在每节末尾给一句对应写法（`EN:`）。想先看现成的产出，回 [02 · 项目库](02-projects.md) 或 [README 的五条上手路径](../README.md#五条上手路径--five-ways-in)。
 
 ---
 
@@ -77,6 +77,8 @@ EN: *Goal + numbered acceptance checks it must verify itself. It may change anyt
 
 EN: *Build a blind-test UI that mixes my candidates with real references, shuffles, allows swapping one element at a time, and records my picks.*
 
+参考案例：MeTube（[项目库 1 号](02-projects.md#1-metube--youtube-选题盲测台--63)）；判分台类工具见 [项目库 A 组](02-projects.md#a)。
+
 ---
 
 ## D. 多模态对齐 · Align against audio/video
@@ -97,6 +99,8 @@ EN: *Build a blind-test UI that mixes my candidates with real references, shuffl
 **常见失败：** 模型按转写稿平均分配时长——明确要求"以实际语速为准"。
 
 EN: *Align to the actual pacing in the recording; give millisecond timecodes with the evidence you used; flag uncertain ones instead of guessing.*
+
+参考案例：配音工作台（[项目库 3 号](02-projects.md#3-配音工作台--先录人声动画回头对齐--63)）、Liar Liar（[34 号](02-projects.md#34-liar-liar--逐帧对手势和嘴上说的对不上--63)）；代码生成影片的流水线见 [40 号 nanolize](02-projects.md#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63)。
 
 ---
 

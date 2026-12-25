@@ -1,6 +1,6 @@
 # 来源清单 · Sources
 
-抓取日期：2026-12-20。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
+抓取日期：2026-12-25（S1–S41 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
 
 | # | 来源 | 等级 | 日期 | 用在哪 |
 | --- | --- | --- | --- | --- |
@@ -45,6 +45,14 @@
 | S39 | [Gipppp121/astra-lint](https://github.com/Gipppp121/astra-lint) | 仓库 | 12-20 | 37 号条目；README 原文，未安装 |
 | S40 | [akhilm2223/unity-codex-astra-games](https://github.com/akhilm2223/unity-codex-astra-games) | 仓库 | 12-20 | 38 号条目；README 原文，未在 Unity 里跑 |
 | S41 | [sumleo/awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel) | 仓库 | 12-20 | 39 号条目；README 与 cases/ 原文，90 条中 51 条站内可播，网站 curl 200 |
+| S42 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize)（含 `code2video-rally` 分支） | 仓库 | 12-25 | 40 号条目；main README 与 harness/docs/RESULTS.md、QUICKSTART.md 原文；Apache-2.0（main/LICENSE），未安装未跑 |
+| S43 | [0xCodez/astra-3d-studio](https://github.com/0xCodez/astra-3d-studio) | 仓库 | 12-25 | 41 号条目；README、studio/astra-task.md、studio/atlas/CREDITS.md、studio/atlas/index.json；无 LICENSE 文件，未安装 |
+| S44 | [DipperPol/3D-Studio-Astra-6.3](https://github.com/DipperPol/3D-Studio-Astra-6.3) | 仓库 | 12-25 | 42 号条目；README 与 workflow 图 alt、timing 图；无 LICENSE 文件，未安装 |
+| S45 | [chalkers/blood-pico](https://github.com/chalkers/blood-pico) | 仓库 | 12-25 | 43 号条目；README、docs/*、examples/blood-boy；MIT；README/docs 无 Astra 字样 |
+| S46 | [Yukang Chen：nano-code2video 开源帖](https://x.com/yukangchen_/status/2136144236978610311) | 一手 | 12-25 | 40 号条目；Rally 的 515 agents / 6,281 M token / $4,518.60 / 33 小时；1006 是 Apollo 11 的会话数不混用；转述帖见 S49 |
+| S47 | [0xDipper：给 Astra 一张图，15 秒《赛博朋克 2077》](https://x.com/0xDipper_pol/status/2136210282552734107) | 一手 | 12-25 | 42 号条目；46 辆飞行车 / 0 剪辑；引用其长文《GPT-6.3 Astra 3D Studio on My Mac》 |
+| S48 | [Chalkers：问 GPT-6.3-Astra Blood 能否跑在 Pico 上](https://x.com/chalkers/status/2136177590138556716) | 一手 | 12-25 | 43 号条目；Astra 使用证据只在此帖；2048-gb on Blood Boy / RP2350 / 2.8 寸触摸屏 |
+| S49 | [bei351009016：nano-code2video 中文转述帖](https://x.com/bei351009016/status/2136277335330734523) | 二手 | 12-25 | 40 号条目；中文转述，仅作传播参考，数字以 S42/S46 为准 |
 
 ## 核实说明
 
@@ -55,6 +63,11 @@
 - 24–29 同上，均未安装未跑；26 号引的是项目页自述，论文正文未读；28/29 的评测数为作者自测。
 - 30–39 为 2026-12-20 周更新增，全部来自仓库 README 与 curl 实测链接，未安装、未复现；星数为 2026-12-20 时点；33 号仓库无许可证文件。
 - S16/S17 是聚合列表，数量级用于判断"热度"，未采信其中任何单条事实。
+- 12-25 新增的 40–43 号：均在 2026-12-25 用 Ego Lite 打开 X 一手帖、并用 `gh api` 读了各自仓库的 README 与关键文件（未 clone、未安装、未跑任何被收录项目的代码）；数字为作者自报、未复现。
+- 40 号是**混合模型 harness**：`RESULTS.md` 写 Rally 的 settings 为 authors Claude（`claude-fable-5-2`，xhigh）、其他席位 Codex `gpt-6.3-astra`（effort 未记录），553 个会话（306 Claude / 247 Codex）；"Astra 也能做到"是作者帖的说法，不代表全程用 Astra。RESULTS 的 17 次开发 run 作者席位才是 `gpt-6.3-astra`（ultra）。
+- 41 号名为 "Astra" 但团队是混合的：README 角色表与 `studio/atlas/CREDITS.md` 写 Astra 是 lead modeller / 组装最终镜头，Opus 5.5 做早期 Atlas、Opus 5.6 实现修订几何，Fable 5.2 与 Opus 5.6 做研究与评审。
+- 42 号与 41 号同源（README 致谢 0xCodez/astra-3d-studio），不重复收录；43 号 README/docs 无 GPT/Astra 字样，模型归属仅来自 S48，**未独立核实**。
+- 41、42、43 号仓库无 LICENSE 文件（GitHub license: null）；40 号 Apache-2.0（main/LICENSE），`code2video-rally` 分支自身无 LICENSE、沿用主许可。
 - 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
 
 ## 版权

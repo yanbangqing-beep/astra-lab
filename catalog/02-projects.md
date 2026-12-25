@@ -1,6 +1,6 @@
 # 02 · 项目库
 
-48 条（33 个案例 + 10 个工具与基建 + 5 条研究与测试），按"产出形态"分组。每条都给：做了什么、为什么放这里、来源；能算数的都写清口径。
+44 条（28 个案例 + 11 个工具与基建 + 5 条研究与测试），按"产出形态"分组。每条都给：做了什么、为什么放这里、来源；能算数的都写清口径。
 **编号按收录时间排，分组按产出形态**，所以个别组的编号不连续——顺手补进来的新条目不会让旧编号全体移位。
 标 **6.3** 的是这一代；标 **6.x** 的是前代 Astra（6 / 6.2），放进来是因为方法仍然照搬得动。
 
@@ -11,22 +11,20 @@
 
 <p align="center">
 <a href="#a">A 评审台</a> · <a href="#b">B 游戏/3D</a> · <a href="#c">C 音视频</a> · <a href="#d">D 硬件</a> · <a href="#e">E 压力测试</a> · <a href="#f">F 工具与基建</a> · <a href="#g">G 研究</a><br>
-<b>最新：</b><a href="#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63">40 nanolize</a> · <a href="#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63">43 blood-pico</a> · <a href="#44-tempu--让-codex默认-gpt-63-astra在时间线旁边做音乐--63">44 TEMPU</a> · <a href="#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63">45 Anime Train</a><br>
-<a href="#41-astra-3d-studio--给编程-agent-的3d-工作室一句话需求--threejs--blender--unreal-镜头--63">41 astra-3d-studio</a> · <a href="#42-3d-studio-astra-63--让-blender-镜头变成灰模线框材质成片的分解动画--63">42 3D-Studio-Astra-6.3</a> · <a href="#46-blind-crest--头盔视角的-threejs-摩托车竞速--63">46 blind-crest</a> · <a href="#47-downhill--apple-silicon-原生单板滑雪游戏objective-c--metal--63">47 Downhill</a><br>
-<a href="#48-aurora-5--atelier--持久模式整夜跑出的-webgl2-开放世界驾驶游戏--63">48 Aurora 5 · Atelier</a>
+<b>最新：</b><a href="#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63">40 nanolize</a> · <a href="#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63">43 blood-pico</a> · <a href="#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63">44 TEMPU（工具）</a> · <a href="#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63">45 Anime Train</a> · <a href="#46-blind-crest--头盔视角的-threejs-摩托车竞速--63">46 blind-crest</a>
 </p>
 
 <details>
-<summary><b>展开全部 48 条目录（手机上点这里）</b></summary>
+<summary><b>展开全部 44 条目录（手机上点这里）</b></summary>
 
 | 组 | 条目 |
 | --- | --- |
 | [A · 评审台与小工具](#a) | [1 MeTube](#1-metube--youtube-选题盲测台--63) · [2 ReelDrop](#2-reeldrop--mac-上的-youtube-下载器--63) · [3 配音工作台](#3-配音工作台--先录人声动画回头对齐--63) · [27 Academic Figure Generator](#27-academic-figure-generator--论文段落--可编辑示意图--63) |
-| [B · 浏览器游戏与 3D 场景](#b) | [4 Storm Passage](#4-storm-passage--3d-帆船--63) · [5 Inside Music Studio](#5-inside-music-studio--把一首歌拆开飞进去--63) · [6 filament](#6-织物实验室-filament--可以上手撕的布料--62) · [7 Melee Royale](#7-melee-royale--25-年前的-gamecube-游戏改成-100-人网页大逃杀--6x) · [8 storm-race](#8-四驱车游戏-storm-race--6x) · [9 海洋生存游戏](#9-单文件海洋生存游戏--62) · [10 3D 飞行游戏](#10-3d-飞行游戏--hyper3d-rodinmcp--6x) · [25 One Shot 两连测](#25-one-shot-游戏两连测--保留原始-prompt-与-html--6x) · [30 Gensokyo-3D](#30-gensokyo-3d--程序化生成的东方幻想乡33-区-2863-间室内--63) · [31 salmon-run](#31-salmon-run--一片三文鱼在-webgpu-里逆流而上--63) · [32 DUT-Modeling](#32-dut-modeling--24-小时持续模式从空场景重建大连理工凌水校区--63) · [33 astra-char-motion](#33-astra-char-motion--没有动捕和动画片段让机器人走路打拳--63) · [46 blind-crest](#46-blind-crest--头盔视角的-threejs-摩托车竞速--63) · [47 Downhill](#47-downhill--apple-silicon-原生单板滑雪游戏objective-c--metal--63) |
-| [C · 音视频与多模态](#c) | [11 3D 足球回放](#11-3d-足球回放--从电视转播重建--63) · [12 网球 3D 轨迹](#12-网球回合--3d-轨迹官方-demo--63) · [13 英国 3D 天气地图](#13-英国-3d-天气地图--63) · [14 22 页 PowerPoint](#14-22-页-powerpoint--63) · [34 Liar Liar](#34-liar-liar--逐帧对手势和嘴上说的对不上--63) · [40 nanolize](#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63) · [44 TEMPU](#44-tempu--让-codex默认-gpt-63-astra在时间线旁边做音乐--63) · [45 Anime Train](#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63) · [48 Aurora 5](#48-aurora-5--atelier--持久模式整夜跑出的-webgl2-开放世界驾驶游戏--63) · [41 astra-3d-studio](#41-astra-3d-studio--给编程-agent-的3d-工作室一句话需求--threejs--blender--unreal-镜头--63) · [42 3D-Studio-Astra-6.3](#42-3d-studio-astra-63--让-blender-镜头变成灰模线框材质成片的分解动画--63) |
+| [B · 浏览器游戏与 3D 场景](#b) | [4 Storm Passage](#4-storm-passage--3d-帆船--63) · [5 Inside Music Studio](#5-inside-music-studio--把一首歌拆开飞进去--63) · [6 filament](#6-织物实验室-filament--可以上手撕的布料--62) · [7 Melee Royale](#7-melee-royale--25-年前的-gamecube-游戏改成-100-人网页大逃杀--6x) · [8 storm-race](#8-四驱车游戏-storm-race--6x) · [9 海洋生存游戏](#9-单文件海洋生存游戏--62) · [10 3D 飞行游戏](#10-3d-飞行游戏--hyper3d-rodinmcp--6x) · [25 One Shot 两连测](#25-one-shot-游戏两连测--保留原始-prompt-与-html--6x) · [30 Gensokyo-3D](#30-gensokyo-3d--程序化生成的东方幻想乡33-区-2863-间室内--63) · [31 salmon-run](#31-salmon-run--一片三文鱼在-webgpu-里逆流而上--63) · [32 DUT-Modeling](#32-dut-modeling--24-小时持续模式从空场景重建大连理工凌水校区--63) · [33 astra-char-motion](#33-astra-char-motion--没有动捕和动画片段让机器人走路打拳--63) · [46 blind-crest](#46-blind-crest--头盔视角的-threejs-摩托车竞速--63) |
+| [C · 音视频与多模态](#c) | [11 3D 足球回放](#11-3d-足球回放--从电视转播重建--63) · [12 网球 3D 轨迹](#12-网球回合--3d-轨迹官方-demo--63) · [13 英国 3D 天气地图](#13-英国-3d-天气地图--63) · [14 22 页 PowerPoint](#14-22-页-powerpoint--63) · [34 Liar Liar](#34-liar-liar--逐帧对手势和嘴上说的对不上--63) · [40 nanolize](#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63) · [45 Anime Train](#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63) |
 | [D · 硬件与制造](#d) | [15 对话设备原型](#15-对话设备原型--一周内出外壳电路界面--6x) · [16 Sloop Studio](#16-sloop-studio--给-60-美元的硬件合成器编程--63) · [35 BarkLM](#35-barklm--树莓派-5-上-18-ms-听狗叫再让-astra-猜它要什么--63) · [43 blood-pico](#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63) |
 | [E · 编码与推理压力测试](#e) | [17 周日填字游戏](#17-周日填字游戏--8-个模型里第一--63) · [18 官方端到端三连](#18-官方端到端三连--63) |
-| [F · 给模型做的工具与基建](#f-给模型做的工具与基建不是产出是让别人用上它的东西) | [19 FreeHand](#19-freehand--把-harness-砍到只剩一个-bash-工具--63) · [20 ldraw-nova](#20-ldraw-nova--把做个乐高模型做成一整条-agent-流水线--63) · [21 codex-astra-luna-orchestrator](#21-codex-astra-luna-orchestrator--astra-当大脑luna-当手--6x) · [22 codex-pooler](#22-codex-pooler--团队共用一个-codex-网关--6x) · [23 ModelTrace](#23-modeltrace--先问一句这真是那个模型吗--6x) · [24 Astra-Ares](#24-astra-ares--让任务自己决定想多久--63) · [28 若存 RuoCun](#28-若存-ruocun--一个用中文课教出来的-coding-agent--63) · [36 101-percent-of-astra-6.3](#36-101-percent-of-astra-63--16-个-agent-skills-给-astra-换一套工作习惯--63) · [37 astra-lint](#37-astra-lint--在-astra-读-agentsmd-之前先给规则做体检--63) · [38 unity-codex-astra-games](#38-unity-codex-astra-games--让-codex-真去看-unity-的-game-视图--63) |
+| [F · 给模型做的工具与基建](#f-给模型做的工具与基建不是产出是让别人用上它的东西) | [19 FreeHand](#19-freehand--把-harness-砍到只剩一个-bash-工具--63) · [20 ldraw-nova](#20-ldraw-nova--把做个乐高模型做成一整条-agent-流水线--63) · [21 codex-astra-luna-orchestrator](#21-codex-astra-luna-orchestrator--astra-当大脑luna-当手--6x) · [22 codex-pooler](#22-codex-pooler--团队共用一个-codex-网关--6x) · [23 ModelTrace](#23-modeltrace--先问一句这真是那个模型吗--6x) · [24 Astra-Ares](#24-astra-ares--让任务自己决定想多久--63) · [28 若存 RuoCun](#28-若存-ruocun--一个用中文课教出来的-coding-agent--63) · [36 101-percent-of-astra-6.3](#36-101-percent-of-astra-63--16-个-agent-skills-给-astra-换一套工作习惯--63) · [37 astra-lint](#37-astra-lint--在-astra-读-agentsmd-之前先给规则做体检--63) · [38 unity-codex-astra-games](#38-unity-codex-astra-games--让-codex-真去看-unity-的-game-视图--63) · [44 TEMPU](#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63) |
 | [G · 研究](#g) | [26 RoboICL](#26-roboicl--少样本学机器人操作--63) · [29 PyRUA-Lean](#29-pyrua-lean--让机器人-agent-少花-token-多拿成功率--63) · [39 awesome-astra-side-channel](#39-awesome-astra-side-channel--90-条侧信道动手测试笔杆按键声反光唇读--63) |
 
 </details>
@@ -189,17 +187,6 @@ Unity 6000.7.0f1 实验：两次 `gpt-6.3-astra` xhigh session 写出 C# 控制�
 - 可玩：<https://blind-crest.zavrenn.workers.dev/>
 - 作者一手帖：<https://x.com/zavrenn/status/2135122006789988602>（Mohamed，2026-12-22 05:15 UTC）
 
-### 47. Downhill — Apple silicon 原生单板滑雪游戏，Objective-C++ / Metal · 6.3
-
-Ethan（同 44 号 TEMPU 作者）的原生 macOS 单板滑雪游戏：从 Halden East Face 坡顶一路滑下，586 米落差 / 1.42 km / 21 门，约 1 分多钟完赛；目标 60 fps 1080p。为什么放这里：不靠 Unity / Unreal / Blender，渲染器直接用 Objective-C++ 写 Metal，是一份"引擎也要从零写"的原生游戏样本。
-
-- 技术点：`src/Renderer.h`（Metal）、`Shaders.metal`、`Game.mm`、`Sim.h`（120 Hz 物理）、`Replay.h`（保留最近 12 秒姿态做四角度回放），MP4 1080p30 导出 16:9 与 9:16；`./scripts/build.sh`、`scripts/test.sh`，离线运行，手柄震动。
-- **模型归属注意**：README 未提任何模型；分工出自 X 上第三方 @AIVideoGaming 的转述并引用作者 Ethan 的 Reddit 帖——**Opus 5.6 建实时 3D 渲染器，Astra 6.3 做性能、集成与测试**，未独立核实。
-- EN: A native Apple-silicon snowboarding game in Objective-C++ and Metal (586 m drop, 1.42 km, 21 gates, 60 fps at 1080p); per a third-party X post quoting the author's Reddit thread, Opus 5.6 built the renderer and Astra 6.3 handled performance, integration and testing — the README itself names no model.
-- 来源：<https://github.com/ethanplusai/downhill>（22★，2026-12-25 时点）
-- 许可：MIT
-- 转述帖：<https://x.com/AIVideoGaming/status/2136205285693788647>（AI Gaming，2026-12-24/25）
-
 ---
 
 <a id="c"></a>
@@ -258,18 +245,6 @@ NVlabs 的 Code2Video 智能体框架（`nano-code2video`）：多智能体分�
 - 代码：<https://github.com/NVlabs/nanolize/tree/code2video-rally> · 互动左右对比：<https://nanolize.github.io/nanolize-rally/>
 - 作者一手帖：<https://x.com/yukangchen_/status/2136144236978610311>（Yukang Chen，2026-12-25 00:57 UTC）
 
-### 44. TEMPU — 让 Codex（默认 GPT-6.3 Astra）在时间线旁边做音乐 · 6.3
-
-Ethan 写的开源 Mac DAW：把 AI 对话放到编排时间线旁边，让 Codex / Claude Code / 本地 Ollama 调出 bass line、把一段歌"逆向"成可编辑的多轨（"Since GPT 6.3 Astra is so good at making music I built an open-source DAW it can work in"）。为什么放这里：这是本库第一件"模型直接为它造的工具"——Astra 擅长做音乐，作者就先把能接住它的工作台开源出来。
-
-- README 证据：`Codex starts with GPT-6.3 Astra and lists models from its local catalog`；也可接 Claude Code 或本地 Ollama（qwen3:8b），Codex 之外的链路都写明了，**模型不是硬绑**。
-- 看点：哼唱/语音备忘录（≤30 秒）转 MIDI 草稿、MIDI 键盘、录音 + "hard tune" 调音、多轨 Arrange / Perform、Studio Link 本地 agent 协议（token 级 pin + 分享 mix）、可选 Google Lyria 4 音频生成（每日 0–100 次配额）；带 `Tests/check.sh` 与 GitHub Actions。
-- 许可与商业：**源码 MIT 免费，官方 Mac 下载是 $29 lifetime（Voyage Studios LLC）**——这套"MIT 源码 + 付费安装包"的二元要分清。
-- EN: An open-source macOS DAW by Ethan that puts an agent chat beside the timeline: Codex starts with GPT-6.3 Astra, Claude Code and local Ollama also work; hum-to-MIDI, MIDI keys, hard-tune recording, multitrack arranging, Studio Link local agent protocol and optional Google Lyria 4 generation.
-- 来源：<https://github.com/ethanplusai/tempu>（187★，2026-12-25 时点）
-- 许可：MIT（源码；官方下载版为 $29 终身）
-- 作者一手帖：<https://x.com/ethanplusai/status/2133188141305733564>（Ethan，2026-12-16 21:11 UTC）
-
 ### 45. Anime Train — GPT-6.3 Astra 写的 33 秒动漫镜头（镰仓踏切，Blender 5.2） · 6.3
 
 EZ（GitHub noircpu / X @EZheng66099）把整场"镰仓高校前踏切"的动漫场景开源：33 秒成片、1920×1080 / 24 fps / 720 帧（30 秒无缝循环）、**1,866 个对象 / 130 万三角 / 5 机位**；`src/` 里 **7,315 行 Python** 就是 Astra 在 Voyager 里按作者笔记写的。为什么放这里：和 40 号 NVlabs 同属"代码 → Blender 影片"，但这是**单作者、单场景、把迭代过程也放出来**的那一版——24 个渲染版本（1–23 + 2b，12-19 09:44 至 12-20 15:57）、8 张 RTX PRO 6000 云 GPU 约 4.2 秒/帧/GPU、Blender 文件 152 MB 在 Releases。
@@ -281,43 +256,6 @@ EZ（GitHub noircpu / X @EZheng66099）把整场"镰仓高校前踏切"的动漫
 - 来源：<https://github.com/noircpu/anime-train>（54★，2026-12-25 时点；默认分支 `release`）
 - 许可：`src/` MIT；Blender 文件/循环/静帧 CC BY 4.0；两部无声片仅可观看
 - 作者一手帖：<https://x.com/EZheng66099/status/2135376971337224628>（EZ，2026-12-22 22:08 UTC）
-
-### 48. Aurora 5 · Atelier — 持久模式整夜跑出的 WebGL2 开放世界驾驶游戏 · 6.3
-
-sad albert 的原创海岸驾驶游戏：14 条连通道路、12.17 km 中心线（Porto Rosa / Spirale / Costa di Sole / Atelier 等），Vela S/R 车身有 shape key 驾驶舱变形 shader，合成引擎声从怠速随车到断油。为什么放这里：作者 X 帖说 **GPT-6.3 Astra 在持久模式下在笔记本上跑了一整夜（约 7 小时）**，醒来就是一款《极限竞速：地平线》风格的赛车游戏——"给足时间、持续模式能长成什么样"的又一个对照点。
-
-- 看点：WebGL 2 桌面浏览器可玩（在线 + 离线单 HTML 在 Releases v5.1.0）；两段影片（32.5 秒蒙太奇 + 实时 Spirale 跳跃）；Photo 光照 pass（反射体素 256 px 每面采集，`Photo.html` 可拖五场景对比）；作者自测 Intel UHD 短测在 Photo 自适应下平均 41.92–57.06 FPS。
-- **模型归属注意**：README 只写 "built with OpenAI Codex"，未提模型名；**Astra 6.3 + 持久模式来自作者 X 帖**（12-17 帖引用了 12-12 原帖），未独立核实。
-- EN: A WebGL 2 coastal driving game with 14 connected roads (12.17 km), deformable car shaders, synthesized engine audio and two films; the author's X post says GPT-6.3 Astra built it in Persistent mode (~7 hours overnight), while the README only names OpenAI Codex.
-- 来源：<https://github.com/thefuturrjfhejh/aurora-atelier>（2★，2026-12-25 时点）
-- 许可：**仓库无 LICENSE 文件**，复用前先问作者。
-- 可玩：<https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html>（离线单 HTML 见 Releases v5.1.0）
-- 作者一手帖：<https://x.com/SadAlbert10/status/2133264841557324229>（Sad Albert，2026-12-17 02:15 UTC；帖中引用其 12-12 原帖）
-
-### 41. astra-3d-studio — 给编程 agent 的"3D 工作室"：一句话需求 → Three.js / Blender / Unreal 镜头 · 6.3
-
-0xCodez 的可本地跑的 agent 工作台：一句话需求 → 三个引擎之一（Three.js / Blender / Unreal Engine）的镜头，配 15 个视觉 study（来自 3 部短片：Skyfleet、Jade Passage、Twenty Worlds，34 张图、3 段有声短片、4 个可下载 GLB 及浏览器内查看器）。为什么放这里：它把"怎么给编程 agent 派 3D 活"写成了可安装的目录（AGENTS.md、角色 prompts、brief 生成器），不是一段演示。
-
-- 用法：`npm run brief -- "…" --slug <名>` 复制场景模板到 `work/<slug>/` 生成 `BRIEF.md`（**不调 LLM**），交给 coding agent；`npm run study` 按关键词打包选定 study（PDF + 图 + 代码）；`npm run models` 把 4 个 GLB 打成离线查看器。demo：<https://0xcodez.github.io/astra-3d-studio/>
-- 看点：每个 study 都有 Clay / Wireframe / Final 三遍对照（同一相机同一帧），可判断"形状"与"材质"各自的问题；50 工具清单注明是**参考目录，可选，与安装分离**，Three.js 之外 Blender/Unreal 各走独立 adapter。
-- **模型归属：混合团队，不是全 Astra**。README 团队角色表："Construction：GPT-6.3 Astra Persistent · lead modeller——Designs and builds all visible models including complex Blender geometry"；`studio/astra-task.md` 写 "Use GPT-6.3 Astra Persistent … for all modelling"；但同时 README 与 `studio/atlas/CREDITS.md` 写明：Opus 5.5 做了早期 Atlas，Opus 5.6 按其方向实现修订几何，Astra 组装最终镜头；研究、评审由 Fable 5.2 / Opus 5.6 做。
-- 同源提示：同作者的下一篇 `0xDipper` 的 3D-Studio-Astra-6.3（本库 42 号）与 `DipperPol` 的 Whitevale 视频是同一工作流的衍生，不重复收录。
-- EN: An agent-ready 3D workshop from 0xCodez: one-sentence briefs become Three.js, Blender or Unreal shots, with 15 visual studies (34 images, three sound clips, four GLBs) and clay/wireframe/final comparison passes; Astra is the lead modeller, while Opus 5.5/5.6 built early and revised geometry and Fable 5.2 reviews.
-- 来源：<https://github.com/0xCodez/astra-3d-studio>（228★，2026-12-25 时点）
-- 许可：**仓库无 LICENSE 文件**（GitHub license: null），复用前先问作者。
-
----
-
-### 42. 3D-Studio-Astra-6.3 — 让 Blender 镜头变成"灰模→线框→材质→成片"的分解动画 · 6.3
-
-DipperPol（X @0xDipper_pol）开源的一套 3D 工作室配置：给 GPT-6.3 Astra 一张图，出一段 15 秒《赛博朋克 2077》风格——46 辆飞行车、1 场警匪追逐、0 剪辑（作者 X 帖自述），Blender + Higgsfield GPU 渲染。为什么放这里：它把一个镜头的"制作分解"本身做成可复制的提示词模板（灰模→线框→材质→成片），比成片更能被再次派活。
-
-- README 的 workflow 图 alt 写 "GPT-6.3 Astra in T3 Code plans the shot and writes Blender Python"；给了可复制 brief：5 秒 24fps，同一时刻 clay / wireframe / materials / final 四遍保持相机与姿态不变，8 帧 clay 起始、逐层揭示、步点卡 96 BPM（一拍 15 帧，一步一拍正好 5 秒）。
-- 样例片 Whitevale：4 个地点各 5 秒镜头合成 20 秒成片（24 fps、480 帧、32 步、立体声）；README 致谢 0xCodez/astra-3d-studio 工作流——即本库 **41 号**，同源，不重复收录。
-- EN: A Mac/Windows 3D studio setup for GPT-6.3 Astra in T3 Code: a copied brief turns a Blender shot into a timed breakdown (8 frames clay → wireframe → materials → final light, 96 BPM), plus a 20 s four-shot sample (Whitevale); built on 0xCodez's astra-3d-studio workflow (#41).
-- 来源：<https://github.com/DipperPol/3D-Studio-Astra-6.3>（4★，2026-12-25 时点）
-- 许可：**仓库无 LICENSE 文件**，复用前先问作者。
-- 作者一手帖：<https://x.com/0xDipper_pol/status/2136210282552734107>（2026-12-25 05:19 UTC）
 
 ---
 
@@ -479,6 +417,22 @@ Python 写的终端 coding agent 参考实现，配 21 章中文课程。作者�
 - 来源：<https://github.com/akhilm2223/unity-codex-astra-games>（29★，2026-12-20 时点）
 - 许可：MIT（作者 Akhil Mattaparthi / livewebtennis.com）
 
+
+### 44. TEMPU — 给 Codex（默认 gpt-6.3-astra）在 DAW 里干活的工具，不是 Astra 自制作品 · 6.3
+
+**这是给 Codex（默认 `gpt-6.3-astra`）与 Claude Code / 本地 Ollama 在 DAW 里干活的工具，不是 Astra 自制的作品**；作者 X 帖说「因 Astra 擅长做音乐而做了这个 DAW」。据此归入 F 组（工具与基建），不计入「案例」。
+
+Ethan 写的开源 Mac DAW：把 AI 对话放到编排时间线旁边，让 Codex / Claude Code / 本地 Ollama 调出 bass line、把一段歌"逆向"成可编辑的多轨——**仓库里没有任何「用 Astra 开发」的声明**，Astra 只是支持的模型之一（Codex 的默认选择）。
+
+- 代码证据：`Web/activity.js` 写 `codex: 'gpt-6.3-astra'`，`Studio/AgentActivity.swift` 写 `static let primary = "gpt-6.3-astra"`（Codex 的默认）；README 写 `Codex starts with GPT-6.3 Astra and lists models from its local catalog`；也可接 Claude Code 或本地 Ollama（qwen3:8b），**模型不是硬绑**。
+- 作者 X 帖（一手）："Since GPT 6.3 Astra is so good at making music I built an open-source DAW it can work in"——说的是「让模型能工作的地方」，不是「模型做的作品」。
+- 看点：哼唱/语音备忘录（≤30 秒）转 MIDI 草稿、MIDI 键盘、录音 + "hard tune" 调音、多轨 Arrange / Perform、Studio Link 本地 agent 协议（token 级 pin + 分享 mix）、可选 Google Lyria 4 音频生成（每日 0–100 次配额）；带 `Tests/check.sh` 与 GitHub Actions。
+- 许可与商业：**源码 MIT 免费，官方 Mac 下载是 $29 lifetime（Voyage Studios LLC）**——这套"MIT 源码 + 付费安装包"的二元要分清。
+- EN: A tool for letting Codex (default gpt-6.3-astra), Claude Code or local Ollama work inside an open-source macOS DAW — not a work made by Astra; the repo makes no claim of being developed with Astra, and the author's X post says he built the DAW because Astra is good at making music.
+- 来源：<https://github.com/ethanplusai/tempu>（187★，2026-12-25 时点）
+- 许可：MIT（源码；官方下载版为 $29 终身）
+- 作者一手帖：<https://x.com/ethanplusai/status/2133188141305733564>（Ethan，2026-12-16 21:11 UTC）
+
 ---
 
 <a id="g"></a>
@@ -517,7 +471,7 @@ PyRUA 系列里的一个方向：与其让模型"调用工具"，不如让它直
 
 ---
 
-## 从这 48 条里能抽出的规律
+## 从这 44 条里能抽出的规律
 
 1. **验收标准比提示词长**：能自己收敛的案例，都在简报里带了可判定的完成条件（完赛、参数一致、点击率盲测）。
 2. **"顺手造工具"是高频模式**：MeTube、配音台、评审台都是模型推断意图后的产物——所以要敢把"下一步"写进简报。
@@ -528,4 +482,4 @@ PyRUA 系列里的一个方向：与其让模型"调用工具"，不如让它直
 7. **保留原始 prompt 的仓库更容易被复述**：25 号连 prompt 一起留档，这种仓库别人转发时不用再替你补上下文。
 8. **能算出「每题多少钱」的条目被引用得最多**：28 号把 89 题的成本算到 ¥31，29 号把每个 episode 便宜 2.2× 摆出来——上限之争最后都会落到账本上。
 9. **这条线开始有"可复算的影片账本"了**：40 号把 4K 单镜的 agent 会话、token、美元、GPU 工时，连同人工干预次数一起公开——它是混合模型 harness，Astra 只是其中一个席位，但"产出 + 成本 + 人工介入"三项同时公开的写法值得抄。
-10. **证据也分等级，写清比强写更有用**：48 条里有几条的模型归属只在作者 X 帖或第三方转述里（43、46、47、48）——条目把「仓库怎么写的」和「帖子怎么说的」分开标，读者才知道哪条能当事实、哪条只能当线索；44 号则是反过来：模型直接为它造了个能接住自己的工作台（DAW），这类「为模型而造的工具」正在变多。
+10. **证据也分等级，写清比强写更有用**：44 条里有几条的模型归属只在作者 X 帖里（43、46）——条目把「仓库怎么写的」和「帖子怎么说的」分开标，读者才知道哪条能当事实、哪条只能当线索。只收有明确开源授权的项目：41/42/48 无 LICENSE、47 仅第三方转述，已移出正式条目，见 [内部候选清单](../candidates.md)（不计入本库统计）。

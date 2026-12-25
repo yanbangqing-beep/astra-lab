@@ -1,6 +1,6 @@
 # Astra Lab
 
-**An index of open-source projects, tools and brief templates built with GPT-6.3 Astra** — each entry carries a source, a license where one is confirmed, and a plain note on whether the model's part is verified. English first; the Chinese edition lives in [README.zh-CN.md](README.zh-CN.md), and `README.en.md` redirects here.
+**An index of open-source projects, tools and brief templates built with GPT-6.3 Astra** — each entry carries a source, a license where one is confirmed, and a plain note on whether the model's part is verified. English first; the Simplified Chinese edition lives in [README.zh-CN.md](README.zh-CN.md), and `README.en.md` redirects here.
 
 > Updated 2026-12-26 · 44 entries (28 builds + 11 tools and infrastructure + 5 research and tests) · 5 brief templates · every entry sourced · 5 new entries (40, 43, 45, 46 builds; 44 tool)
 
@@ -22,7 +22,7 @@ Full details — notes, English line, sources, model attribution and license cav
 | --- | --- | --- |
 | [MeTube](https://willfrancis.com/gpt-6-3-astra-review/) | Blind-test YouTube titles & thumbnails in a fake feed | not stated |
 | [ReelDrop](https://willfrancis.com/gpt-6-3-astra-review/) | A Mac YouTube downloader built in ~10 minutes | not stated |
-| [配音工作台](https://willfrancis.com/gpt-6-3-astra-review/) | Record narration freely; model retimes animation & captions to it | not stated |
+| [Voiceover Workbench](https://willfrancis.com/gpt-6-3-astra-review/) | Record narration freely; model retimes animation & captions to it | not stated |
 | [Academic Figure Generator](https://github.com/Fanglei-Liu/Academic-Figure-Generator-OpenAI) | Paper passages → editable scientific figures (local SVG/PDF) | not stated |
 
 ### B · Browser games & 3D scenes
@@ -31,12 +31,12 @@ Full details — notes, English line, sources, model attribution and license cav
 | --- | --- | --- |
 | [Storm Passage](https://willfrancis.com/gpt-6-3-astra-review/) | A playable storm-sailboat game from one prompt in ~18 min | not stated |
 | [Inside Music Studio](https://willfrancis.com/gpt-6-3-astra-review/) | Demucs stems turned into a fly-through 3D terrain | not stated |
-| [织物实验室 filament](https://x.com/liyue_ai/status/2126338898959958133) | A tearable-cloth interactive toy (Chinese case) | not stated |
+| [Fabric Lab (filament)](https://x.com/liyue_ai/status/2126338898959958133) | A tearable-cloth interactive toy (Chinese case) | not stated |
 | [Melee Royale](https://x.com/neelmango/status/2099529789833113601) | An old GameCube game rebuilt as a 100-player browser battle royale | not stated |
-| [四驱车游戏 storm-race](https://x.com/BubuStd/status/2096587056755638553) | A playable Three.js remake of the childhood Mini-4WD IP | not stated |
-| [单文件海洋生存游戏](https://x.com/TokenGremlin/status/2123973599488798865) | Blender assets → Three.js packed into one self-contained HTML | not stated |
-| [3D 飞行游戏 + Hyper3D Rodin](https://x.com/alex_prompter/status/2101609011238060251) | Hyper3D Rodin over MCP; model generates 3D models and assembles a game | not stated |
-| [One Shot 游戏两连测](https://github.com/Ayi1337/gpt6-astra-one-shot-games) | Two one-shot games; original prompts and outputs published | not stated |
+| [Mini-4WD Racer (storm-race)](https://x.com/BubuStd/status/2096587056755638553) | A playable Three.js remake of the childhood Mini-4WD IP | not stated |
+| [Single-file Ocean Survival](https://x.com/TokenGremlin/status/2123973599488798865) | Blender assets → Three.js packed into one self-contained HTML | not stated |
+| [3D Flying Game + Hyper3D Rodin](https://x.com/alex_prompter/status/2101609011238060251) | Hyper3D Rodin over MCP; model generates 3D models and assembles a game | not stated |
+| [One Shot Games ×2](https://github.com/Ayi1337/gpt6-astra-one-shot-games) | Two one-shot games; original prompts and outputs published | not stated |
 | [Gensokyo-3D](https://github.com/Chaotic-Pendulum/Gensokyo-3D) | A procedurally built Gensokyo world: 33 regions, 2,863 enterable rooms | MIT |
 | [salmon-run](https://github.com/petergpt/salmon-run) | A salmon swimming upstream in WebGPU, with a 30-second film | MIT |
 | [DUT-Modeling](https://github.com/ruihong1109-ctrl/DUT-Modeling) | 24 h persistent mode rebuilds a full university campus in Blender | code MIT / model CC BY 4.0 |
@@ -47,10 +47,10 @@ Full details — notes, English line, sources, model attribution and license cav
 
 | Project | Description | License |
 | --- | --- | --- |
-| [3D 足球回放](https://willfrancis.com/gpt-6-3-astra-review/) | A 3D reconstruction of a TV football goal with movable camera | not stated |
-| [网球回合 → 3D 轨迹](https://openai.com/index/introducing-gpt-6-3-astra/) | Racket-hit sounds used to recover a ball's 3D trajectory (official demo) | not stated |
-| [英国 3D 天气地图](https://willfrancis.com/gpt-6-3-astra-review/) | A flyable 3D weather map of Britain with a scrubbable forecast | not stated |
-| [22 页 PowerPoint](https://willfrancis.com/gpt-6-3-astra-review/) | A 22-slide deck with model-sourced imagery and narrative pacing | not stated |
+| [3D Football Replay](https://willfrancis.com/gpt-6-3-astra-review/) | A 3D reconstruction of a TV football goal with movable camera | not stated |
+| [Tennis Rally → 3D Trajectory](https://openai.com/index/introducing-gpt-6-3-astra/) | Racket-hit sounds used to recover a ball's 3D trajectory (official demo) | not stated |
+| [UK 3D Weather Map](https://willfrancis.com/gpt-6-3-astra-review/) | A flyable 3D weather map of Britain with a scrubbable forecast | not stated |
+| [22-slide PowerPoint Deck](https://willfrancis.com/gpt-6-3-astra-review/) | A 22-slide deck with model-sourced imagery and narrative pacing | not stated |
 | [Liar Liar](https://github.com/Vheissu/liarliar) | A local-first video review tool flagging gesture/speech mismatches | not stated |
 | [nanolize](https://github.com/NVlabs/nanolize) | NVlabs' Code2Video pipeline: a written brief → a 4K code-generated film | Apache-2.0 |
 | [anime-train](https://github.com/noircpu/anime-train) | A 33-second Kamakura crossing anime scene; 7,315 lines of Python by Astra | src MIT / Blender CC BY 4.0 |
@@ -59,7 +59,7 @@ Full details — notes, English line, sources, model attribution and license cav
 
 | Project | Description | License |
 | --- | --- | --- |
-| [对话设备原型](https://x.com/OpenAI/status/2117692477947641954) | An OpenAI device prototype (enclosure/PCB/UI) designed with Astra in a week | not stated |
+| [Conversation Device Prototype](https://x.com/OpenAI/status/2117692477947641954) | An OpenAI device prototype (enclosure/PCB/UI) designed with Astra in a week | not stated |
 | [Sloop Studio](https://willfrancis.com/gpt-6-3-astra-review/) | Programming a $60 hardware synth; 71 params & 16 steps read back identical | not stated |
 | [BarkLM](https://github.com/GudevPatrik/BarkLM) | An 18 ms on-device dog-bark detector feeding Astra's intent classifier | MIT |
 | [blood-pico](https://github.com/chalkers/blood-pico) | A bare-metal Blood-language Game Boy (DMG) emulator on a Pico (RP2350) | MIT |
@@ -68,8 +68,8 @@ Full details — notes, English line, sources, model attribution and license cav
 
 | Project | Description | License |
 | --- | --- | --- |
-| [周日填字游戏](https://willfrancis.com/gpt-6-3-astra-review/) | A same-prompt multi-model blind test: Astra wins at 17.5/20 | not stated |
-| [官方端到端三连](https://openai.com/index/introducing-gpt-6-3-astra/) | A web page that only makes sense written start-to-finish | not stated |
+| [Sunday Crossword](https://willfrancis.com/gpt-6-3-astra-review/) | A same-prompt multi-model blind test: Astra wins at 17.5/20 | not stated |
+| [Official End-to-end Trio](https://openai.com/index/introducing-gpt-6-3-astra/) | A web page that only makes sense written start-to-finish | not stated |
 
 ### F · Tools & infrastructure built for the model
 
@@ -81,7 +81,7 @@ Full details — notes, English line, sources, model attribution and license cav
 | [codex-pooler](https://github.com/icoretech/codex-pooler) | A self-hosted Codex gateway (Elixir) for a team | not stated |
 | [ModelTrace](https://github.com/xqy2006/ModelTrace) | An active attribution tool asking first: is this really that model? | not stated |
 | [Astra-Ares](https://github.com/miuuyy/Astra-Ares) | Dynamically raising reasoning effort per task | not stated |
-| [若存 RuoCun](https://github.com/hmmgotit/RuoCun) | A coding agent taught through a Chinese course (21 chapters) | not stated |
+| [RuoCun](https://github.com/hmmgotit/RuoCun) | A coding agent taught through a Chinese course (21 chapters) | not stated |
 | [101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) | 16 Agent Skills + 10 AGENTS.md rules to change Astra's working habits | MIT |
 | [astra-lint](https://github.com/Gipppp121/astra-lint) | A static linter for AGENTS.md, SKILL.md and Codex config | MIT |
 | [unity-codex-astra-games](https://github.com/akhilm2223/unity-codex-astra-games) | Codex skills + C# tools that actually look at Unity's Game view | MIT |

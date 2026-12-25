@@ -76,8 +76,9 @@
 
 ## 文件 · Files
 
-- `README.md` — 中文主入口：一句话价值、最新开源项目、五条上手路径、5 个模板、结论与收录标准
-- `README.en.md` — English edition of the same
+- `README.md` — English main entry: one-line value, project index (44 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
+- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 44 条、最新收录、五条上手路径、简报模板）
+- `README.en.md` — alias of README.md（旧英文链接，保留兼容）
 - `catalog/01-official.md` — 发布信息、能力边界、持续模式怎么开
 - `catalog/02-projects.md` — 全部分条目（44 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
 - `catalog/03-briefs.md` — 5 个简报模板（A–E）+ 通用三条

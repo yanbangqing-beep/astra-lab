@@ -4,7 +4,7 @@
 The 768x1344 incident in the sibling H3 repo happened because a number was edited in one
 table and carried to another by hand. Here the same class of bug is cheap to prevent: the
 catalogue owns the entry count, and every "N 条（a 个案例 + b 个工具 + c 条研究）" in the
-READMEs must both sum to that count and match it.
+READMEs (English and Chinese) must both sum to that count and match it.
 
     python3 scripts/check-counts.py          # exit 1 on mismatch
 """
@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "catalog" / "02-projects.md"
 SOURCES = ROOT / "sources.md"
-READMES = [ROOT / "README.md", ROOT / "README.en.md"]
+READMES = [ROOT / "README.md", ROOT / "README.zh-CN.md"]
 
 catalog_text = CATALOG.read_text(encoding="utf-8")
 entries = len(re.findall(r"^### \d+\.", catalog_text, re.M))

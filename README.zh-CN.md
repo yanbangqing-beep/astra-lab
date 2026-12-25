@@ -1,0 +1,172 @@
+# Astra Lab
+
+**把别人用 GPT-6.3 Astra 做成的开源项目、工具和派单写法，收成一份能直接复用的索引。** 每条都带来源；能确认许可证的写明，许可不明如实标注「未标注」，并说明 2026-12-25 起新增条目必须有明确开源许可。中文版在这里；英文主入口是 [README.md](README.md)。
+
+> 更新：2026-12-26 · 44 条（28 个案例 + 11 个工具与基建 + 5 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 5 条（40 案例 / 43 案例 / 45 案例 / 46 案例 / 44 工具）
+
+模型于 **2026-12-11** 发布，在 ChatGPT、Codex 和 API 上线（模型名 `gpt-6.3-astra`）。这个仓库不追新闻，只收集**能被再次派活的样本**：别人做成了什么、用了什么栈、简报怎么写的、怎么判断做完了。数字默认是作者自报、我们未复现；核过的会写明。
+
+给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 44 条压成一页，含分组、文件说明与引用规则。
+
+**本页导航**：[项目索引](#项目索引) · [最新收录](#最新收录) · [五条上手路径](#五条上手路径) · [简报模板 A–E](#简报模板-ae) · [一个例子](#一个例子从我想做到派单) · [收录标准](#收录标准) · [更新节奏](#更新节奏) · [许可](#许可)
+
+---
+
+## 项目索引
+
+完整说明（要点、英文一句、来源、模型归属与许可口径）在 [项目库](catalog/02-projects.md)。**项目名直达真实仓库**；没有仓库的，项目名直达原始来源（作者帖、实测文章、官方发布页或可玩 demo）。**许可**只在确认时写；「未标注」表示该条目没有可确认的许可。1–39 号条目按收录时原样保留。
+
+### A · 评审台与小工具
+
+| Project | Description | License |
+| --- | --- | --- |
+| [MeTube](https://willfrancis.com/gpt-6-3-astra-review/) | 盲测 YouTube 选题：把候选标题封面混进真实信息流 | 未标注 |
+| [ReelDrop](https://willfrancis.com/gpt-6-3-astra-review/) | Mac 上的 YouTube 下载器，一句话要求、约十分钟产出 | 未标注 |
+| [配音工作台](https://willfrancis.com/gpt-6-3-astra-review/) | 先自由语速录音，再让模型把动画与字幕对齐到实际时间点 | 未标注 |
+| [Academic Figure Generator](https://github.com/Fanglei-Liu/Academic-Figure-Generator-OpenAI) | 论文段落 → 可编辑科研示意图（本地 SVG/PDF/draw.io） | 未标注 |
+
+### B · 浏览器游戏与 3D 场景
+
+| Project | Description | License |
+| --- | --- | --- |
+| [Storm Passage](https://willfrancis.com/gpt-6-3-astra-review/) | 一句提示约 18 分钟出一个浏览器可玩的暴风雨帆船游戏 | 未标注 |
+| [Inside Music Studio](https://willfrancis.com/gpt-6-3-astra-review/) | 把 Demucs 拆出的 6 轨做成可飞进去的 3D 地形 | 未标注 |
+| [织物实验室 filament](https://x.com/liyue_ai/status/2126338898959958133) | 可以上手撕的布料互动游戏，中文案例 | 未标注 |
+| [Melee Royale](https://x.com/neelmango/status/2099529789833113601) | 25 年前的 GameCube 游戏改成 100 人网页大逃杀 | 未标注 |
+| [四驱车游戏 storm-race](https://x.com/BubuStd/status/2096587056755638553) | 童年 IP《爆走兄弟》的 Three.js 可玩复刻 | 未标注 |
+| [单文件海洋生存游戏](https://x.com/TokenGremlin/status/2123973599488798865) | Blender 资产 → Three.js → 一个自包含 HTML | 未标注 |
+| [3D 飞行游戏 + Hyper3D Rodin](https://x.com/alex_prompter/status/2101609011238060251) | Hyper3D Rodin 经 MCP 接进 Codex，模型自建 3D 模型并组装游戏 | 未标注 |
+| [One Shot 游戏两连测](https://github.com/Ayi1337/gpt6-astra-one-shot-games) | 两次 one-shot 出游戏，原始 prompt 与产物一起公开 | 未标注 |
+| [Gensokyo-3D](https://github.com/Chaotic-Pendulum/Gensokyo-3D) | 程序化生成的东方幻想乡：33 区、2,863 间可开门室内 | MIT |
+| [salmon-run](https://github.com/petergpt/salmon-run) | 一片三文鱼在 WebGPU 里逆流而上，含 30 秒短片 | MIT |
+| [DUT-Modeling](https://github.com/ruihong1109-ctrl/DUT-Modeling) | 24 小时持续模式，从空场景重建大连理工凌水校区 | 代码 MIT / 模型 CC BY 4.0 |
+| [astra-char-motion](https://github.com/keijiro/astra-char-motion) | 没有动捕和动画片段，让机器人走路打拳 | 未标注 |
+| [blind-crest](https://github.com/zavrenn/blind-crest) | 头盔视角的 Three.js 摩托车竞速（1.87 km、三车、180 Hz） | MIT |
+
+### C · 音视频与多模态
+
+| Project | Description | License |
+| --- | --- | --- |
+| [3D 足球回放](https://willfrancis.com/gpt-6-3-astra-review/) | 从电视转播重建 3D 场景，可绕到另一侧看触球瞬间 | 未标注 |
+| [网球回合 → 3D 轨迹](https://openai.com/index/introducing-gpt-6-3-astra/) | 用每次击球的声音推算球的 3D 飞行路径（官方 demo） | 未标注 |
+| [英国 3D 天气地图](https://willfrancis.com/gpt-6-3-astra-review/) | 可飞越苏格兰高地的 3D 天气页，预报可前后拨 | 未标注 |
+| [22 页 PowerPoint](https://willfrancis.com/gpt-6-3-astra-review/) | 22 页演示文稿：模型自己配图并设计叙事节奏 | 未标注 |
+| [Liar Liar](https://github.com/Vheissu/liarliar) | 逐帧对照手势与话语的视频审讯工具，本地优先 | 未标注 |
+| [nanolize](https://github.com/NVlabs/nanolize) | NVlabs 多智能体流水线：文字 brief → 4K 代码生成影片 | Apache-2.0 |
+| [anime-train](https://github.com/noircpu/anime-train) | 33 秒镰仓踏切动漫镜头，7,315 行 Python 由 Astra 写 | src MIT / Blender CC BY 4.0 |
+
+### D · 硬件与制造
+
+| Project | Description | License |
+| --- | --- | --- |
+| [对话设备原型](https://x.com/OpenAI/status/2117692477947641954) | 一周内出外壳/电路/界面：OpenAI 成员用 Astra 做的对话设备 | 未标注 |
+| [Sloop Studio](https://willfrancis.com/gpt-6-3-astra-review/) | 给 60 美元硬件合成器编程：71 个设置、16 步序列读回一致 | 未标注 |
+| [BarkLM](https://github.com/GudevPatrik/BarkLM) | 树莓派 5 上 18 ms 听狗叫，再让 Astra 猜它要什么 | MIT |
+| [blood-pico](https://github.com/chalkers/blood-pico) | Blood 语言裸机跑 Game Boy 模拟器（RP2350） | MIT |
+
+### E · 编码与推理压力测试
+
+| Project | Description | License |
+| --- | --- | --- |
+| [周日填字游戏](https://willfrancis.com/gpt-6-3-astra-review/) | 同题多模型盲评：Astra 平均 17.5/20 险胜 | 未标注 |
+| [官方端到端三连](https://openai.com/index/introducing-gpt-6-3-astra/) | 一次从头到尾写完才有意义的网页 | 未标注 |
+
+### F · 给模型做的工具与基建
+
+| Project | Description | License |
+| --- | --- | --- |
+| [FreeHand](https://github.com/microsoft/FreeHand) | 把 harness 砍到只剩一个 bash 工具 | 未标注 |
+| [ldraw-nova](https://github.com/anteloc/ldraw-nova) | 把「做个乐高模型」做成一整条 agent 流水线 | 未标注 |
+| [codex-astra-luna-orchestrator](https://github.com/donvito/codex-astra-luna-orchestrator) | Astra 当大脑、Luna 当手的 Codex profile 安装器 | 未标注 |
+| [codex-pooler](https://github.com/icoretech/codex-pooler) | 自托管 Codex 网关（Elixir），团队共用一个入口 | 未标注 |
+| [ModelTrace](https://github.com/xqy2006/ModelTrace) | 主动归因工具：先问一句「这真是那个模型吗」 | 未标注 |
+| [Astra-Ares](https://github.com/miuuyy/Astra-Ares) | 按任务动态调推理强度（reasoning effort） | 未标注 |
+| [若存 RuoCun](https://github.com/hmmgotit/RuoCun) | 一个用中文课教出来的 coding agent（21 章课程） | 未标注 |
+| [101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) | 16 个 Agent Skills 给 Astra 换一套工作习惯 | MIT |
+| [astra-lint](https://github.com/Gipppp121/astra-lint) | 读 AGENTS.md 之前先给规则做体检 | MIT |
+| [unity-codex-astra-games](https://github.com/akhilm2223/unity-codex-astra-games) | 让 Codex 真去看 Unity 的 Game 视图 | MIT |
+| [TEMPU](https://github.com/ethanplusai/tempu) | 给 Codex 在 DAW 里干活的工具，不是 Astra 自制作品 | MIT（$29 安装包） |
+
+### G · 研究：把模型当被试
+
+| Project | Description | License |
+| --- | --- | --- |
+| [RoboICL](https://github.com/Mosi-AI/RoboICL) | 少样本学机器人操作（RoboDojo 基准） | 未标注 |
+| [PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 让机器人 agent 少花 token 多拿成功率 | 未标注 |
+| [awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel) | 90 条侧信道动手测试：笔杆、按键声、反光、唇读 | 未标注 |
+
+---
+
+## 最新收录
+
+2026-12-26 最新收录的 5 条（详见 [项目库](catalog/02-projects.md)）：
+
+| Project | Description | License |
+| --- | --- | --- |
+| [nanolize](https://github.com/NVlabs/nanolize) | NVlabs 多智能体 Code2Video 流水线：文字 brief → 4K 代码生成影片（混合模型，非 Astra 独家） | Apache-2.0 |
+| [blood-pico](https://github.com/chalkers/blood-pico) | 树莓派 Pico (RP2350) 上的 Blood 语言裸机 Game Boy 模拟器；Astra 证据只在作者 X 帖 | MIT |
+| [TEMPU](https://github.com/ethanplusai/tempu) | 给 Codex（默认 `gpt-6.3-astra`）在开源 macOS DAW 里干活的工具，不是 Astra 自制作品 | MIT（$29 安装包） |
+| [anime-train](https://github.com/noircpu/anime-train) | 镰仓踏切 33 秒动漫镜头；7,315 行 Python 由 Astra 在 Voyager 里写 | src MIT / Blender CC BY 4.0 |
+| [blind-crest](https://github.com/zavrenn/blind-crest) | 头盔视角的 Three.js 摩托车竞速；Astra 归属仅见作者 X 帖，仓库无字样 | MIT |
+
+近期还值得先看：[awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel)（90 条侧信道测试）· [unity-codex-astra-games](https://github.com/akhilm2223/unity-codex-astra-games) · [101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) · [astra-lint](https://github.com/Gipppp121/astra-lint) · [DUT-Modeling](https://github.com/ruihong1109-ctrl/DUT-Modeling)
+
+---
+
+## 五条上手路径
+
+| 你想做的 | 从哪开始 | 典型产出 |
+| --- | --- | --- |
+| 网页、小工具、内部评审台 | [简报模板 C](catalog/03-briefs.md) + [工具链](catalog/04-toolchain.md) | 单文件 HTML、Vercel/Pages 部署的站点 |
+| 浏览器游戏、3D 场景 | [项目库·游戏与 3D](catalog/02-projects.md#b) + 持续模式 | Three.js 网页游戏、可交互 3D 回放（含 `blind-crest`、`Gensokyo-3D`） |
+| 视频、动画、配音；代码生成 3D 影片 | [项目库·音视频](catalog/02-projects.md#c)（`nanolize` / `anime-train`）+ 原生音视频输入 | 动画、口型对齐、素材再剪辑、Blender 影片 |
+| 硬件、实体制造 | [简报模板 E](catalog/03-briefs.md) + [项目库·D 组](catalog/02-projects.md#d)（`blood-pico`） | 外壳/电路/固件原型（仍需人工评审） |
+| 想让模型更好用：换壳、编排、接线、验真 | [工具与基建 F 组](catalog/02-projects.md#f-给模型做的工具与基建不是产出是让别人用上它的东西)（含 `TEMPU`：把 Codex 接进 DAW） | harness 配置、多 agent 拓扑、自托管网关、归因工具、DAW 工作台 |
+
+> 手机上表格会横向滚动；也可以直接点 [项目库目录](catalog/02-projects.md) 按组找条目。
+
+---
+
+## 简报模板 A–E
+
+直接复制就能派单，每个都带"什么时候用 / 怎么算做完 / 常见失败"：[catalog/03-briefs.md](catalog/03-briefs.md)
+
+- **A · 结果倒推式**：你说不清要什么，但知道"拿到结果后我会做什么"——先让它造一个能让你做那个判断的东西（例：MeTube 盲测台）。
+- **B · 验收函数派单**：开持续模式前，把"什么算做完"写成可判定的数字（例：28 次试跑全部完赛）。
+- **C · 造一个评审台**：做审美/文案选择时，先造匿名的、可打乱的对比界面再让你选。
+- **D · 多模态对齐**：有参考视频/录音，要产出字幕、动画或剪辑点——以实际语速为准，给毫秒时间码与依据。
+- **E · 分段交付（3D / 硬件）**：实体或复杂装配分四段交付，每段给可验证产物（STL、框图、可点原型）。
+
+---
+
+## 一个例子：从"我想做"到"派单"
+
+Will Francis 想给 YouTube 选题做标题和封面测试。他的做法不是"帮我写 10 个标题"，而是把**拿到标题之后要做的那一步**也交给模型：把候选放进一个假的 YouTube 信息流里，和真实竞品视频混排，用"我自己会不会点"来选。
+
+模型于是造了 **MeTube**：可打乱信息流、逐条换封面换标题、把选中的组合存下来。他没要求过这个工具，也没在自定义指令里写"请顺便造工具"。
+
+这类"顺手造评审台"的产出，在项目库里出现了很多次 —— 它通常是模型对**真实意图**的推断，而不是对字面指令的服从。这就是为什么简报里值得写清"我拿到结果后的下一个动作"。
+
+---
+
+## 收录标准
+
+**收：** 有可访问产出（链接/视频/仓库）· 标注模型版本（6.3 与 6.x 分开标）· 有作者与日期 · 写了技术栈或简报方式 · 有可复用的判断。**自 2026-12-25 起，新增条目还要求有明确的开源许可，且模型归属有可核证据**（仓库文档或作者一手帖）；更早的 1–39 号条目保持原样、不改动。
+
+**不收：** 纯跑分截图 · 无法核实的"我朋友做的" · 只有一句"太强了"的转发 · 已删除或打不开的链接。
+
+同一个案例如果只有演示视频、没有产出地址，会在条目里标 `视频`，不会写成 `可玩`。
+
+**收录后会通知作者**：每条新条目都会去作者仓库开一条校对 issue，说明我们写了什么、数字取自哪里（默认「未复现」）、以及可以要求改措辞或下架。条目里不写作者没说过的话，被指出错误就当场改。
+
+## 贡献
+
+开 issue 或 PR，附：产出链接、模型版本、作者、日期、一句话说明"它解决了什么"。缺任何一项都会被要求补齐，不猜。
+
+## 更新节奏
+
+每周扫描一次新增产出：先跑 `python3 scripts/find-candidates.py`（宽范围搜 → 去重 → 剔掉已在库里的与不收的品类 → 按星数出表），人工复核后追加进 [项目库](catalog/02-projects.md)，更新顶部计数与日期；`scripts/check-counts.py` 拦计数漂移，`scripts/check-links.sh` 负责查失效链接（x.com / reddit 等有反爬的站点会跳过）。投稿走 [issue 表单](.github/ISSUE_TEMPLATE/submit-project.yml)。
+
+## 许可
+
+文字内容 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；引用他人的项目、截图、视频版权归原作者，本仓库只做索引与转述。

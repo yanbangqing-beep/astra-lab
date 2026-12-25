@@ -53,6 +53,16 @@
 | S47 | [0xDipper：给 Astra 一张图，15 秒《赛博朋克 2077》](https://x.com/0xDipper_pol/status/2136210282552734107) | 一手 | 12-25 | 42 号条目；46 辆飞行车 / 0 剪辑；引用其长文《GPT-6.3 Astra 3D Studio on My Mac》 |
 | S48 | [Chalkers：问 GPT-6.3-Astra Blood 能否跑在 Pico 上](https://x.com/chalkers/status/2136177590138556716) | 一手 | 12-25 | 43 号条目；Astra 使用证据只在此帖；2048-gb on Blood Boy / RP2350 / 2.8 寸触摸屏 |
 | S49 | [bei351009016：nano-code2video 中文转述帖](https://x.com/bei351009016/status/2136277335330734523) | 二手 | 12-25 | 40 号条目；中文转述，仅作传播参考，数字以 S42/S46 为准 |
+| S50 | [ethanplusai/tempu](https://github.com/ethanplusai/tempu) | 仓库 | 12-25 | 44 号条目；README（Codex starts with GPT-6.3 Astra；MIT source；$29 官方下载）；MIT；未安装 |
+| S51 | [noircpu/anime-train](https://github.com/noircpu/anime-train)（默认分支 `release`） | 仓库 | 12-25 | 45 号条目；README、CREDITS.md；src/ 代码 MIT、Blender 文件/循环/静帧 CC BY 4.0、无声片仅可看；未安装 |
+| S52 | [zavrenn/blind-crest](https://github.com/zavrenn/blind-crest) | 仓库 | 12-25 | 46 号条目；README、AGENTS.md 等全树扫描无 Astra 字样；MIT；未安装 |
+| S53 | [ethanplusai/downhill](https://github.com/ethanplusai/downhill) | 仓库 | 12-25 | 47 号条目；README 未提模型；MIT；未安装 |
+| S54 | [thefuturrjfhejh/aurora-atelier](https://github.com/thefuturrjfhejh/aurora-atelier) | 仓库 | 12-25 | 48 号条目；README 仅写 built with OpenAI Codex；无 LICENSE 文件；未安装 |
+| S55 | [Ethan：为什么做 TEMPU（GPT 6.3 Astra 擅长做音乐）](https://x.com/ethanplusai/status/2133188141305733564) | 一手 | 12-16 | 44 号条目；作者本人 X 帖；42.4K 浏览 |
+| S56 | [EZ：开源整套动漫场景（GPT-6.3 Astra 写的）](https://x.com/EZheng66099/status/2135376971337224628) | 一手 | 12-22 | 45 号条目；作者本人 X 帖；7,315 行 Python、23 版迭代；22.1K 浏览 |
+| S57 | [Mohamed：Blind Crest 完全开源（Three.js r188 + GPT-6.3 Astra）](https://x.com/zavrenn/status/2135122006789988602) | 一手 | 12-22 | 46 号条目；Astra 归属仅见作者本人 X 帖；10.6K 浏览 |
+| S58 | [AI Gaming：Astra 6.3 与 Opus 5.6 做了 Downhill（引作者 Reddit 帖）](https://x.com/AIVideoGaming/status/2136205285693788647) | 二手 | 12-24 | 47 号条目；第三方转述+引作者 Reddit 帖；Opus 5.6 建渲染器、Astra 6.3 做性能/集成/测试 |
+| S59 | [Sad Albert：持久模式整夜（约 7 小时）做出赛车游戏并开源](https://x.com/SadAlbert10/status/2133264841557324229) | 一手 | 12-17 | 48 号条目；作者本人 X 帖，引用其 12-12 原帖（GPT-6.3 Astra + Persistent Mode）|
 
 ## 核实说明
 
@@ -63,11 +73,18 @@
 - 24–29 同上，均未安装未跑；26 号引的是项目页自述，论文正文未读；28/29 的评测数为作者自测。
 - 30–39 为 2026-12-20 周更新增，全部来自仓库 README 与 curl 实测链接，未安装、未复现；星数为 2026-12-20 时点；33 号仓库无许可证文件。
 - S16/S17 是聚合列表，数量级用于判断"热度"，未采信其中任何单条事实。
-- 12-25 新增的 40–43 号：均在 2026-12-25 用 Ego Lite 打开 X 一手帖、并用 `gh api` 读了各自仓库的 README 与关键文件（未 clone、未安装、未跑任何被收录项目的代码）；数字为作者自报、未复现。
+- 12-25 新增的 40–48 号：均在 2026-12-25 用 Ego Lite 打开 X 一手帖、并用 `gh api` 读了各自仓库的 README 与关键文件（未 clone、未安装、未跑任何被收录项目的代码）；数字为作者自报、未复现。
 - 40 号是**混合模型 harness**：`RESULTS.md` 写 Rally 的 settings 为 authors Claude（`claude-fable-5-2`，xhigh）、其他席位 Codex `gpt-6.3-astra`（effort 未记录），553 个会话（306 Claude / 247 Codex）；"Astra 也能做到"是作者帖的说法，不代表全程用 Astra。RESULTS 的 17 次开发 run 作者席位才是 `gpt-6.3-astra`（ultra）。
 - 41 号名为 "Astra" 但团队是混合的：README 角色表与 `studio/atlas/CREDITS.md` 写 Astra 是 lead modeller / 组装最终镜头，Opus 5.5 做早期 Atlas、Opus 5.6 实现修订几何，Fable 5.2 与 Opus 5.6 做研究与评审。
 - 42 号与 41 号同源（README 致谢 0xCodez/astra-3d-studio），不重复收录；43 号 README/docs 无 GPT/Astra 字样，模型归属仅来自 S48，**未独立核实**。
 - 41、42、43 号仓库无 LICENSE 文件（GitHub license: null）；40 号 Apache-2.0（main/LICENSE），`code2video-rally` 分支自身无 LICENSE、沿用主许可。
+- 12-25 追加的 44–48 号（第二个 commit）：同样只读仓库 README/关键文件与 X 帖（Ego Lite + oEmbed 复核），未 clone、未安装、未跑任何被收录项目的代码；数字为作者自报、未复现。
+- 44 号 TEMPU：README 写 `Codex starts with GPT-6.3 Astra`，但**模型不是硬绑**（也可接 Claude Code / 本地 Ollama qwen3:8b / 可选 Google Lyria 4）；源码 MIT 免费，官方下载版 $29（Voyage Studios LLC）。
+- 45 号 Anime Train：场景代码是 Astra（Voyager 里按作者笔记写）；两个人物不在 Blender 场景里（Krea 3 出图 + Seedance 2.6 动画），幕后片是 Claude Opus 5.6 补渲染与剪辑。许可分三层：`src/` MIT、Blender 文件/循环/静帧 CC BY 4.0、两部无声片仅可观看。
+- 46 号 blind-crest：**仓库内无 Astra 字样**（README/AGENTS.md 等 md/txt/json 全树扫描未命中），模型归属**仅见作者本人 X 帖**，未独立核实。
+- 47 号 Downhill：README 未提任何模型；**分工出自 X 上第三方 @AIVideoGaming 的转述并引用作者 Ethan 的 Reddit 帖**（Opus 5.6 建实时 3D 渲染器，Astra 6.3 做性能/集成/测试），未独立核实。作者 Ethan 与 44 号 TEMPU 同一人。
+- 48 号 Aurora 5 · Atelier：README 只写 `built with OpenAI Codex`，未提模型名；**Astra 6.3 + 持久模式（约 7 小时）来自作者 X 帖**（12-17 帖引 12-12 原帖），未独立核实。仓库无 LICENSE 文件。
+- 44 号 187★、45 号 54★、46 号 25★、47 号 22★、48 号 2★ 均为 2026-12-25 抓取时点。
 - 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
 
 ## 版权

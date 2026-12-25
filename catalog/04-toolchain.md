@@ -1,6 +1,6 @@
 # 04 · 工具链
 
-产出形态决定工具链。这份表是从最早的 18 条案例里归纳出来的"最少必要栈"，不是全家桶（后来补的 40–43 号走的是 Blender / 代码生成影片 / 裸机硬件，见 [02 · 项目库](02-projects.md) 对应组）。
+产出形态决定工具链。这份表是从最早的 18 条案例里归纳出来的"最少必要栈"，不是全家桶（后来补的 40–48 号走的是 Blender / 代码生成影片 / 裸机硬件 / 原生 Metal 等，见 [02 · 项目库](02-projects.md) 对应组）。
 
 ## 入口
 
@@ -17,6 +17,8 @@
 | 层 | 常用 | 用在哪 |
 | --- | --- | --- |
 | 交互/3D | **Three.js** | 最早的 B 组 7 个游戏/3D 案例里 5 个用它；浏览器即开即玩 |
+| 原生游戏（47 号起） | **Objective-C++ / Metal** | 不靠 Unity / Unreal / Blender，引擎从零写；参考 [47 Downhill](02-projects.md#47-downhill--apple-silicon-原生单板滑雪游戏objective-c--metal--63) |
+| 音乐工作台（44 号起） | **Swift / macOS + Codex（默认 GPT-6.3 Astra）** | 时间线旁的 agent 对话，可接 Codex / Claude Code / 本地 Ollama；参考 [44 TEMPU](02-projects.md#44-tempu--让-codex默认-gpt-63-astra在时间线旁边做音乐--63) |
 | 资产 | **Blender**（建模与模拟）+ 模型导出 glTF | 海洋生存游戏、飞行游戏 |
 | 音频 | **Demucs**（分轨） | Inside Music Studio 的 6 轨拆解 |
 | 外部生成器 | **MCP**（如 Hyper3D Rodin） | 让模型自己产 3D 模型再组装 |

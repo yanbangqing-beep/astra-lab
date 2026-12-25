@@ -2,7 +2,7 @@
 
 > GPT-6.3 Astra 创作与制造索引（中文优先，条目双语）。An index of things people built with GPT-6.3 Astra:
 > reusable briefs, toolchains and acceptance checks. Every entry carries a source link.
-> 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。
+> 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。许可证能确认时写明；自 2026-12-25 起的新增条目要求有明确开源许可，更早的 1–39 号条目保持原样。
 
 ## 内容 · What is in here (44 entries in 7 groups: A–G; counts: 28 builds + 11 tools and infrastructure + 5 research and tests)
 
@@ -79,12 +79,11 @@
 - `README.md` — 中文主入口：一句话价值、最新开源项目、五条上手路径、5 个模板、结论与收录标准
 - `README.en.md` — English edition of the same
 - `catalog/01-official.md` — 发布信息、能力边界、持续模式怎么开
-- `catalog/02-projects.md` — 全部分条目（44 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可）
+- `catalog/02-projects.md` — 全部分条目（44 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
 - `catalog/03-briefs.md` — 5 个简报模板（A–E）+ 通用三条
 - `catalog/04-toolchain.md` — 工具链与基建
 - `catalog/05-cost.md` — 套餐、社区实测成本账
 - `sources.md` — 每条来源（S1–S52），含未采用的同类索引与核实说明
-- `candidates.md` — 内部候选清单（未收录，不计入统计：41/42/48 无 LICENSE、47 仅第三方转述）
 - `NOTIFY.md` — 已通知作者表
 - 脚本：`scripts/find-candidates.py`（每周扫描候选）、`scripts/check-counts.py`（计数一致性，CI）、`scripts/check-links.sh`（失效链接扫描）、`scripts/check-links.sh` 的每周 CI 在 `.github/workflows/link-check.yml`
 

@@ -1,6 +1,6 @@
 # Astra Lab
 
-**把别人用 GPT-6.3 Astra 做成的开源项目、工具和派单写法，收成一份能直接复用的中文索引。** 每条都带来源、许可证与"能不能照着派活"的判断。
+**把别人用 GPT-6.3 Astra 做成的开源项目、工具和派单写法，收成一份能直接复用的中文索引。** 每条都带来源；能确认许可证的写明，并从 2026-12-25 起的新增条目要求有明确开源许可；每条都给出"能不能照着派活"的判断。
 **An index of things people built with GPT-6.3 Astra** — reusable briefs, toolchains and acceptance checks; Chinese-first, entries bilingual.
 
 > 更新：2026-12-25 · 44 条（28 个案例 + 11 个工具与基建 + 5 条研究与测试）· 5 个简报模板 · 每条都带来源 · 今日新增 5 条（40 案例 / 43 案例 / 45 案例 / 46 案例 / 44 工具）
@@ -19,7 +19,7 @@ The model shipped on **2026-12-11** — see [OpenAI's announcement](https://open
 
 ## 最新开源项目 · Latest open-source projects
 
-2026-12-25 新收录的 5 条（详见 [项目库](catalog/02-projects.md)）。每条一句话说清"是什么"，再给仓库。另：41/42/48 无 LICENSE 文件、47 仅第三方转述，已移出正式条目，见 [内部候选清单](candidates.md)。
+2026-12-25 新收录的 5 条（详见 [项目库](catalog/02-projects.md)）。每条一句话说清"是什么"，再给仓库。
 
 - **40 · [nano-code2video / nanolize](catalog/02-projects.md#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63)** — NVlabs 把"文字 brief → 4K 代码生成影片"做成了多智能体流水线；Rally in the Rain 单镜 40 秒，515 个 agent 会话 / $4,518.60 / 33 小时（混合模型，非 Astra 独家）。仓库：[NVlabs/nanolize](https://github.com/NVlabs/nanolize)（Apache-2.0）
 - **43 · [blood-pico](catalog/02-projects.md#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63)** — 用 Blood 语言在树莓派 Pico (RP2350) 裸机上写 Game Boy 模拟器；Astra 的使用证据只在作者 X 帖。仓库：[chalkers/blood-pico](https://github.com/chalkers/blood-pico)（MIT）
@@ -65,7 +65,6 @@ The model shipped on **2026-12-11** — see [OpenAI's announcement](https://open
 - [04 · 工具链](catalog/04-toolchain.md) — Codex、MCP、常用栈与部署
 - [05 · 额度与成本](catalog/05-cost.md) — 套餐、实测账本、什么时候会烧空
 - [来源清单](sources.md) — 全部 URL、日期、证据等级（S1–S52）
-- [内部候选清单](candidates.md) — 没收到正式条目里的项目（无 LICENSE 或仅第三方转述），仅内部记录、不计入统计
 - [llms.txt](llms.txt) — 给 agent 的一页版
 - [English README](README.en.md)
 
@@ -83,7 +82,7 @@ Will Francis 想给 YouTube 选题做标题和封面测试。他的做法不是"
 
 ## 收录标准 · What gets in
 
-**收：** 有可访问产出（链接/视频/仓库）· 标注模型版本（6.3 与 6.x 分开标）· 有作者与日期 · 写了技术栈或简报方式 · 有可复用的判断。
+**收：** 有可访问产出（链接/视频/仓库）· 标注模型版本（6.3 与 6.x 分开标）· 有作者与日期 · 写了技术栈或简报方式 · 有可复用的判断。**自 2026-12-25 起，新增条目还要求有明确的开源许可，且模型归属有可核证据**（仓库文档或作者一手帖）；更早的 1–39 号条目保持原样、不改动。
 
 **不收：** 纯跑分截图 · 无法核实的"我朋友做的" · 只有一句"太强了"的转发 · 已删除或打不开的链接。
 

@@ -66,10 +66,9 @@
 - 24–29 同上，均未安装未跑；26 号引的是项目页自述，论文正文未读；28/29 的评测数为作者自测。
 - 30–39 为 2026-12-20 周更新增，全部来自仓库 README 与 curl 实测链接，未安装、未复现；星数为 2026-12-20 时点；33 号仓库无许可证文件。
 - S16/S17 是聚合列表，数量级用于判断"热度"，未采信其中任何单条事实。
-- 12-25 新增条目：均在 2026-12-25 用 Ego Lite 打开 X 一手帖、并用 `gh api` 读了各自仓库的 README 与关键文件（未 clone、未安装、未跑任何被收录项目的代码）；数字为作者自报、未复现。**收录范围已收紧为「只收有明确开源授权的项目」**：41/42/48（无 LICENSE 文件）与 47（仅第三方转述、缺作者一手证据）已从正式条目移出，见 [candidates.md](candidates.md)（内部候选，不计入统计）；本表只保留正式条目的来源。
+- 12-25 新增条目：均在 2026-12-25 用 Ego Lite 打开 X 一手帖、并用 `gh api` 读了各自仓库的 README 与关键文件（未 clone、未安装、未跑任何被收录项目的代码）；数字为作者自报、未复现。**自 2026-12-25 起的每日新增条目，只收录有明确开源许可、且模型归属有可核证据的项目**；更早的 1–39 号条目保持原样（其中个别未在仓库附许可证文件的条目，原条目已有标注，不改动）。本表只列正式收录条目的来源。
 - 40 号是**混合模型 harness**：`RESULTS.md` 写 Rally 的 settings 为 authors Claude（`claude-fable-5-2`，xhigh）、其他席位 Codex `gpt-6.3-astra`（effort 未记录），553 个会话（306 Claude / 247 Codex）；"Astra 也能做到"是作者帖的说法，不代表全程用 Astra。RESULTS 的 17 次开发 run 作者席位才是 `gpt-6.3-astra`（ultra）。
 - 43 号 blood-pico 的 README/docs 无 GPT/Astra 字样，模型归属仅来自 S45（作者一手 X 帖），**未独立核实**；43 号仓库 MIT；40 号 Apache-2.0（main/LICENSE），`code2video-rally` 分支自身无 LICENSE、沿用主许可。
-- 41、42、48 号仓库无 LICENSE 文件（GitHub license: null），47 号仅第三方转述——四条均移入 [candidates.md](candidates.md)（内部候选，不计入统计），本表不再列它们的来源。
 - 12-25 追加的 44–46 号（第二个 commit 收录、第三个 commit 修正）：同样只读仓库 README/关键文件与 X 帖（Ego Lite + oEmbed 复核），未 clone、未安装、未跑任何被收录项目的代码；数字为作者自报、未复现。
 - 44 号 TEMPU（**工具，不是 Astra 自制作品**，归入 F 组）：README 写 `Codex starts with GPT-6.3 Astra`，代码里 `Web/activity.js` 的 `codex: 'gpt-6.3-astra'` 与 `Studio/AgentActivity.swift` 的 `primary = "gpt-6.3-astra"` 只是**默认模型**；也可接 Claude Code / 本地 Ollama qwen3:8b / 可选 Google Lyria 4，仓库没有任何「用 Astra 开发」的声明；源码 MIT 免费，官方下载版 $29（Voyage Studios LLC）。
 - 45 号 Anime Train：场景代码是 Astra（Voyager 里按作者笔记写）；两个人物不在 Blender 场景里（Krea 3 出图 + Seedance 2.6 动画），幕后片是 Claude Opus 5.6 补渲染与剪辑。许可分三层：`src/` MIT、Blender 文件/循环/静帧 CC BY 4.0、两部无声片仅可观看。

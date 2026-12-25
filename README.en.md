@@ -1,6 +1,6 @@
 # Astra Lab
 
-**A curated index of things built with GPT‑6.3 Astra** — open-source projects, tools and reusable briefs, each with a source, a licence and a plain judgement of whether you can brief it again. Bilingual: [中文主入口](README.md).
+**A curated index of things built with GPT‑6.3 Astra** — open-source projects, tools and reusable briefs, each with a source and a plain judgement of whether you can brief it again (licenses are stated when confirmed; from 2026-12-25 new entries must carry a clear open-source license). Bilingual: [中文主入口](README.md).
 
 > Updated 2026-12-25 · 44 entries (28 builds + 11 tools and infrastructure + 5 research and tests) · 5 brief templates · every entry sourced · 5 new entries today (40, 43, 45, 46 builds; 44 tool)
 
@@ -12,7 +12,7 @@ GPT‑6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-a
 
 ## Latest open-source projects · 最新开源项目
 
-Five entries added 2026-12-25 (details in the [project library](catalog/02-projects.md)). Separately: 41/42/48 have no LICENSE file and 47 is third-party-only, so they were moved out of the formal entries — see the [internal candidates list](candidates.md).
+Five entries added 2026-12-25 (details in the [project library](catalog/02-projects.md)):
 
 - **40 · [nano-code2video / nanolize](catalog/02-projects.md#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63)** — NVlabs' multi-agent pipeline turns a written brief into a 4K code-generated film; "Rally in the Rain" is one 40 s shot, 515 agent sessions / $4,518.60 / 33 h (mixed models, not Astra alone). Repo: [NVlabs/nanolize](https://github.com/NVlabs/nanolize) (Apache-2.0)
 - **43 · [blood-pico](catalog/02-projects.md#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63)** — a Game Boy emulator in the Blood language on a bare-metal Raspberry Pi Pico (RP2350); Astra's involvement is documented only in the author's X post. Repo: [chalkers/blood-pico](https://github.com/chalkers/blood-pico) (MIT)
@@ -56,7 +56,6 @@ Copy-paste briefs with acceptance checks: [catalog/03-briefs.md](catalog/03-brie
 - [04 · Toolchain](catalog/04-toolchain.md) — Codex, MCP, stacks, deployment
 - [05 · Quota and cost](catalog/05-cost.md) — official numbers vs community measurements
 - [Sources](sources.md) — every URL, date and evidence level (S1–S52)
-- [Internal candidates](candidates.md) — projects not in the formal entries (no LICENSE or third-party-only), kept for the record and not counted
 - [llms.txt](llms.txt) — one-page flattening for agents
 - [中文主入口](README.md)
 
@@ -74,7 +73,7 @@ That pattern — *infer the real intent, build the judging surface first* — re
 
 ## What gets in · 收录标准
 
-**In:** working output (link/video/repo) · model version labelled (6.3 vs 6.x kept separate) · author and date · stack or brief noted · something reusable.
+**In:** working output (link/video/repo) · model version labelled (6.3 vs 6.x kept separate) · author and date · stack or brief noted · something reusable. **From 2026-12-25, new entries must also have a clear open-source license and verifiable model attribution** (repo docs or the author's own post); earlier entries 1–39 are left as they were.
 
 **Out:** benchmark screenshots · unverifiable claims · "it's insane" reposts · dead links.
 

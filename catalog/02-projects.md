@@ -1,6 +1,6 @@
 # 02 · 项目库
 
-44 条（28 个案例 + 11 个工具与基建 + 5 条研究与测试），按"产出形态"分组。每条都给：做了什么、为什么放这里、来源；能算数的都写清口径。
+48 条（31 个案例 + 14 个工具与基建 + 3 条研究与测试），按"产出形态"分组。每条都给：做了什么、为什么放这里、来源；能算数的都写清口径。
 **编号按收录时间排，分组按产出形态**，所以个别组的编号不连续——顺手补进来的新条目不会让旧编号全体移位。
 标 **6.3** 的是这一代；标 **6.x** 的是前代 Astra（6 / 6.2），放进来是因为方法仍然照搬得动。
 
@@ -11,21 +11,21 @@
 
 <p align="center">
 <a href="#a">A 评审台</a> · <a href="#b">B 游戏/3D</a> · <a href="#c">C 音视频</a> · <a href="#d">D 硬件</a> · <a href="#e">E 压力测试</a> · <a href="#f">F 工具与基建</a> · <a href="#g">G 研究</a><br>
-<b>最新：</b><a href="#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63">40 nanolize</a> · <a href="#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63">43 blood-pico</a> · <a href="#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63">44 TEMPU（工具）</a> · <a href="#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63">45 Anime Train</a> · <a href="#46-blind-crest--头盔视角的-threejs-摩托车竞速--63">46 blind-crest</a>
+<b>最新：</b><a href="#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63">40 nanolize</a> · <a href="#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63">43 blood-pico</a> · <a href="#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63">44 TEMPU（工具）</a> · <a href="#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63">45 Anime Train</a> · <a href="#46-blind-crest--头盔视角的-threejs-摩托车竞速--63">46 blind-crest</a> · <a href="#47-micro-voice-isolation--rust-流式语音隔离只留离麦克风最近的人--63">47 micro-voice-isolation</a> · <a href="#48-goat-bench--盲测物理数据评史上最伟大运动员再恢复真名看偏见--63">48 GOAT-BENCH</a> · <a href="#49-versal--语言可控的跨本体机器人操作模型astra-当上层大脑--63">49 Versal</a> · <a href="#50-codex-gemini-config--给-codexastra30-规则做体检的全局配置与只读审计器--63">50 codex-gemini-config</a>
 </p>
 
 <details>
-<summary><b>展开全部 44 条目录（手机上点这里）</b></summary>
+<summary><b>展开全部 48 条目录（手机上点这里）</b></summary>
 
 | 组 | 条目 |
 | --- | --- |
 | [A · 评审台与小工具](#a) | [1 MeTube](#1-metube--youtube-选题盲测台--63) · [2 ReelDrop](#2-reeldrop--mac-上的-youtube-下载器--63) · [3 配音工作台](#3-配音工作台--先录人声动画回头对齐--63) · [27 Academic Figure Generator](#27-academic-figure-generator--论文段落--可编辑示意图--63) |
-| [B · 浏览器游戏与 3D 场景](#b) | [4 Storm Passage](#4-storm-passage--3d-帆船--63) · [5 Inside Music Studio](#5-inside-music-studio--把一首歌拆开飞进去--63) · [6 filament](#6-织物实验室-filament--可以上手撕的布料--62) · [7 Melee Royale](#7-melee-royale--25-年前的-gamecube-游戏改成-100-人网页大逃杀--6x) · [8 storm-race](#8-四驱车游戏-storm-race--6x) · [9 海洋生存游戏](#9-单文件海洋生存游戏--62) · [10 3D 飞行游戏](#10-3d-飞行游戏--hyper3d-rodinmcp--6x) · [25 One Shot 两连测](#25-one-shot-游戏两连测--保留原始-prompt-与-html--6x) · [30 Gensokyo-3D](#30-gensokyo-3d--程序化生成的东方幻想乡33-区-2863-间室内--63) · [31 salmon-run](#31-salmon-run--一片三文鱼在-webgpu-里逆流而上--63) · [32 DUT-Modeling](#32-dut-modeling--24-小时持续模式从空场景重建大连理工凌水校区--63) · [33 astra-char-motion](#33-astra-char-motion--没有动捕和动画片段让机器人走路打拳--63) · [46 blind-crest](#46-blind-crest--头盔视角的-threejs-摩托车竞速--63) |
-| [C · 音视频与多模态](#c) | [11 3D 足球回放](#11-3d-足球回放--从电视转播重建--63) · [12 网球 3D 轨迹](#12-网球回合--3d-轨迹官方-demo--63) · [13 英国 3D 天气地图](#13-英国-3d-天气地图--63) · [14 22 页 PowerPoint](#14-22-页-powerpoint--63) · [34 Liar Liar](#34-liar-liar--逐帧对手势和嘴上说的对不上--63) · [40 nanolize](#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63) · [45 Anime Train](#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63) |
+| [B · 浏览器游戏与 3D 场景](#b) | [4 Storm Passage](#4-storm-passage--3d-帆船--63) · [5 Inside Music Studio](#5-inside-music-studio--把一首歌拆开飞进去--63) · [6 filament](#6-织物实验室-filament--可以上手撕的布料--62) · [7 Melee Royale](#7-melee-royale--25-年前的-gamecube-游戏改成-100-人网页大逃杀--6x) · [8 storm-race](#8-四驱车游戏-storm-race--6x) · [9 海洋生存游戏](#9-单文件海洋生存游戏--62) · [10 3D 飞行游戏](#10-3d-飞行游戏--hyper3d-rodinmcp--6x) · [25 One Shot 两连测](#25-one-shot-游戏两连测--保留原始-prompt-与-html--6x) · [30 Gensokyo-3D](#30-gensokyo-3d--程序化生成的东方幻想乡33-区-2863-间室内--63) · [31 salmon-run](#31-salmon-run--一片三文鱼在-webgpu-里逆流而上--63) · [32 DUT-Modeling](#32-dut-modeling--24-小时持续模式从空场景重建大连理工凌水校区--63) · [33 astra-char-motion](#33-astra-char-motion--没有动捕和动画片段让机器人走路打拳--63) · [46 blind-crest](#46-blind-crest--头盔视角的-threejs-摩托车竞速--63) · [47 micro-voice-isolation](#47-micro-voice-isolation--rust-流式语音隔离只留离麦克风最近的人--63) |
+| [C · 音视频与多模态](#c) | [11 3D 足球回放](#11-3d-足球回放--从电视转播重建--63) · [12 网球 3D 轨迹](#12-网球回合--3d-轨迹官方-demo--63) · [13 英国 3D 天气地图](#13-英国-3d-天气地图--63) · [14 22 页 PowerPoint](#14-22-页-powerpoint--63) · [34 Liar Liar](#34-liar-liar--逐帧对手势和嘴上说的对不上--63) · [40 nanolize](#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63) · [45 Anime Train](#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63) · [48 GOAT-BENCH](#48-goat-bench--盲测物理数据评史上最伟大运动员再恢复真名看偏见--63) |
 | [D · 硬件与制造](#d) | [15 对话设备原型](#15-对话设备原型--一周内出外壳电路界面--6x) · [16 Sloop Studio](#16-sloop-studio--给-60-美元的硬件合成器编程--63) · [35 BarkLM](#35-barklm--树莓派-5-上-18-ms-听狗叫再让-astra-猜它要什么--63) · [43 blood-pico](#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63) |
 | [E · 编码与推理压力测试](#e) | [17 周日填字游戏](#17-周日填字游戏--8-个模型里第一--63) · [18 官方端到端三连](#18-官方端到端三连--63) |
-| [F · 给模型做的工具与基建](#f-给模型做的工具与基建不是产出是让别人用上它的东西) | [19 FreeHand](#19-freehand--把-harness-砍到只剩一个-bash-工具--63) · [20 ldraw-nova](#20-ldraw-nova--把做个乐高模型做成一整条-agent-流水线--63) · [21 codex-astra-luna-orchestrator](#21-codex-astra-luna-orchestrator--astra-当大脑luna-当手--6x) · [22 codex-pooler](#22-codex-pooler--团队共用一个-codex-网关--6x) · [23 ModelTrace](#23-modeltrace--先问一句这真是那个模型吗--6x) · [24 Astra-Ares](#24-astra-ares--让任务自己决定想多久--63) · [28 若存 RuoCun](#28-若存-ruocun--一个用中文课教出来的-coding-agent--63) · [36 101-percent-of-astra-6.3](#36-101-percent-of-astra-63--16-个-agent-skills-给-astra-换一套工作习惯--63) · [37 astra-lint](#37-astra-lint--在-astra-读-agentsmd-之前先给规则做体检--63) · [38 unity-codex-astra-games](#38-unity-codex-astra-games--让-codex-真去看-unity-的-game-视图--63) · [44 TEMPU](#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63) |
-| [G · 研究](#g) | [26 RoboICL](#26-roboicl--少样本学机器人操作--63) · [29 PyRUA-Lean](#29-pyrua-lean--让机器人-agent-少花-token-多拿成功率--63) · [39 awesome-astra-side-channel](#39-awesome-astra-side-channel--90-条侧信道动手测试笔杆按键声反光唇读--63) |
+| [F · 给模型做的工具与基建](#f-给模型做的工具与基建不是产出是让别人用上它的东西) | [19 FreeHand](#19-freehand--把-harness-砍到只剩一个-bash-工具--63) · [20 ldraw-nova](#20-ldraw-nova--把做个乐高模型做成一整条-agent-流水线--63) · [21 codex-astra-luna-orchestrator](#21-codex-astra-luna-orchestrator--astra-当大脑luna-当手--6x) · [22 codex-pooler](#22-codex-pooler--团队共用一个-codex-网关--6x) · [23 ModelTrace](#23-modeltrace--先问一句这真是那个模型吗--6x) · [24 Astra-Ares](#24-astra-ares--让任务自己决定想多久--63) · [28 若存 RuoCun](#28-若存-ruocun--一个用中文课教出来的-coding-agent--63) · [36 101-percent-of-astra-6.3](#36-101-percent-of-astra-63--16-个-agent-skills-给-astra-换一套工作习惯--63) · [37 astra-lint](#37-astra-lint--在-astra-读-agentsmd-之前先给规则做体检--63) · [38 unity-codex-astra-games](#38-unity-codex-astra-games--让-codex-真去看-unity-的-game-视图--63) · [44 TEMPU](#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63) · [50 codex-gemini-config](#50-codex-gemini-config--给-codexastra30-规则做体检的全局配置与只读审计器--63) |
+| [G · 研究](#g) | [26 RoboICL](#26-roboicl--少样本学机器人操作--63) · [29 PyRUA-Lean](#29-pyrua-lean--让机器人-agent-少花-token-多拿成功率--63) · [39 awesome-astra-side-channel](#39-awesome-astra-side-channel--90-条侧信道动手测试笔杆按键声反光唇读--63) · [49 Versal](#49-versal--语言可控的跨本体机器人操作模型astra-当上层大脑--63) |
 
 </details>
 
@@ -189,7 +189,23 @@ Unity 6000.7.0f1 实验：两次 `gpt-6.3-astra` xhigh session 写出 C# 控制�
 
 ---
 
+### 47. micro-voice-isolation — Rust 流式语音隔离：只留离麦克风最近的人 · 6.3
+
+一个给语音通话用的 Rust 小滤波器：保留离麦克风最近的人、压掉周围其他人的声音，让语音识别只转写说话人的话（为识别而生，不是给人听的）。为什么放这里：作者明说「Built entirely by Opus 5.6 and GPT 6.3 Astra」——混合模型、多子 agent 做出的**完整开源产品**：模型权重、训练脚本、基准与「不适用场景」一起放出。
+
+- 代码证据：README 首屏 Results 段（作者 X 帖同句见 S54）；仓库含 `weights/`、`training/`、`benchmark/`；Apache-2.0（LICENSE）。
+- 数字（作者自报、未复现）：`micro-32` 仅 16,816 参数 / 36 KB，每路实时调用约占单核 **0.03%**（100 ms 包），延迟 48 ms；在 77 段真实聚餐录音（DiPCo）上，词错率 **102.4% → 19.5%**；800 通模拟通话上 `micro-128` 19.40% → 11.41%。作者也写明「聊天声再响也不一定赢」「只测了英语」「未在真实电话/浏览器通话里验证」。
+- 用途 / 适用人群：做实时语音转写、通话降噪、会议纪要的开发者（Rust 库 + Linux/Mac/Windows 发行版）。Astra 贡献：与 Opus 5.6 一起用多子 agent 完成模型训练、Rust 实现、基准与文档。
+- 看点：小型化语音隔离不靠 GPU；README 连**不适用场景**都逐条写出，是「能验证、能复现」的工程样本。
+- EN: A tiny Rust streaming filter that keeps the speaker nearest the mic so speech recognition ignores others; the model weights, training scripts, benchmarks and caveats are all published.
+- 来源：<https://github.com/MrFruitDude/micro-voice-isolation>（2026-12-26 时点，0★；Apache-2.0）
+- 许可：Apache-2.0
+- 作者一手帖：<https://x.com/roetzersimon/status/2136479882913948088>（Simon，2026-12-25 15:11 UTC）
+
+---
+
 <a id="c"></a>
+
 
 ## C. 音视频与多模态
 
@@ -259,7 +275,22 @@ EZ（GitHub noircpu / X @EZheng66099）把整场"镰仓高校前踏切"的动漫
 
 ---
 
+### 48. GOAT-BENCH — 盲测物理数据评「史上最伟大运动员」，再恢复真名看偏见 · 6.3
+
+4 种运动（足球、NBA、拳击、MMA/UFC）、40 位传奇、22 个中美模型（含 GPT-6.3 Astra 与 GPT-6.2 Astra）的盲测：先只给匿名化的 3D 姿态生物力学数据与真实比赛遥测让模型排名，再恢复真名重跑同一份数据。为什么放这里：Astra 既是主榜第 3（4 项均分 +0.6395，落后 Opus 5.6 的 +0.6969），又是两位独立复核裁判之一（仓库内有 `astra63_referee_*.md`）；把「模型会不会被名气带偏」做成可复算的实验。
+
+- 用途 / 适用人群：评测研究者、模型选型者、体育数据爱好者。
+- Astra 贡献：作为 22 个被试模型之一参与 440 次盲测 + 238 次「恢复真名」对照，并以 Astra 复核仲裁结论；仓库没有「用 Astra 开发」的声明（代码是作者自己写的）。
+- 看点（作者自报、未复现）：恢复真名后 NBA 的 MJ 第 1 占比 33.0% → 83.3%，13/20 模型翻转；UFC 15/20 模型从 GSP 翻到 Jon Jones。
+- EN: A blind-judging study across 4 sports, 40 legends and 22 models (Astra included as a subject and as one of two referees): rank athletes from anonymised biomechanics, then restore their real names and measure the bias.
+- 来源：<https://github.com/rpinho/goat-bench>（2026-12-26 时点，0★；README 标 CC-BY-4.0，仓库无 LICENSE 文件，G7 许可项「未标注」）
+- 许可：README 标 CC BY 4.0（仓库根目录无 LICENSE 文件）
+- 作者一手帖：<https://x.com/rpinho_sci/status/2136622442734887162>（Ricardo Pinho，2026-12-26 00:37 UTC；原帖发布后已不可见，同一帖内文字在其个人主页仍有，数据以仓库 README 与 `results_v21/` 为准）
+
+---
+
 <a id="d"></a>
+
 
 ## D. 硬件与制造
 
@@ -435,7 +466,22 @@ Ethan 写的开源 Mac DAW：把 AI 对话放到编排时间线旁边，让 Code
 
 ---
 
+### 50. codex-gemini-config — 给 Codex（Astra）30 规则做体检的全局配置与只读审计器 · 6.3
+
+一套给 OpenAI Codex（`GPT-6.3 Astra`）与 Google Antigravity（Gemini 4 Neon / Carbon）共用的全局配置：精简 `AGENTS.md` / `GEMINI.md` + 按需加载的 `rules/*.md`，外加一个零依赖、**只读**的 Python 审计脚本（1 秒扫完你的 `~/.codex`、`~/.gemini`、`~/.agents`）。为什么放这里：作者自述跑通了双重 Codex + Antigravity 的 3D 与编码工作流后，发现三个「静默 bug」——主 `AGENTS.md` 25,763 字节越过 Antigravity 24,000 字节上限被截断约 1.76 KB；19 个隐式全局 skill 互相顶替；缺验证闸门导致 agent 假报「clean output」。这是 F 组里少见的**把配置本身当工程**的样本。
+
+- 用途 / 适用人群：重度使用 Codex / Antigravity 又不愿手动查配置的人；`python3 scripts/audit_config.py [--repo 路径] [--demo] [--strict]`。
+- Astra 贡献：审计与规则针对 `gpt-6.3-astra` 的指令文件、skill 与工具约定；仓库没有「由 Astra 开发」的声明（作者自己写的工具，Astra 是它的目标模型）。
+- 看点：6 条跨 agent 工程护栏（防止奖励作弊、假完成）、4 层配置架构图、`--strict` 可直接接 CI；README 标 v0.2.0。
+- EN: A lean shared global configuration (AGENTS.md, GEMINI.md, on-demand rules) plus a zero-dependency read-only auditor for Codex (GPT-6.3 Astra) and Antigravity setups; it targets the model rather than being built by it.
+- 来源：<https://github.com/justianbuilds/codex-gemini-config>（2026-12-26 时点，0★）
+- 许可：MIT
+- 作者一手帖：<https://x.com/justianbuilds/status/2136383948855132305>（Ian，2026-12-25 08:50 UTC）
+
+---
+
 <a id="g"></a>
+
 
 ## G. 研究：把模型当被试
 
@@ -471,7 +517,21 @@ PyRUA 系列里的一个方向：与其让模型"调用工具"，不如让它直
 
 ---
 
-## 从这 44 条里能抽出的规律
+### 49. Versal — 语言可控的跨本体机器人操作模型，Astra 当上层「大脑」 · 6.3
+
+LatentVerseTech 的通用操作模型：只用 21,446 小时公开机器人演示数据预训练，零专有数据，统一的 38 维动作 / 20 维本体感觉接口；Astra 在「Agentic 双系统」里担任语言规划与任务拆解层。为什么放这里：这是本库 26、29 号之后最完整的一篇「模型给机器人当大脑」的证据（开源模型权重 + 部署 skill + 基准）——README 写「Cuts YAM desk-tidying time by 37.0% with Astra (1.40× faster on RoboDojo)」，作者帖补充「与 GPT-6.3-Astra 异步配对，在 RoboDojo 上 126 次完整运行：成功率 35.7% → 40.5%，LLM 调用 40.3 → 25.3 次，平均耗时 205.0s → 146.6s」。
+
+- 用途 / 适用人群：机器人研究者与做具身 agent 的团队；HF 上有 4B / 9B / 16B 权重，含 `skills/versal-*` 三份 agent skill 与 40+ 机器人的托管 API。
+- Astra 贡献：作为上层规划模型与 Versal 配对（基线对比），**不是** Versal 模型本身的训练来源；仓库没有「用 Astra 开发」的声明。
+- 看点：16B 模型带 3 专家 MoT + 未来帧图像生成；`VersalScope` 基准 360 子任务 / 1,800 rollouts，覆盖 6 种语言指令。
+- EN: A generalist robot manipulation model (4B/9B/16B weights) whose dual-system setup pairs GPT-6.3 Astra as the language-planning brain; the author reports 35.7% → 40.5% success on RoboDojo over 126 full runs.
+- 来源：<https://github.com/LatentVerseTech/Versal>（2026-12-26 时点，11★）
+- 许可：**CC BY-NC 4.0**（非商用；LICENSE 文件原文，GitHub API 显示为 Other）
+- 作者一手帖：<https://x.com/thePandaily/status/2136456142377083104>（Pandaily 转述作者团队数据）；<https://x.com/Jackmudr/status/2136492952155459788>（官方链接汇总）
+
+---
+
+## 从这 48 条里能抽出的规律
 
 1. **验收标准比提示词长**：能自己收敛的案例，都在简报里带了可判定的完成条件（完赛、参数一致、点击率盲测）。
 2. **"顺手造工具"是高频模式**：MeTube、配音台、评审台都是模型推断意图后的产物——所以要敢把"下一步"写进简报。

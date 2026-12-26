@@ -1,6 +1,6 @@
 # 来源清单 · Sources
 
-抓取日期：2026-12-25（S1–S41 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
+抓取日期：2026-12-26（S42–S61 为 12-25/12-26 新增；S1–S41 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
 
 | # | 来源 | 等级 | 日期 | 用在哪 |
 | --- | --- | --- | --- | --- |
@@ -56,6 +56,15 @@
 | S50 | [Ethan：为什么做 TEMPU（GPT 6.3 Astra 擅长做音乐）](https://x.com/ethanplusai/status/2133188141305733564) | 一手 | 12-16 | 44 号条目；作者本人 X 帖；42.4K 浏览 |
 | S51 | [EZ：开源整套动漫场景（GPT-6.3 Astra 写的）](https://x.com/EZheng66099/status/2135376971337224628) | 一手 | 12-22 | 45 号条目；作者本人 X 帖；7,315 行 Python、23 版迭代；22.1K 浏览 |
 | S52 | [Mohamed：Blind Crest 完全开源（Three.js r188 + GPT-6.3 Astra）](https://x.com/zavrenn/status/2135122006789988602) | 一手 | 12-22 | 46 号条目；Astra 归属仅见作者本人 X 帖；10.6K 浏览 |
+| S53 | [MrFruitDude/micro-voice-isolation](https://github.com/MrFruitDude/micro-voice-isolation) | 仓库 | 12-26 | 47 号条目；README（参数表 16,816 / 36 KB / 0.03% 单核 / 48 ms；DiPCo 102.4%→19.5%；held-out 800 通 19.40%→11.41%；不适用场景）与 LICENSE（Apache-2.0）；未安装未跑训练 |
+| S54 | [Simon：micro — 由 Opus 5.6 与 GPT 6.3 Astra 全程做出](https://x.com/roetzersimon/status/2136479882913948088) | 一手 | 12-25 | 47 号条目；模型归属仅此帖（"Built entirely by Opus 5.6 and GPT 6.3 Astra in a few days, with tons of subagents"），仓库 README 无 Astra 字样 |
+| S55 | [rpinho/goat-bench](https://github.com/rpinho/goat-bench) | 仓库 | 12-26 | 48 号条目；README（4 项目/40 传奇/22 模型/440 盲测 + 238 恢复真名；Astra 主榜第 3 +0.6395；`astra63_referee_*.md` 复核仲裁）、`results_v21/`；README 标 CC-BY-4.0，仓库无 LICENSE 文件 |
+| S56 | [Ricardo Pinho：GOAT-BENCH 代码、数据与双模型裁判](https://x.com/rpinho_sci/status/2136622442734887162) | 一手 | 12-26 | 48 号条目；作者本人帖（GitHub + Zenodo DOI 四个运动）；复查时该帖已不可见，同一文字在其主页可见，数据以仓库 README 为准 |
+| S57 | [LatentVerseTech/Versal](https://github.com/LatentVerseTech/Versal) | 仓库 | 12-26 | 49 号条目；README（21,446 小时公开演示数据；Astra 配对使 YAM 整理桌面快 37.0%、RoboDojo 1.40×；4B/9B/16B 权重；skills/versal-*）；LICENSE 为 CC BY-NC 4.0；未安装未跑 |
+| S58 | [Pandaily：Versal 与 GPT-6.3-Astra 异步配对](https://x.com/thePandaily/status/2136456142377083104) | 二手 | 12-25 | 49 号条目；126 次完整运行，成功率 35.7%→40.5%，LLM 调用 40.3→25.3，平均 205.0s→146.6s |
+| S59 | [Jack：Versal 相关资源汇总（含 GitHub）](https://x.com/Jackmudr/status/2136492952155459788) | 二手 | 12-25 | 49 号条目；官方链接汇总 |
+| S60 | [justianbuilds/codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | 仓库 | 12-26 | 50 号条目；README（25,763 B 越过 24,000 B 上限截断约 1.76 KB；19→5 个全局 skill；6 条护栏；`scripts/audit_config.py` 只读审计）、LICENSE（MIT）、v0.2.0；未安装未运行审计器 |
+| S61 | [Ian：codex-gemini-config 仓库（为 GPT-6.3 Astra + Gemini 4 Neon/Carbon 调校）](https://x.com/justianbuilds/status/2136383948855132305) | 一手 | 12-25 | 50 号条目；作者本人帖 |
 
 ## 核实说明
 
@@ -75,6 +84,11 @@
 - 46 号 blind-crest：**仓库内无 Astra 字样**（README/AGENTS.md 等 md/txt/json 全树扫描未命中），模型归属**仅见作者本人 X 帖**，未独立核实。
 - 46 号 blind-crest 保留（有 MIT 许可），但归属**仅作者本人 X 帖**（S52），仓库无 Astra 字样——按证据分级显著标注、未独立核实。
 - 44 号 187★、45 号 54★、46 号 25★ 均为 2026-12-25 抓取时点。
+- 12-26 新增 47–50 号：只读仓库 README / LICENSE / 关键文件与 X 原帖（`gh api` 只读），未 clone、未安装、未跑任何被收录项目的代码；数字为作者自报、未复现。
+- 47 号 micro-voice-isolation：Astra 归属**仅见作者本人 X 帖**（S54，"Built entirely by Opus 5.6 and GPT 6.3 Astra"），README 全篇无 Astra 字样，未独立核实；许可 Apache-2.0。
+- 48 号 GOAT-BENCH：Astra 是 22 个被试模型之一、也是两位独立复核裁判之一（仓库内有 `astra63_referee_*.md`），**不是用 Astra 开发的项目**；许可按 README 标 CC BY 4.0、仓库根目录无 LICENSE 文件（徽章与「License」段一致），按证据如实标注。
+- 49 号 Versal：Astra 为上层语言规划模型（"Cuts YAM desk-tidying time by 37.0% with Astra"），非 Versal 模型本身的训练来源；LICENSE 为 CC BY-NC 4.0（非商用），GitHub API 识别为 Other。
+- 50 号 codex-gemini-config：目标模型为 GPT-6.3 Astra（Codex）与 Gemini 4 Neon/Carbon，仓库无「由 Astra 开发」的声明；MIT。
 - 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
 
 ## 版权

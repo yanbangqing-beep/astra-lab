@@ -2,11 +2,11 @@
 
 **把别人用 GPT-6.3 Astra 做成的开源项目、工具和派单写法，收成一份能直接复用的索引。** 每条都带来源；能确认许可证的写明，许可不明如实标注「未标注」；2026-12-25 起新增条目必须有明确开源许可。中文版在这里，英文主入口是 [README.md](README.md)。
 
-> 更新：2026-12-26 · 44 条（28 个案例 + 11 个工具与基建 + 5 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 5 条（40 案例 / 43 案例 / 45 案例 / 46 案例 / 44 工具）
+> 更新：2026-12-26 · 48 条（31 个案例 + 14 个工具与基建 + 3 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 4 条（47 案例 / 48 案例 / 49 研究 / 50 工具）
 
 模型于 **2026-12-11** 发布，在 ChatGPT、Codex 和 API 上线（模型名 `gpt-6.3-astra`）。这个仓库不追新闻，只收集**能被再次派活的样本**：别人做成了什么、用了什么栈、简报怎么写的、怎么判断做完了。数字默认是作者自报、我们未复现；核过的会写明。
 
-给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 44 条压成一页，含分组、文件说明与引用规则。
+给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 48 条压成一页，含分组、文件说明与引用规则。
 
 **本页导航**：[项目索引](#项目索引) · [最新收录](#最新收录) · [五条上手路径](#五条上手路径) · [简报模板 A–E](#简报模板-ae) · [一个例子](#一个例子从我想做到派单) · [收录标准](#收录标准) · [更新节奏](#更新节奏) · [许可](#许可)
 
@@ -94,20 +94,22 @@
 | [RoboICL](https://github.com/Mosi-AI/RoboICL) | 少样本学机器人操作（RoboDojo 基准） | 未标注 |
 | [PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 让机器人 agent 少花 token 多拿成功率 | 未标注 |
 | [awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel) | 90 条侧信道动手测试：笔杆、按键声、反光、唇读 | 未标注 |
+| [Versal](https://github.com/LatentVerseTech/Versal) | 跨本体机器人操作模型；Astra 当上层规划「大脑」 | CC BY-NC 4.0 |
 
 ---
 
 ## 最新收录
 
-2026-12-26 最新收录的 5 条（详见 [项目库](catalog/02-projects.md)）：
+2026-12-26 最新收录的 4 条（详见 [项目库](catalog/02-projects.md)）：
 
 | Project | Description | License |
 | --- | --- | --- |
-| [nanolize](https://github.com/NVlabs/nanolize) | NVlabs 多智能体 Code2Video 流水线：文字 brief → 4K 代码生成影片（混合模型，非 Astra 独家） | Apache-2.0 |
-| [blood-pico](https://github.com/chalkers/blood-pico) | 树莓派 Pico (RP2350) 上的 Blood 语言裸机 Game Boy 模拟器；Astra 证据只在作者 X 帖 | MIT |
-| [TEMPU](https://github.com/ethanplusai/tempu) | 给 Codex（默认 `gpt-6.3-astra`）在开源 macOS DAW 里干活的工具，不是 Astra 自制作品 | MIT（$29 安装包） |
-| [anime-train](https://github.com/noircpu/anime-train) | 镰仓踏切 33 秒动漫镜头；7,315 行 Python 由 Astra 在 Voyager 里写 | src MIT / Blender CC BY 4.0 |
-| [blind-crest](https://github.com/zavrenn/blind-crest) | 头盔视角的 Three.js 摩托车竞速；Astra 归属仅见作者 X 帖，仓库无字样 | MIT |
+| [micro-voice-isolation](https://github.com/MrFruitDude/micro-voice-isolation) | Rust 流式语音隔离：每路实时调用约占单核 0.03%；作者帖称由 Opus 5.6 + GPT 6.3 Astra 多子 agent 做出（仓库无 Astra 字样） | Apache-2.0 |
+| [GOAT-BENCH](https://github.com/rpinho/goat-bench) | 4 运动 40 传奇 22 模型的盲评 + 恢复真名对照；Astra 主榜第 3，并任独立复核裁判 | CC BY 4.0（README） |
+| [Versal](https://github.com/LatentVerseTech/Versal) | 跨本体机器人操作模型；Astra 当上层规划，RoboDojo 126 次运行成功率 35.7% → 40.5% | CC BY-NC 4.0 |
+| [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | 给 Codex（Astra）+ Antigravity 的精简 AGENTS.md / rules，附 1 秒只读审计器 | MIT |
+
+2026-12-25 已收录：[nanolize](https://github.com/NVlabs/nanolize)（Apache-2.0）· [blood-pico](https://github.com/chalkers/blood-pico)（MIT）· [TEMPU](https://github.com/ethanplusai/tempu)（MIT，$29 安装包，非 Astra 作品）· [anime-train](https://github.com/noircpu/anime-train)（src MIT / Blender CC BY 4.0）· [blind-crest](https://github.com/zavrenn/blind-crest)（MIT）。
 
 近期还值得先看：[awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel)（90 条侧信道测试）· [unity-codex-astra-games](https://github.com/akhilm2223/unity-codex-astra-games) · [101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) · [astra-lint](https://github.com/Gipppp121/astra-lint) · [DUT-Modeling](https://github.com/ruihong1109-ctrl/DUT-Modeling)
 
@@ -118,10 +120,10 @@
 | 你想做的 | 从哪开始 | 典型产出 |
 | --- | --- | --- |
 | 网页、小工具、内部评审台 | [简报模板 C](catalog/03-briefs.md) + [工具链](catalog/04-toolchain.md) | 单文件 HTML、Vercel/Pages 部署的站点 |
-| 浏览器游戏、3D 场景 | [项目库·游戏与 3D](catalog/02-projects.md#b) + 持续模式 | Three.js 网页游戏、可交互 3D 回放（含 `blind-crest`、`Gensokyo-3D`） |
+| 浏览器游戏、3D 场景 | [项目库·游戏与 3D](catalog/02-projects.md#b) + 持续模式 | Three.js 网页游戏、可交互 3D 回放（含 `blind-crest`、`Gensokyo-3D`、`salmon-run`） |
 | 视频、动画、配音；代码生成 3D 影片 | [项目库·音视频](catalog/02-projects.md#c)（`nanolize` / `anime-train`）+ 原生音视频输入 | 动画、口型对齐、素材再剪辑、Blender 影片 |
 | 硬件、实体制造 | [简报模板 E](catalog/03-briefs.md) + [项目库·D 组](catalog/02-projects.md#d)（`blood-pico`） | 外壳/电路/固件原型（仍需人工评审） |
-| 想让模型更好用：换壳、编排、接线、验真 | [工具与基建 F 组](catalog/02-projects.md#f-给模型做的工具与基建不是产出是让别人用上它的东西)（含 `TEMPU`：把 Codex 接进 DAW） | harness 配置、多 agent 拓扑、自托管网关、归因工具、DAW 工作台 |
+| 想让模型更好用：换壳、编排、接线、验真 | [工具与基建 F 组](catalog/02-projects.md#f-给模型做的工具与基建不是产出是让别人用上它的东西)（含 `TEMPU`：把 Codex 接进 DAW；`codex-gemini-config`：配置审计） | harness 配置、多 agent 拓扑、自托管网关、归因工具、DAW 工作台、配置审计 |
 
 > 手机上表格会横向滚动；也可以直接点 [项目库目录](catalog/02-projects.md) 按组找条目。
 

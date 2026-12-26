@@ -4,7 +4,7 @@
 > reusable briefs, toolchains and acceptance checks. Every entry carries a source link.
 > 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。许可证能确认时写明；自 2026-12-25 起的新增条目要求有明确开源许可，更早的 1–39 号条目保持原样。
 
-## 内容 · What is in here (44 entries in 7 groups: A–G; counts: 28 builds + 11 tools and infrastructure + 5 research and tests)
+## 内容 · What is in here (48 entries in 7 groups: A–G; counts: 31 builds + 14 tools and infrastructure + 3 research and tests)
 
 ### A. 评审台与小工具（模型顺手造出来的"判断器"）
 
@@ -28,6 +28,7 @@
 - 32. DUT-Modeling — 24 小时持续模式，从空场景重建大连理工凌水校区 · 6.3
 - 33. astra-char-motion — 没有动捕和动画片段，让机器人走路打拳 · 6.3
 - 46. blind-crest — 头盔视角的 Three.js 摩托车竞速（1.87 km；Astra 归属仅作者 X 帖，仓库无字样）· 6.3
+- 47. micro-voice-isolation — Rust 流式语音隔离：只留离麦克风最近的人；Opus 5.6 + GPT 6.3 Astra 多子 agent 做出（归属仅作者 X 帖），Apache-2.0 · 6.3
 
 ### C. 音视频与多模态
 
@@ -38,6 +39,7 @@
 - 34. Liar Liar — 逐帧对"手势和嘴上说的对不上" · 6.3
 - 40. nano-code2video / nanolize — 用公开模型复现"GPT-Ada 同款"4K 代码→视频（混合模型 harness；Rally 40s/960 帧，515 agents / $4,518.60 / 33h，作者自报）· 6.3
 - 45. Anime Train — GPT-6.3 Astra 写的 33 秒镰仓踏切动漫镜头（7,315 行 Python，24 版迭代；代码 MIT / Blender 文件 CC BY 4.0）· 6.3
+- 48. GOAT-BENCH — 盲测物理数据评史上最伟大运动员，再恢复真名测偏见（Astra 为主榜第 3、独立复核裁判；4 运动/40 传奇/22 模型）· 6.3
 
 ### D. 硬件与制造
 
@@ -64,29 +66,31 @@
 - 37. astra-lint — 在 Astra 读 AGENTS.md 之前先给规则做体检 · 6.3
 - 38. unity-codex-astra-games — 让 Codex 真去看 Unity 的 Game 视图 · 6.3
 - 44. TEMPU — 给 Codex（默认 gpt-6.3-astra）与 Claude Code / 本地 Ollama 在 DAW 里干活的工具（不是 Astra 自制作品；源码 MIT；官方下载 $29）· 6.3
+- 50. codex-gemini-config — 给 Codex（Astra）+ Antigravity 的精简 AGENTS.md / rules 与只读配置审计器（MIT）· 6.3
 
 ### G. 研究：把模型当被试
 
 - 26. RoboICL — 少样本学机器人操作 · 6.3
 - 29. PyRUA-Lean — 让机器人 agent 少花 token 多拿成功率 · 6.3
 - 39. awesome-astra-side-channel — 90 条侧信道动手测试：笔杆、按键声、反光、唇读 · 6.3
+- 49. Versal — 语言可控的跨本体机器人操作模型；Astra 当上层规划（RoboDojo 126 次运行成功率 35.7% → 40.5%）；CC BY-NC 4.0 · 6.3
 
 
 
 
 ## 文件 · Files
 
-- `README.md` — English main entry: one-line value, project index (44 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
-- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 44 条、最新收录、五条上手路径、简报模板）
+- `README.md` — English main entry: one-line value, project index (48 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
+- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 48 条、最新收录、五条上手路径、简报模板）
 - `README.en.md` — alias of README.md（旧英文链接，保留兼容）
 - `catalog/01-official.md` — 发布信息、能力边界、持续模式怎么开
-- `catalog/02-projects.md` — 全部分条目（44 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
+- `catalog/02-projects.md` — 全部分条目（48 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
 - `catalog/03-briefs.md` — 5 个简报模板（A–E）+ 通用三条
 - `catalog/04-toolchain.md` — 工具链与基建
 - `catalog/05-cost.md` — 套餐、社区实测成本账
-- `sources.md` — 每条来源（S1–S52），含未采用的同类索引与核实说明
+- `sources.md` — 每条来源（S1–S61），含未采用的同类索引与核实说明
 - `NOTIFY.md` — 已通知作者表
-- 脚本：`scripts/find-candidates.py`（每周扫描候选）、`scripts/check-counts.py`（计数一致性，CI）、`scripts/check-links.sh`（失效链接扫描）、`scripts/check-links.sh` 的每周 CI 在 `.github/workflows/link-check.yml`
+- 脚本：`scripts/find-candidates.py`（每日/每周候选扫描）、`scripts/check-counts.py`（计数一致性，CI）、`scripts/check-links.sh`（失效链接扫描）、`scripts/check-links.sh` 的每周 CI 在 `.github/workflows/link-check.yml`
 
 ## 引用方式 · How to cite
 

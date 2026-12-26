@@ -2,11 +2,11 @@
 
 **An index of open-source projects, tools and brief templates built with GPT-6.3 Astra** — each entry carries a source, a license where one is confirmed, and a plain note on whether the model's part is verified. English first; the Simplified Chinese edition lives in [README.zh-CN.md](README.zh-CN.md), and `README.en.md` redirects here.
 
-> Updated 2026-12-26 · 44 entries (28 builds + 11 tools and infrastructure + 5 research and tests) · 5 brief templates · every entry sourced · 5 new entries (40, 43, 45, 46 builds; 44 tool)
+> Updated 2026-12-26 · 48 entries (31 builds + 14 tools and infrastructure + 3 research and tests) · 5 brief templates · every entry sourced · 4 new entries (47, 48 builds; 49 research; 50 tool)
 
 GPT-6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-astra`). This is not a news feed. It collects **samples you can pass back to the model**: what got built, with what stack, briefed how, and how "done" was judged. Numbers are author-reported unless marked as checked by us.
 
-For agents: [`llms.txt`](llms.txt) flattens all 44 entries into one page with grouping, file notes and citation rules.
+For agents: [`llms.txt`](llms.txt) flattens all 48 entries into one page with grouping, file notes and citation rules.
 
 **On this page:** [Project index](#project-index) · [Latest additions](#latest-additions) · [Five ways in](#five-ways-in) · [Brief templates A–E](#brief-templates-ae) · [Worked example](#worked-example) · [What gets in](#what-gets-in) · [Cadence](#cadence) · [License](#license)
 
@@ -42,6 +42,7 @@ Full details — notes, English line, sources, model attribution and license cav
 | [DUT-Modeling](https://github.com/ruihong1109-ctrl/DUT-Modeling) | 24 h persistent mode rebuilds a full university campus in Blender | code MIT / model CC BY 4.0 |
 | [astra-char-motion](https://github.com/keijiro/astra-char-motion) | Robot walk & punch without mocap or animation clips | not stated |
 | [blind-crest](https://github.com/zavrenn/blind-crest) | A helmet-camera Three.js motorcycle racer (1.87 km, 3 bikes) | MIT |
+| [micro-voice-isolation](https://github.com/MrFruitDude/micro-voice-isolation) | Rust streaming filter: keeps the nearest speaker, silences the room for ASR | Apache-2.0 |
 
 ### C · Audio, video & multimodal
 
@@ -54,6 +55,7 @@ Full details — notes, English line, sources, model attribution and license cav
 | [Liar Liar](https://github.com/Vheissu/liarliar) | A local-first video review tool flagging gesture/speech mismatches | not stated |
 | [nanolize](https://github.com/NVlabs/nanolize) | NVlabs' Code2Video pipeline: a written brief → a 4K code-generated film | Apache-2.0 |
 | [anime-train](https://github.com/noircpu/anime-train) | A 33-second Kamakura crossing anime scene; 7,315 lines of Python by Astra | src MIT / Blender CC BY 4.0 |
+| [GOAT-BENCH](https://github.com/rpinho/goat-bench) | 4 sports, 40 legends, 22 models judge athletes blind, then with names; Astra is a subject and a referee | CC BY 4.0 (README; no LICENSE file) |
 
 ### D · Hardware & making
 
@@ -86,6 +88,7 @@ Full details — notes, English line, sources, model attribution and license cav
 | [astra-lint](https://github.com/Gipppp121/astra-lint) | A static linter for AGENTS.md, SKILL.md and Codex config | MIT |
 | [unity-codex-astra-games](https://github.com/akhilm2223/unity-codex-astra-games) | Codex skills + C# tools that actually look at Unity's Game view | MIT |
 | [TEMPU](https://github.com/ethanplusai/tempu) | A tool letting Codex work inside a macOS DAW — not a work made by Astra | MIT ($29 installer) |
+| [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | Shared AGENTS.md / rules for Codex (Astra) + Antigravity, plus a read-only config auditor | MIT |
 
 ### G · Research: the model as subject
 
@@ -94,20 +97,22 @@ Full details — notes, English line, sources, model attribution and license cav
 | [RoboICL](https://github.com/Mosi-AI/RoboICL) | Few-shot robot manipulation on the RoboDojo benchmark | not stated |
 | [PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | Robot agents: write code instead of calling tools; fewer tokens, higher success | not stated |
 | [awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel) | 90 hands-on side-channel tests: pen, keystrokes, reflections, lip-reading | not stated |
+| [Versal](https://github.com/LatentVerseTech/Versal) | Cross-embodiment robot manipulation model; Astra is the upper planning brain | CC BY-NC 4.0 |
 
 ---
 
 ## Latest additions
 
-Five entries added 2026-12-26 (details in the [project library](catalog/02-projects.md)):
+Four entries added 2026-12-26 (details in the [project library](catalog/02-projects.md)):
 
 | Project | What it is | License |
 | --- | --- | --- |
-| [nanolize](https://github.com/NVlabs/nanolize) | Code2Video pipeline: brief → 4K film | Apache-2.0 |
-| [blood-pico](https://github.com/chalkers/blood-pico) | Bare-metal Blood Game Boy emulator (RP2350) | MIT |
-| [TEMPU](https://github.com/ethanplusai/tempu) | Codex working inside a macOS DAW (not an Astra work) | MIT ($29 installer) |
-| [anime-train](https://github.com/noircpu/anime-train) | 33 s Kamakura crossing anime; 7,315 lines of Python by Astra | src MIT / Blender CC BY 4.0 |
-| [blind-crest](https://github.com/zavrenn/blind-crest) | Helmet-camera Three.js motorcycle racer | MIT |
+| [micro-voice-isolation](https://github.com/MrFruitDude/micro-voice-isolation) | Rust streaming voice isolation for speech recognition: 16,816-param model, ~0.03% of a core per call. Built by Opus 5.6 + Astra (author post only) | Apache-2.0 |
+| [GOAT-BENCH](https://github.com/rpinho/goat-bench) | Blind biomechanics judging of 40 legends by 22 models, then names restored; Astra ranks #3 and referees | CC BY 4.0 (README) |
+| [Versal](https://github.com/LatentVerseTech/Versal) | Robot manipulation model with Astra as planning brain (35.7% → 40.5% on RoboDojo, 126 runs) | CC BY-NC 4.0 |
+| [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | Lean AGENTS.md/rules for Astra (Codex) + Antigravity and a 1-second read-only auditor | MIT |
+
+Added 2026-12-25: [nanolize](https://github.com/NVlabs/nanolize) (Apache-2.0) · [blood-pico](https://github.com/chalkers/blood-pico) (MIT) · [TEMPU](https://github.com/ethanplusai/tempu) (MIT; $29 installer; not an Astra work) · [anime-train](https://github.com/noircpu/anime-train) (src MIT / Blender CC BY 4.0) · [blind-crest](https://github.com/zavrenn/blind-crest) (MIT).
 
 Also worth a first look: [awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel) (90 side-channel tests) · [unity-codex-astra-games](https://github.com/akhilm2223/unity-codex-astra-games) · [101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) · [astra-lint](https://github.com/Gipppp121/astra-lint) · [DUT-Modeling](https://github.com/ruihong1109-ctrl/DUT-Modeling)
 

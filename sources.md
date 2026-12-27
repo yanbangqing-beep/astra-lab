@@ -1,6 +1,6 @@
 # 来源清单 · Sources
 
-抓取日期：2026-12-26（S42–S61 为 12-25/12-26 新增；S1–S41 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
+抓取日期：2026-12-27（S62–S74 为 12-27 新增，覆盖 12-25 至 12-27 的原帖；S1–S61 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
 
 | # | 来源 | 等级 | 日期 | 用在哪 |
 | --- | --- | --- | --- | --- |
@@ -65,6 +65,19 @@
 | S59 | [Jack：Versal 相关资源汇总（含 GitHub）](https://x.com/Jackmudr/status/2136492952155459788) | 二手 | 12-25 | 49 号条目；官方链接汇总 |
 | S60 | [justianbuilds/codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | 仓库 | 12-26 | 50 号条目；README（25,763 B 越过 24,000 B 上限截断约 1.76 KB；19→5 个全局 skill；6 条护栏；`scripts/audit_config.py` 只读审计）、LICENSE（MIT）、v0.2.0；未安装未运行审计器 |
 | S61 | [Ian：codex-gemini-config 仓库（为 GPT-6.3 Astra + Gemini 4 Neon/Carbon 调校）](https://x.com/justianbuilds/status/2136383948855132305) | 一手 | 12-25 | 50 号条目；作者本人帖 |
+| S62 | [simonmesmith/first-breath](https://github.com/simonmesmith/first-breath) | 仓库 | 12-27 | 51 号条目；README（"Written, programmed and rendered by GPT-6.3 Astra in Codex"；C++/Embree 光追、9 场景、1,584 帧、1920×816、144 BPM、OpenAI Sound）、LICENSE（MIT）、影片/静帧/配乐/字幕 CC BY 4.0；未安装未跑渲染 |
+| S63 | [Simon Smith：GPT-6.3 Astra "First Breath"](https://x.com/_simonsmith/status/2136579354477912254) | 一手 | 12-25 | 51 号条目；作者本人帖（Persistent mode 2 小时上限、9 个世界、OpenAI Sound 配乐、自评转场与水母镜头可改）；续帖含全部文件链接 |
+| S64 | [www222fff/changthang-drive](https://github.com/www222fff/changthang-drive) | 仓库 | 12-27 | 52 号条目；README（v1.0.0、2.4 km、7.69 MB、Node 22+、`npm ci/build/test`）、LICENSE（ISC）、ASSETS.md / COMMERCIAL.md；README/docs/提交信息无 Astra 字样；32★/7 fork（12-27 时点）；未安装未跑 |
+| S65 | [王小庄：羌塘无人区发布帖（GPT 6.3 Astra / 7.69 MB / 源码公开）](https://x.com/BlockInsight214/status/2136658859448234196) | 一手 | 12-26 | 52 号条目；作者本人帖（03:02 UTC） |
+| S66 | [王小庄：开发耗时、Token 与技术栈复盘](https://x.com/BlockInsight214/status/2136820814297116730) | 一手 | 12-26 | 52 号条目；作者本人帖（13:45 UTC；主模型 GPT-6.3 Astra、并行子模型 Claude Sonnet 5.6、Grok Build、8 子 agent、339 次调用 / 2,962 万 token / 93.2% 缓存、上线 8 小时 1,000 玩家） |
+| S67 | [王小庄：羌塘无人区 V1.2 扩到 20 公里 / 6 地貌](https://x.com/BlockInsight214/status/2136987174255939993) | 一手 | 12-27 | 52 号条目；作者本人帖（00:47 UTC；20 km、6 地貌、8 MB、256 m 分块最多 9 块、自称 Mac M4 59.8–60 FPS；仓库抓取时仍为 v1.0.0） |
+| S68 | [mevlanayalcin/astra-horizon](https://github.com/mevlanayalcin/astra-horizon) | 仓库 | 12-27 | 53 号条目；README（GPT-6.3 Astra High Thinking / Devin CLI 3000.18.13、两段会话 93 次工具调用、初版 51,114 B、v1.0.1 52,284 B、High 档 59.52–59.97 fps、41.99 s 路线、局限）、LICENSE（MIT）；未安装未跑 |
+| S69 | [birmorvanpir：EVENT HORIZON — 12 Lights of Astra](https://x.com/birmorvanpir/status/2136852069889790263) | 一手 | 12-26 | 53 号条目；帖文与回复署 Mevlana Yalcin（15:50 UTC，同帖另有透镜开/关与双时钟两则回复）；仓库 README 互链 |
+| S70 | [dangxingyu/few-shot-imagenet](https://github.com/dangxingyu/few-shot-imagenet) | 仓库 | 12-27 | 54 号条目；README（742 行 Python、无神经网络/无梯度、Fisher 向量 + 岭回归；5/10/20/50 张每类 22.8/31.7/40.7/50.6 vs ResNet-18/34；口径与 caveat）、LICENSE（MIT）、`handwritten.py` / `prompts/` / `splits/` / `results/scores.json`；未跑 |
+| S71 | [Xingyu Dang：few-shot ImageNet 代码与结果](https://x.com/xingyudang/status/2136996893494542665) | 一手 | 12-27 | 54 号条目；作者本人帖串（01:25 UTC；同串前两则 2136996887634813380 / 2136996891099566525） |
+| S72 | [imjenseits/DinoForest](https://github.com/imjenseits/DinoForest) | 仓库 | 12-27 | 55 号条目；README（UE5.9 C++、玩法/控制、Win/mac/Linux 构建、仅 macOS M4 Pro 实测、Blender 脚本未含、AI coding agents 写代码但未点名 Astra）、LICENSE（MIT）、CREDITS.md；约 316 MB；未 clone 未构建 |
+| S73 | [Jens Mansfeld：14 小时做出可玩 UE5 恐龙游戏并开源](https://x.com/jensmansfeld/status/2136926672742154509) | 一手 | 12-26 | 55 号条目；作者本人帖（Opus 5.6 + GPT-6.3 Astra + Blender + Unreal Engine 5.9 + ArtCraft MCP + OpenCode/T3；20:46 UTC） |
+| S74 | [Jens Mansfeld：仓库交给你的 AI agent 学](https://x.com/jensmansfeld/status/2136926771140346314) | 一手 | 12-26 | 55 号条目；作者回复（t.co → github.com/imjenseits/DinoForest） |
 
 ## 核实说明
 
@@ -89,6 +102,12 @@
 - 48 号 GOAT-BENCH：Astra 是 22 个被试模型之一、也是两位独立复核裁判之一（仓库内有 `astra63_referee_*.md`），**不是用 Astra 开发的项目**；许可按 README 标 CC BY 4.0、仓库根目录无 LICENSE 文件（徽章与「License」段一致），按证据如实标注。
 - 49 号 Versal：Astra 为上层语言规划模型（"Cuts YAM desk-tidying time by 37.0% with Astra"），非 Versal 模型本身的训练来源；LICENSE 为 CC BY-NC 4.0（非商用），GitHub API 识别为 Other。
 - 50 号 codex-gemini-config：目标模型为 GPT-6.3 Astra（Codex）与 Gemini 4 Neon/Carbon，仓库无「由 Astra 开发」的声明；MIT。
+- 12-27 新增 51–55 号：只读仓库 README / LICENSE / 关键文件与 X 原帖（`gh api` 只读），未 clone、未安装、未跑任何被收录项目的代码；数字为作者自报、未复现。
+- 51 号 First Breath：仓库 README 明写由 GPT-6.3 Astra 在 Codex 写出并渲染；代码/脚本/文档 MIT、影片/静帧/配乐/字幕 CC BY 4.0、MakeHuman 网格 CC0；作者 X 帖自评转场与水母镜头仍可改。
+- 52 号 Changthang Drive：Astra 归属**仅见作者本人 X 帖**（S65–S67），README / ASSETS / COMMERCIAL / 提交信息均无 Astra 字样，未独立核实；ISC 许可；作者 12-27 续报 V1.2 20 km，但仓库抓取时仍为 v1.0.0（README 记 2.4 km）。
+- 53 号 EVENT HORIZON：仓库 README 与 X 帖互链；README 明写 GPT-6.3 Astra High Thinking（Devin CLI）写游戏代码、shader、UI、音频、测试与原 README；MIT；为 OpenAI × Y Combinator「12 Days of Astra」提交。
+- 54 号 Few-shot ImageNet：仓库 README 明写 `handwritten.py` 由 GPT-6.3 Astra 写（742 行、无神经网络/无梯度）；对比的 ResNet 基线与调参为作者完成；MIT；结果与局限均作者自报。
+- 55 号 Dino Forest：作者帖称使用 Opus 5.6 + GPT-6.3 Astra + Blender + Unreal Engine 5.9（混合模型，未拆分哪步由 Astra 做）；仓库 README 只写「AI coding agents write the code and the scripts」，未点名 Astra，归属**仅作者 X 帖**（S73–S74），未独立核实；MIT；约 316 MB，Blender 脚本未放进仓库，仅 macOS M4 Pro 实测，Win/Linux 构建未验证。
 - 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
 
 ## 版权

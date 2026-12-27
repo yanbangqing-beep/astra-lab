@@ -2,11 +2,11 @@
 
 **把别人用 GPT-6.3 Astra 做成的开源项目、工具和派单写法，收成一份能直接复用的索引。** 每条都带来源；能确认许可证的写明，许可不明如实标注「未标注」；2026-12-25 起新增条目必须有明确开源许可。中文版在这里，英文主入口是 [README.md](README.md)。
 
-> 更新：2026-12-26 · 48 条（31 个案例 + 14 个工具与基建 + 3 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 4 条（47 案例 / 48 案例 / 49 研究 / 50 工具）
+> 更新：2026-12-27 · 53 条（35 个案例 + 14 个工具与基建 + 4 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 5 条（51 案例 / 52 案例 / 53 案例 / 54 研究 / 55 案例）
 
 模型于 **2026-12-11** 发布，在 ChatGPT、Codex 和 API 上线（模型名 `gpt-6.3-astra`）。这个仓库不追新闻，只收集**能被再次派活的样本**：别人做成了什么、用了什么栈、简报怎么写的、怎么判断做完了。数字默认是作者自报、我们未复现；核过的会写明。
 
-给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 48 条压成一页，含分组、文件说明与引用规则。
+给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 53 条压成一页，含分组、文件说明与引用规则。
 
 **本页导航**：[项目索引](#项目索引) · [最新收录](#最新收录) · [五条上手路径](#五条上手路径) · [简报模板 A–E](#简报模板-ae) · [一个例子](#一个例子从我想做到派单) · [收录标准](#收录标准) · [更新节奏](#更新节奏) · [许可](#许可)
 
@@ -42,6 +42,10 @@
 | [DUT-Modeling](https://github.com/ruihong1109-ctrl/DUT-Modeling) | 24 小时持续模式，从空场景重建大连理工凌水校区 | 代码 MIT / 模型 CC BY 4.0 |
 | [astra-char-motion](https://github.com/keijiro/astra-char-motion) | 没有动捕和动画片段，让机器人走路打拳 | 未标注 |
 | [blind-crest](https://github.com/zavrenn/blind-crest) | 头盔视角的 Three.js 摩托车竞速（1.87 km、三车、180 Hz） | MIT |
+| [micro-voice-isolation](https://github.com/MrFruitDude/micro-voice-isolation) | Rust 流式语音隔离：只留离麦克风最近的人（Astra 归属仅作者 X 帖，仓库无字样） | Apache-2.0 |
+| [羌塘无人区（Changthang Drive）](https://github.com/www222fff/changthang-drive) | 7.69 MB 单文件 Three.js 西藏无人区 3D 越野（Astra 证据仅作者 X 帖） | ISC |
+| [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) | 51 KB 单文件 WebGL2 黑洞光追 + 可玩轨道飞行，Astra 两次会话写成 | MIT |
+| [Dino Forest](https://github.com/imjenseits/DinoForest) | 14 小时做出的 Unreal Engine 5.9 恐龙森林游戏（Opus 5.6 + GPT-6.3 Astra，混合模型） | MIT |
 
 ### C · 音视频与多模态
 
@@ -54,6 +58,8 @@
 | [Liar Liar](https://github.com/Vheissu/liarliar) | 逐帧对照手势与话语的视频审讯工具，本地优先 | 未标注 |
 | [nanolize](https://github.com/NVlabs/nanolize) | NVlabs 多智能体流水线：文字 brief → 4K 代码生成影片 | Apache-2.0 |
 | [anime-train](https://github.com/noircpu/anime-train) | 33 秒镰仓踏切动漫镜头，7,315 行 Python 由 Astra 写 | src MIT / Blender CC BY 4.0 |
+| [GOAT-BENCH](https://github.com/rpinho/goat-bench) | 4 运动 40 传奇 22 模型盲评，再恢复真名对照；Astra 主榜第 3 兼独立复核裁判 | CC BY 4.0（README） |
+| [First Breath](https://github.com/simonmesmith/first-breath) | 66 秒纯代码影片：Astra 写自定义 C++ 光追，9 个 3D 世界卡点 | 代码 MIT / 影片 CC BY 4.0 |
 
 ### D · 硬件与制造
 
@@ -86,6 +92,7 @@
 | [astra-lint](https://github.com/Gipppp121/astra-lint) | 读 AGENTS.md 之前先给规则做体检 | MIT |
 | [unity-codex-astra-games](https://github.com/akhilm2223/unity-codex-astra-games) | 让 Codex 真去看 Unity 的 Game 视图 | MIT |
 | [TEMPU](https://github.com/ethanplusai/tempu) | 给 Codex 在 DAW 里干活的工具，不是 Astra 自制作品 | MIT（$29 安装包） |
+| [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | 给 Codex（Astra）+ Antigravity 的精简 AGENTS.md / rules 与 1 秒只读审计器 | MIT |
 
 ### G · 研究：把模型当被试
 
@@ -95,19 +102,23 @@
 | [PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | 让机器人 agent 少花 token 多拿成功率 | 未标注 |
 | [awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel) | 90 条侧信道动手测试：笔杆、按键声、反光、唇读 | 未标注 |
 | [Versal](https://github.com/LatentVerseTech/Versal) | 跨本体机器人操作模型；Astra 当上层规划「大脑」 | CC BY-NC 4.0 |
+| [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet) | Astra 写的 742 行无梯度分类器：5–10 张/类胜调过的 ResNet，50 张被 ResNet-34 反超 | MIT |
 
 ---
 
 ## 最新收录
 
-2026-12-26 最新收录的 4 条（详见 [项目库](catalog/02-projects.md)）：
+2026-12-27 最新收录的 5 条（详见 [项目库](catalog/02-projects.md)）：
 
 | Project | Description | License |
 | --- | --- | --- |
-| [micro-voice-isolation](https://github.com/MrFruitDude/micro-voice-isolation) | Rust 流式语音隔离：每路实时调用约占单核 0.03%；作者帖称由 Opus 5.6 + GPT 6.3 Astra 多子 agent 做出（仓库无 Astra 字样） | Apache-2.0 |
-| [GOAT-BENCH](https://github.com/rpinho/goat-bench) | 4 运动 40 传奇 22 模型的盲评 + 恢复真名对照；Astra 主榜第 3，并任独立复核裁判 | CC BY 4.0（README） |
-| [Versal](https://github.com/LatentVerseTech/Versal) | 跨本体机器人操作模型；Astra 当上层规划，RoboDojo 126 次运行成功率 35.7% → 40.5% | CC BY-NC 4.0 |
-| [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | 给 Codex（Astra）+ Antigravity 的精简 AGENTS.md / rules，附 1 秒只读审计器 | MIT |
+| [First Breath](https://github.com/simonmesmith/first-breath) | 66 秒纯代码影片：Astra 写并渲染自定义 C++ 光追（1,584 帧），配乐由 OpenAI Sound 生成 | 代码 MIT / 影片 CC BY 4.0 |
+| [羌塘无人区（Changthang Drive）](https://github.com/www222fff/changthang-drive) | 7.69 MB 单文件 Three.js 西藏无人区 3D 越野；Astra 证据仅作者 X 帖 | ISC |
+| [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) | 51 KB 单文件 WebGL2 黑洞光追 + 可玩轨道飞行，Astra 两次会话写成 | MIT |
+| [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet) | Astra 写的 742 行无梯度分类器：5–10 张/类胜调过的 ResNet，50 张被 ResNet-34 反超 | MIT |
+| [Dino Forest](https://github.com/imjenseits/DinoForest) | 14 小时的 Unreal Engine 5.9 C++ 恐龙森林游戏（Opus 5.6 + GPT-6.3 Astra + Blender/MCP；混合模型） | MIT |
+
+2026-12-26 已收录：[micro-voice-isolation](https://github.com/MrFruitDude/micro-voice-isolation)（Apache-2.0）· [GOAT-BENCH](https://github.com/rpinho/goat-bench)（CC BY 4.0）· [Versal](https://github.com/LatentVerseTech/Versal)（CC BY-NC 4.0）· [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config)（MIT）。
 
 2026-12-25 已收录：[nanolize](https://github.com/NVlabs/nanolize)（Apache-2.0）· [blood-pico](https://github.com/chalkers/blood-pico)（MIT）· [TEMPU](https://github.com/ethanplusai/tempu)（MIT，$29 安装包，非 Astra 作品）· [anime-train](https://github.com/noircpu/anime-train)（src MIT / Blender CC BY 4.0）· [blind-crest](https://github.com/zavrenn/blind-crest)（MIT）。
 

@@ -4,7 +4,7 @@
 > reusable briefs, toolchains and acceptance checks. Every entry carries a source link.
 > 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。许可证能确认时写明；自 2026-12-25 起的新增条目要求有明确开源许可，更早的 1–39 号条目保持原样。
 
-## 内容 · What is in here (48 entries in 7 groups: A–G; counts: 31 builds + 14 tools and infrastructure + 3 research and tests)
+## 内容 · What is in here (53 entries in 7 groups: A–G; counts: 35 builds + 14 tools and infrastructure + 4 research and tests)
 
 ### A. 评审台与小工具（模型顺手造出来的"判断器"）
 
@@ -29,6 +29,9 @@
 - 33. astra-char-motion — 没有动捕和动画片段，让机器人走路打拳 · 6.3
 - 46. blind-crest — 头盔视角的 Three.js 摩托车竞速（1.87 km；Astra 归属仅作者 X 帖，仓库无字样）· 6.3
 - 47. micro-voice-isolation — Rust 流式语音隔离：只留离麦克风最近的人；Opus 5.6 + GPT 6.3 Astra 多子 agent 做出（归属仅作者 X 帖），Apache-2.0 · 6.3
+- 52. Changthang Drive（羌塘无人区）— 7.69 MB 单文件 Three.js 西藏无人区 3D 越野；主模型 GPT-6.3 Astra + 并行 Claude Sonnet 5.6 + Grok Build（归属仅作者 X 帖），ISC；作者续报 V1.2 20 km/6 地貌 · 6.3
+- 53. EVENT HORIZON — 12 Lights of Astra：51 KB 单文件 WebGL2 黑洞广义相对论光追 + 可玩轨道飞行（Astra High Thinking / Devin CLI 两段会话），MIT · 6.3
+- 55. Dino Forest — 14 小时做出的 Unreal Engine 5.9 C++ 恐龙森林游戏（Opus 5.6 + GPT-6.3 Astra + Blender/MCP；仓库只写 AI coding agents，Astra 归属仅作者 X 帖），MIT · 6.3
 
 ### C. 音视频与多模态
 
@@ -40,6 +43,7 @@
 - 40. nano-code2video / nanolize — 用公开模型复现"GPT-Ada 同款"4K 代码→视频（混合模型 harness；Rally 40s/960 帧，515 agents / $4,518.60 / 33h，作者自报）· 6.3
 - 45. Anime Train — GPT-6.3 Astra 写的 33 秒镰仓踏切动漫镜头（7,315 行 Python，24 版迭代；代码 MIT / Blender 文件 CC BY 4.0）· 6.3
 - 48. GOAT-BENCH — 盲测物理数据评史上最伟大运动员，再恢复真名测偏见（Astra 为主榜第 3、独立复核裁判；4 运动/40 传奇/22 模型）· 6.3
+- 51. First Breath — GPT-6.3 Astra 写的 66 秒纯代码影片（C++ Embree 光追渲染器 + 9 个 3D 世界卡点 1,584 帧；配乐/旁白/音效由 OpenAI Sound 生成）；代码 MIT / 影片 CC BY 4.0 · 6.3
 
 ### D. 硬件与制造
 
@@ -74,21 +78,22 @@
 - 29. PyRUA-Lean — 让机器人 agent 少花 token 多拿成功率 · 6.3
 - 39. awesome-astra-side-channel — 90 条侧信道动手测试：笔杆、按键声、反光、唇读 · 6.3
 - 49. Versal — 语言可控的跨本体机器人操作模型；Astra 当上层规划（RoboDojo 126 次运行成功率 35.7% → 40.5%）；CC BY-NC 4.0 · 6.3
+- 54. Few-shot ImageNet — GPT-6.3 Astra 写的 742 行无神经网络/无梯度 ImageNet 分类器（固定图像块特征 + Fisher 向量 + 岭回归）对比调过的 ResNet-18/34；5 张/类 22.8% vs 15.1%，50 张被 ResNet-34 反超，MIT · 6.3
 
 
 
 
 ## 文件 · Files
 
-- `README.md` — English main entry: one-line value, project index (48 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
-- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 48 条、最新收录、五条上手路径、简报模板）
+- `README.md` — English main entry: one-line value, project index (53 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
+- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 53 条、最新收录、五条上手路径、简报模板）
 - `README.en.md` — alias of README.md（旧英文链接，保留兼容）
 - `catalog/01-official.md` — 发布信息、能力边界、持续模式怎么开
-- `catalog/02-projects.md` — 全部分条目（48 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
+- `catalog/02-projects.md` — 全部分条目（53 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
 - `catalog/03-briefs.md` — 5 个简报模板（A–E）+ 通用三条
 - `catalog/04-toolchain.md` — 工具链与基建
 - `catalog/05-cost.md` — 套餐、社区实测成本账
-- `sources.md` — 每条来源（S1–S61），含未采用的同类索引与核实说明
+- `sources.md` — 每条来源（S1–S74），含未采用的同类索引与核实说明
 - `NOTIFY.md` — 已通知作者表
 - 脚本：`scripts/find-candidates.py`（每日/每周候选扫描）、`scripts/check-counts.py`（计数一致性，CI）、`scripts/check-links.sh`（失效链接扫描）、`scripts/check-links.sh` 的每周 CI 在 `.github/workflows/link-check.yml`
 

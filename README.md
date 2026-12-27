@@ -2,11 +2,11 @@
 
 **An index of open-source projects, tools and brief templates built with GPT-6.3 Astra** — each entry carries a source, a license where one is confirmed, and a plain note on whether the model's part is verified. English first; the Simplified Chinese edition lives in [README.zh-CN.md](README.zh-CN.md), and `README.en.md` redirects here.
 
-> Updated 2026-12-26 · 48 entries (31 builds + 14 tools and infrastructure + 3 research and tests) · 5 brief templates · every entry sourced · 4 new entries (47, 48 builds; 49 research; 50 tool)
+> Updated 2026-12-27 · 53 entries (35 builds + 14 tools and infrastructure + 4 research and tests) · 5 brief templates · every entry sourced · 5 new entries (51, 52, 53, 55 builds; 54 research)
 
 GPT-6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-astra`). This is not a news feed. It collects **samples you can pass back to the model**: what got built, with what stack, briefed how, and how "done" was judged. Numbers are author-reported unless marked as checked by us.
 
-For agents: [`llms.txt`](llms.txt) flattens all 48 entries into one page with grouping, file notes and citation rules.
+For agents: [`llms.txt`](llms.txt) flattens all 53 entries into one page with grouping, file notes and citation rules.
 
 **On this page:** [Project index](#project-index) · [Latest additions](#latest-additions) · [Five ways in](#five-ways-in) · [Brief templates A–E](#brief-templates-ae) · [Worked example](#worked-example) · [What gets in](#what-gets-in) · [Cadence](#cadence) · [License](#license)
 
@@ -43,6 +43,9 @@ Full details — notes, English line, sources, model attribution and license cav
 | [astra-char-motion](https://github.com/keijiro/astra-char-motion) | Robot walk & punch without mocap or animation clips | not stated |
 | [blind-crest](https://github.com/zavrenn/blind-crest) | A helmet-camera Three.js motorcycle racer (1.87 km, 3 bikes) | MIT |
 | [micro-voice-isolation](https://github.com/MrFruitDude/micro-voice-isolation) | Rust streaming filter: keeps the nearest speaker, silences the room for ASR | Apache-2.0 |
+| [Changthang Drive](https://github.com/www222fff/changthang-drive) | A 7.69 MB single-file Three.js off-road drive across the Tibetan plateau; Astra attribution in author posts only | ISC |
+| [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) | A 51 KB single-file WebGL2 black hole ray tracer with playable orbital flight, written by Astra in two sessions | MIT |
+| [Dino Forest](https://github.com/imjenseits/DinoForest) | A 14-hour Unreal Engine 5.9 C++ dinosaur game built with Opus 5.6 + GPT-6.3 Astra (Astra attribution in author post only) | MIT |
 
 ### C · Audio, video & multimodal
 
@@ -56,6 +59,7 @@ Full details — notes, English line, sources, model attribution and license cav
 | [nanolize](https://github.com/NVlabs/nanolize) | NVlabs' Code2Video pipeline: a written brief → a 4K code-generated film | Apache-2.0 |
 | [anime-train](https://github.com/noircpu/anime-train) | A 33-second Kamakura crossing anime scene; 7,315 lines of Python by Astra | src MIT / Blender CC BY 4.0 |
 | [GOAT-BENCH](https://github.com/rpinho/goat-bench) | 4 sports, 40 legends, 22 models judge athletes blind, then with names; Astra is a subject and a referee | CC BY 4.0 (README; no LICENSE file) |
+| [First Breath](https://github.com/simonmesmith/first-breath) | A 66-second pure-code film from matter to the Singularity: Astra wrote a custom C++ ray tracer and beat-synced 9 worlds | MIT code / CC BY 4.0 film |
 
 ### D · Hardware & making
 
@@ -98,19 +102,23 @@ Full details — notes, English line, sources, model attribution and license cav
 | [PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | Robot agents: write code instead of calling tools; fewer tokens, higher success | not stated |
 | [awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel) | 90 hands-on side-channel tests: pen, keystrokes, reflections, lip-reading | not stated |
 | [Versal](https://github.com/LatentVerseTech/Versal) | Cross-embodiment robot manipulation model; Astra is the upper planning brain | CC BY-NC 4.0 |
+| [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet) | GPT-6.3 Astra's 742-line gradient-free classifier vs tuned ResNets at 5–50 shots per class | MIT |
 
 ---
 
 ## Latest additions
 
-Four entries added 2026-12-26 (details in the [project library](catalog/02-projects.md)):
+Five entries added 2026-12-27 (details in the [project library](catalog/02-projects.md)):
 
 | Project | What it is | License |
 | --- | --- | --- |
-| [micro-voice-isolation](https://github.com/MrFruitDude/micro-voice-isolation) | Rust streaming voice isolation for speech recognition: 16,816-param model, ~0.03% of a core per call. Built by Opus 5.6 + Astra (author post only) | Apache-2.0 |
-| [GOAT-BENCH](https://github.com/rpinho/goat-bench) | Blind biomechanics judging of 40 legends by 22 models, then names restored; Astra ranks #3 and referees | CC BY 4.0 (README) |
-| [Versal](https://github.com/LatentVerseTech/Versal) | Robot manipulation model with Astra as planning brain (35.7% → 40.5% on RoboDojo, 126 runs) | CC BY-NC 4.0 |
-| [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | Lean AGENTS.md/rules for Astra (Codex) + Antigravity and a 1-second read-only auditor | MIT |
+| [First Breath](https://github.com/simonmesmith/first-breath) | 66-second beat-synced film: Astra wrote and rendered a custom C++ Embree ray tracer (1,584 frames); score via OpenAI Sound | code MIT / film CC BY 4.0 |
+| [Changthang Drive](https://github.com/www222fff/changthang-drive) | 7.69 MB single-file Three.js off-road drive across the Tibetan plateau; Astra attribution in author posts only | ISC |
+| [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) | 51 KB single-file WebGL2 black hole ray tracer + playable orbital flight, written by Astra in two sessions | MIT |
+| [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet) | Astra's 742-line gradient-free classifier beats tuned ResNets at 5–10 shots; ResNet-34 overtakes at 50 | MIT |
+| [Dino Forest](https://github.com/imjenseits/DinoForest) | 14-hour Unreal Engine 5.9 C++ dinosaur game built with Opus 5.6 + GPT-6.3 Astra and MCP tools; whole MIT repo published | MIT |
+
+Added 2026-12-26: [micro-voice-isolation](https://github.com/MrFruitDude/micro-voice-isolation) (Apache-2.0) · [GOAT-BENCH](https://github.com/rpinho/goat-bench) (CC BY 4.0) · [Versal](https://github.com/LatentVerseTech/Versal) (CC BY-NC 4.0) · [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) (MIT).
 
 Added 2026-12-25: [nanolize](https://github.com/NVlabs/nanolize) (Apache-2.0) · [blood-pico](https://github.com/chalkers/blood-pico) (MIT) · [TEMPU](https://github.com/ethanplusai/tempu) (MIT; $29 installer; not an Astra work) · [anime-train](https://github.com/noircpu/anime-train) (src MIT / Blender CC BY 4.0) · [blind-crest](https://github.com/zavrenn/blind-crest) (MIT).
 

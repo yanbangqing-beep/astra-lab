@@ -2,11 +2,11 @@
 
 **把别人用 GPT-6.3 Astra 做成的开源项目、工具和派单写法，收成一份能直接复用的索引。** 每条都带来源；能确认许可证的写明，许可不明如实标注「未标注」；2026-12-25 起新增条目必须有明确开源许可。中文版在这里，英文主入口是 [README.md](README.md)。
 
-> 更新：2026-12-27 · 53 条（35 个案例 + 14 个工具与基建 + 4 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 5 条（51 案例 / 52 案例 / 53 案例 / 54 研究 / 55 案例）
+> 更新：2026-12-27 · 54 条（35 个案例 + 15 个工具与基建 + 4 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 6 条（51 工具 / 52 案例 / 53 案例 / 54 案例 / 55 研究 / 56 案例）
 
 模型于 **2026-12-11** 发布，在 ChatGPT、Codex 和 API 上线（模型名 `gpt-6.3-astra`）。这个仓库不追新闻，只收集**能被再次派活的样本**：别人做成了什么、用了什么栈、简报怎么写的、怎么判断做完了。数字默认是作者自报、我们未复现；核过的会写明。
 
-给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 53 条压成一页，含分组、文件说明与引用规则。
+给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 54 条压成一页，含分组、文件说明与引用规则。
 
 **本页导航**：[项目索引](#项目索引) · [最新收录](#最新收录) · [五条上手路径](#五条上手路径) · [简报模板 A–E](#简报模板-ae) · [一个例子](#一个例子从我想做到派单) · [收录标准](#收录标准) · [更新节奏](#更新节奏) · [许可](#许可)
 
@@ -93,6 +93,7 @@
 | [unity-codex-astra-games](https://github.com/akhilm2223/unity-codex-astra-games) | 让 Codex 真去看 Unity 的 Game 视图 | MIT |
 | [TEMPU](https://github.com/ethanplusai/tempu) | 给 Codex 在 DAW 里干活的工具，不是 Astra 自制作品 | MIT（$29 安装包） |
 | [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | 给 Codex（Astra）+ Antigravity 的精简 AGENTS.md / rules 与 1 秒只读审计器 | MIT |
+| [Kanadeus](https://github.com/Linaqruf/kanadeus) | 2D 角色动画工作台：coding agent 把单张插画重绘成可编辑图层并绑骨、逐帧批注；Astra 仅为作者帖点名的可选 coding agent | Apache-2.0（Iki MIT） |
 
 ### G · 研究：把模型当被试
 
@@ -108,10 +109,11 @@
 
 ## 最新收录
 
-2026-12-27 最新收录的 5 条（详见 [项目库](catalog/02-projects.md)）：
+2026-12-27 最新收录的 6 条（详见 [项目库](catalog/02-projects.md)）：
 
 | Project | Description | License |
 | --- | --- | --- |
+| [Kanadeus](https://github.com/Linaqruf/kanadeus) | 2D 角色动画工作台：coding agent 把单张插画重绘成可编辑图层并绑骨，再按帧批注迭代；作者帖把 GPT-6.3 Astra 与 Claude Opus 5.6 并列为可用 coding agent（非 Astra 开发作品） | Apache-2.0（Iki MIT） |
 | [First Breath](https://github.com/simonmesmith/first-breath) | 66 秒纯代码影片：Astra 写并渲染自定义 C++ 光追（1,584 帧），配乐由 OpenAI Sound 生成 | 代码 MIT / 影片 CC BY 4.0 |
 | [羌塘无人区（Changthang Drive）](https://github.com/www222fff/changthang-drive) | 7.69 MB 单文件 Three.js 西藏无人区 3D 越野；Astra 证据仅作者 X 帖 | ISC |
 | [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) | 51 KB 单文件 WebGL2 黑洞光追 + 可玩轨道飞行，Astra 两次会话写成 | MIT |

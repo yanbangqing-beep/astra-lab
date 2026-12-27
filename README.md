@@ -2,11 +2,11 @@
 
 **An index of open-source projects, tools and brief templates built with GPT-6.3 Astra** — each entry carries a source, a license where one is confirmed, and a plain note on whether the model's part is verified. English first; the Simplified Chinese edition lives in [README.zh-CN.md](README.zh-CN.md), and `README.en.md` redirects here.
 
-> Updated 2026-12-27 · 53 entries (35 builds + 14 tools and infrastructure + 4 research and tests) · 5 brief templates · every entry sourced · 5 new entries (51, 52, 53, 55 builds; 54 research)
+> Updated 2026-12-27 · 54 entries (35 builds + 15 tools and infrastructure + 4 research and tests) · 5 brief templates · every entry sourced · 6 new entries (51 tool; 52, 53, 54, 56 builds; 55 research)
 
 GPT-6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-astra`). This is not a news feed. It collects **samples you can pass back to the model**: what got built, with what stack, briefed how, and how "done" was judged. Numbers are author-reported unless marked as checked by us.
 
-For agents: [`llms.txt`](llms.txt) flattens all 53 entries into one page with grouping, file notes and citation rules.
+For agents: [`llms.txt`](llms.txt) flattens all 54 entries into one page with grouping, file notes and citation rules.
 
 **On this page:** [Project index](#project-index) · [Latest additions](#latest-additions) · [Five ways in](#five-ways-in) · [Brief templates A–E](#brief-templates-ae) · [Worked example](#worked-example) · [What gets in](#what-gets-in) · [Cadence](#cadence) · [License](#license)
 
@@ -93,6 +93,7 @@ Full details — notes, English line, sources, model attribution and license cav
 | [unity-codex-astra-games](https://github.com/akhilm2223/unity-codex-astra-games) | Codex skills + C# tools that actually look at Unity's Game view | MIT |
 | [TEMPU](https://github.com/ethanplusai/tempu) | A tool letting Codex work inside a macOS DAW — not a work made by Astra | MIT ($29 installer) |
 | [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | Shared AGENTS.md / rules for Codex (Astra) + Antigravity, plus a read-only config auditor | MIT |
+| [Kanadeus](https://github.com/Linaqruf/kanadeus) | A 2D character studio: a coding agent redraws an illustration into layers and an Iki rig, then returns for frame-pinned notes; Astra is only named as a possible agent in the author's post | Apache-2.0 (Iki MIT) |
 
 ### G · Research: the model as subject
 
@@ -108,10 +109,11 @@ Full details — notes, English line, sources, model attribution and license cav
 
 ## Latest additions
 
-Five entries added 2026-12-27 (details in the [project library](catalog/02-projects.md)):
+Six entries added 2026-12-27 (details in the [project library](catalog/02-projects.md)):
 
 | Project | What it is | License |
 | --- | --- | --- |
+| [Kanadeus](https://github.com/Linaqruf/kanadeus) | 2D character studio where a coding agent redraws one illustration into editable layers and an Iki rig, then returns for frame-pinned notes; the author lists GPT-6.3 Astra or Claude Opus 5.6 as possible agents (not an Astra-built project) | Apache-2.0 (Iki MIT) |
 | [First Breath](https://github.com/simonmesmith/first-breath) | 66-second beat-synced film: Astra wrote and rendered a custom C++ Embree ray tracer (1,584 frames); score via OpenAI Sound | code MIT / film CC BY 4.0 |
 | [Changthang Drive](https://github.com/www222fff/changthang-drive) | 7.69 MB single-file Three.js off-road drive across the Tibetan plateau; Astra attribution in author posts only | ISC |
 | [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) | 51 KB single-file WebGL2 black hole ray tracer + playable orbital flight, written by Astra in two sessions | MIT |

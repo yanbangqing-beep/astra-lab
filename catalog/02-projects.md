@@ -1,6 +1,6 @@
 # 02 · 项目库
 
-53 条（35 个案例 + 14 个工具与基建 + 4 条研究与测试），按"产出形态"分组。每条都给：做了什么、为什么放这里、来源；能算数的都写清口径。
+54 条（35 个案例 + 15 个工具与基建 + 4 条研究与测试），按"产出形态"分组。每条都给：做了什么、为什么放这里、来源；能算数的都写清口径。
 **编号按收录时间排，分组按产出形态**，所以个别组的编号不连续——顺手补进来的新条目不会让旧编号全体移位。
 标 **6.3** 的是这一代；标 **6.x** 的是前代 Astra（6 / 6.2），放进来是因为方法仍然照搬得动。
 
@@ -11,21 +11,21 @@
 
 <p align="center">
 <a href="#a">A 评审台</a> · <a href="#b">B 游戏/3D</a> · <a href="#c">C 音视频</a> · <a href="#d">D 硬件</a> · <a href="#e">E 压力测试</a> · <a href="#f">F 工具与基建</a> · <a href="#g">G 研究</a><br>
-<b>最新：</b><a href="#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63">40 nanolize</a> · <a href="#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63">43 blood-pico</a> · <a href="#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63">44 TEMPU（工具）</a> · <a href="#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63">45 Anime Train</a> · <a href="#46-blind-crest--头盔视角的-threejs-摩托车竞速--63">46 blind-crest</a> · <a href="#47-micro-voice-isolation--rust-流式语音隔离只留离麦克风最近的人--63">47 micro-voice-isolation</a> · <a href="#48-goat-bench--盲测物理数据评史上最伟大运动员再恢复真名看偏见--63">48 GOAT-BENCH</a> · <a href="#49-versal--语言可控的跨本体机器人操作模型astra-当上层大脑--63">49 Versal</a> · <a href="#50-codex-gemini-config--给-codexastra30-规则做体检的全局配置与只读审计器--63">50 codex-gemini-config</a> · <a href="#51-first-breath--gpt-63-astra-写的-66-秒纯代码影片c-光追--openai-sound--63">51 First Breath</a> · <a href="#52-changthang-drive羌塘无人区-769-mb-单文件-threejs-越野游戏--63">52 Changthang Drive</a> · <a href="#53-event-horizon--12-lights-of-astra51-kb-单文件黑洞光追--可玩轨道飞行--63">53 EVENT HORIZON</a> · <a href="#54-few-shot-imagenet--gpt-63-astra-写的-742-行无神经网络分类器-vs-调过的-resnet--63">54 Few-shot ImageNet</a> · <a href="#55-dino-forest--14-小时从零做出的-unreal-engine-59-恐龙森林游戏opus-56--gpt-63-astra--63">55 Dino Forest</a>
+<b>最新：</b><a href="#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63">40 nanolize</a> · <a href="#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63">43 blood-pico</a> · <a href="#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63">44 TEMPU（工具）</a> · <a href="#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63">45 Anime Train</a> · <a href="#46-blind-crest--头盔视角的-threejs-摩托车竞速--63">46 blind-crest</a> · <a href="#47-micro-voice-isolation--rust-流式语音隔离只留离麦克风最近的人--63">47 micro-voice-isolation</a> · <a href="#48-goat-bench--盲测物理数据评史上最伟大运动员再恢复真名看偏见--63">48 GOAT-BENCH</a> · <a href="#49-versal--语言可控的跨本体机器人操作模型astra-当上层大脑--63">49 Versal</a> · <a href="#50-codex-gemini-config--给-codexastra30-规则做体检的全局配置与只读审计器--63">50 codex-gemini-config</a> · <a href="#51-kanadeus--让-coding-agent-从一张插画重绘绑骨并逐帧批注的-2d-动画工作台--63">51 Kanadeus（工具）</a> · <a href="#52-first-breath--gpt-63-astra-写的-66-秒纯代码影片c-光追--openai-sound--63">52 First Breath</a> · <a href="#53-changthang-drive羌塘无人区-769-mb-单文件-threejs-越野游戏--63">53 Changthang Drive</a> · <a href="#54-event-horizon--12-lights-of-astra51-kb-单文件黑洞光追--可玩轨道飞行--63">54 EVENT HORIZON</a> · <a href="#55-few-shot-imagenet--gpt-63-astra-写的-742-行无神经网络分类器-vs-调过的-resnet--63">55 Few-shot ImageNet</a> · <a href="#56-dino-forest--14-小时从零做出的-unreal-engine-59-恐龙森林游戏opus-56--gpt-63-astra--63">56 Dino Forest</a>
 </p>
 
 <details>
-<summary><b>展开全部 53 条目录（手机上点这里）</b></summary>
+<summary><b>展开全部 54 条目录（手机上点这里）</b></summary>
 
 | 组 | 条目 |
 | --- | --- |
 | [A · 评审台与小工具](#a) | [1 MeTube](#1-metube--youtube-选题盲测台--63) · [2 ReelDrop](#2-reeldrop--mac-上的-youtube-下载器--63) · [3 配音工作台](#3-配音工作台--先录人声动画回头对齐--63) · [27 Academic Figure Generator](#27-academic-figure-generator--论文段落--可编辑示意图--63) |
-| [B · 浏览器游戏与 3D 场景](#b) | [4 Storm Passage](#4-storm-passage--3d-帆船--63) · [5 Inside Music Studio](#5-inside-music-studio--把一首歌拆开飞进去--63) · [6 filament](#6-织物实验室-filament--可以上手撕的布料--62) · [7 Melee Royale](#7-melee-royale--25-年前的-gamecube-游戏改成-100-人网页大逃杀--6x) · [8 storm-race](#8-四驱车游戏-storm-race--6x) · [9 海洋生存游戏](#9-单文件海洋生存游戏--62) · [10 3D 飞行游戏](#10-3d-飞行游戏--hyper3d-rodinmcp--6x) · [25 One Shot 两连测](#25-one-shot-游戏两连测--保留原始-prompt-与-html--6x) · [30 Gensokyo-3D](#30-gensokyo-3d--程序化生成的东方幻想乡33-区-2863-间室内--63) · [31 salmon-run](#31-salmon-run--一片三文鱼在-webgpu-里逆流而上--63) · [32 DUT-Modeling](#32-dut-modeling--24-小时持续模式从空场景重建大连理工凌水校区--63) · [33 astra-char-motion](#33-astra-char-motion--没有动捕和动画片段让机器人走路打拳--63) · [46 blind-crest](#46-blind-crest--头盔视角的-threejs-摩托车竞速--63) · [47 micro-voice-isolation](#47-micro-voice-isolation--rust-流式语音隔离只留离麦克风最近的人--63) · [52 Changthang Drive](#52-changthang-drive羌塘无人区-769-mb-单文件-threejs-越野游戏--63) · [53 EVENT HORIZON](#53-event-horizon--12-lights-of-astra51-kb-单文件黑洞光追--可玩轨道飞行--63) · [55 Dino Forest](#55-dino-forest--14-小时从零做出的-unreal-engine-59-恐龙森林游戏opus-56--gpt-63-astra--63) |
-| [C · 音视频与多模态](#c) | [11 3D 足球回放](#11-3d-足球回放--从电视转播重建--63) · [12 网球 3D 轨迹](#12-网球回合--3d-轨迹官方-demo--63) · [13 英国 3D 天气地图](#13-英国-3d-天气地图--63) · [14 22 页 PowerPoint](#14-22-页-powerpoint--63) · [34 Liar Liar](#34-liar-liar--逐帧对手势和嘴上说的对不上--63) · [40 nanolize](#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63) · [45 Anime Train](#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63) · [48 GOAT-BENCH](#48-goat-bench--盲测物理数据评史上最伟大运动员再恢复真名看偏见--63) · [51 First Breath](#51-first-breath--gpt-63-astra-写的-66-秒纯代码影片c-光追--openai-sound--63) |
+| [B · 浏览器游戏与 3D 场景](#b) | [4 Storm Passage](#4-storm-passage--3d-帆船--63) · [5 Inside Music Studio](#5-inside-music-studio--把一首歌拆开飞进去--63) · [6 filament](#6-织物实验室-filament--可以上手撕的布料--62) · [7 Melee Royale](#7-melee-royale--25-年前的-gamecube-游戏改成-100-人网页大逃杀--6x) · [8 storm-race](#8-四驱车游戏-storm-race--6x) · [9 海洋生存游戏](#9-单文件海洋生存游戏--62) · [10 3D 飞行游戏](#10-3d-飞行游戏--hyper3d-rodinmcp--6x) · [25 One Shot 两连测](#25-one-shot-游戏两连测--保留原始-prompt-与-html--6x) · [30 Gensokyo-3D](#30-gensokyo-3d--程序化生成的东方幻想乡33-区-2863-间室内--63) · [31 salmon-run](#31-salmon-run--一片三文鱼在-webgpu-里逆流而上--63) · [32 DUT-Modeling](#32-dut-modeling--24-小时持续模式从空场景重建大连理工凌水校区--63) · [33 astra-char-motion](#33-astra-char-motion--没有动捕和动画片段让机器人走路打拳--63) · [46 blind-crest](#46-blind-crest--头盔视角的-threejs-摩托车竞速--63) · [47 micro-voice-isolation](#47-micro-voice-isolation--rust-流式语音隔离只留离麦克风最近的人--63) · [53 Changthang Drive](#53-changthang-drive羌塘无人区-769-mb-单文件-threejs-越野游戏--63) · [54 EVENT HORIZON](#54-event-horizon--12-lights-of-astra51-kb-单文件黑洞光追--可玩轨道飞行--63) · [56 Dino Forest](#56-dino-forest--14-小时从零做出的-unreal-engine-59-恐龙森林游戏opus-56--gpt-63-astra--63) |
+| [C · 音视频与多模态](#c) | [11 3D 足球回放](#11-3d-足球回放--从电视转播重建--63) · [12 网球 3D 轨迹](#12-网球回合--3d-轨迹官方-demo--63) · [13 英国 3D 天气地图](#13-英国-3d-天气地图--63) · [14 22 页 PowerPoint](#14-22-页-powerpoint--63) · [34 Liar Liar](#34-liar-liar--逐帧对手势和嘴上说的对不上--63) · [40 nanolize](#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63) · [45 Anime Train](#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63) · [48 GOAT-BENCH](#48-goat-bench--盲测物理数据评史上最伟大运动员再恢复真名看偏见--63) · [52 First Breath](#52-first-breath--gpt-63-astra-写的-66-秒纯代码影片c-光追--openai-sound--63) |
 | [D · 硬件与制造](#d) | [15 对话设备原型](#15-对话设备原型--一周内出外壳电路界面--6x) · [16 Sloop Studio](#16-sloop-studio--给-60-美元的硬件合成器编程--63) · [35 BarkLM](#35-barklm--树莓派-5-上-18-ms-听狗叫再让-astra-猜它要什么--63) · [43 blood-pico](#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63) |
 | [E · 编码与推理压力测试](#e) | [17 周日填字游戏](#17-周日填字游戏--8-个模型里第一--63) · [18 官方端到端三连](#18-官方端到端三连--63) |
-| [F · 给模型做的工具与基建](#f-给模型做的工具与基建不是产出是让别人用上它的东西) | [19 FreeHand](#19-freehand--把-harness-砍到只剩一个-bash-工具--63) · [20 ldraw-nova](#20-ldraw-nova--把做个乐高模型做成一整条-agent-流水线--63) · [21 codex-astra-luna-orchestrator](#21-codex-astra-luna-orchestrator--astra-当大脑luna-当手--6x) · [22 codex-pooler](#22-codex-pooler--团队共用一个-codex-网关--6x) · [23 ModelTrace](#23-modeltrace--先问一句这真是那个模型吗--6x) · [24 Astra-Ares](#24-astra-ares--让任务自己决定想多久--63) · [28 若存 RuoCun](#28-若存-ruocun--一个用中文课教出来的-coding-agent--63) · [36 101-percent-of-astra-6.3](#36-101-percent-of-astra-63--16-个-agent-skills-给-astra-换一套工作习惯--63) · [37 astra-lint](#37-astra-lint--在-astra-读-agentsmd-之前先给规则做体检--63) · [38 unity-codex-astra-games](#38-unity-codex-astra-games--让-codex-真去看-unity-的-game-视图--63) · [44 TEMPU](#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63) · [50 codex-gemini-config](#50-codex-gemini-config--给-codexastra30-规则做体检的全局配置与只读审计器--63) |
-| [G · 研究](#g) | [26 RoboICL](#26-roboicl--少样本学机器人操作--63) · [29 PyRUA-Lean](#29-pyrua-lean--让机器人-agent-少花-token-多拿成功率--63) · [39 awesome-astra-side-channel](#39-awesome-astra-side-channel--90-条侧信道动手测试笔杆按键声反光唇读--63) · [49 Versal](#49-versal--语言可控的跨本体机器人操作模型astra-当上层大脑--63) · [54 Few-shot ImageNet](#54-few-shot-imagenet--gpt-63-astra-写的-742-行无神经网络分类器-vs-调过的-resnet--63) |
+| [F · 给模型做的工具与基建](#f-给模型做的工具与基建不是产出是让别人用上它的东西) | [19 FreeHand](#19-freehand--把-harness-砍到只剩一个-bash-工具--63) · [20 ldraw-nova](#20-ldraw-nova--把做个乐高模型做成一整条-agent-流水线--63) · [21 codex-astra-luna-orchestrator](#21-codex-astra-luna-orchestrator--astra-当大脑luna-当手--6x) · [22 codex-pooler](#22-codex-pooler--团队共用一个-codex-网关--6x) · [23 ModelTrace](#23-modeltrace--先问一句这真是那个模型吗--6x) · [24 Astra-Ares](#24-astra-ares--让任务自己决定想多久--63) · [28 若存 RuoCun](#28-若存-ruocun--一个用中文课教出来的-coding-agent--63) · [36 101-percent-of-astra-6.3](#36-101-percent-of-astra-63--16-个-agent-skills-给-astra-换一套工作习惯--63) · [37 astra-lint](#37-astra-lint--在-astra-读-agentsmd-之前先给规则做体检--63) · [38 unity-codex-astra-games](#38-unity-codex-astra-games--让-codex-真去看-unity-的-game-视图--63) · [44 TEMPU](#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63) · [50 codex-gemini-config](#50-codex-gemini-config--给-codexastra30-规则做体检的全局配置与只读审计器--63) · [51 Kanadeus](#51-kanadeus--让-coding-agent-从一张插画重绘绑骨并逐帧批注的-2d-动画工作台--63) |
+| [G · 研究](#g) | [26 RoboICL](#26-roboicl--少样本学机器人操作--63) · [29 PyRUA-Lean](#29-pyrua-lean--让机器人-agent-少花-token-多拿成功率--63) · [39 awesome-astra-side-channel](#39-awesome-astra-side-channel--90-条侧信道动手测试笔杆按键声反光唇读--63) · [49 Versal](#49-versal--语言可控的跨本体机器人操作模型astra-当上层大脑--63) · [55 Few-shot ImageNet](#55-few-shot-imagenet--gpt-63-astra-写的-742-行无神经网络分类器-vs-调过的-resnet--63) |
 
 </details>
 
@@ -204,7 +204,7 @@ Unity 6000.7.0f1 实验：两次 `gpt-6.3-astra` xhigh session 写出 C# 控制�
 
 ---
 
-### 52. Changthang Drive（羌塘无人区）— 7.69 MB 单文件 Three.js 越野游戏 · 6.3
+### 53. Changthang Drive（羌塘无人区）— 7.69 MB 单文件 Three.js 越野游戏 · 6.3
 
 开着越野车穿越虚构的西藏羌塘无人区：约 2.4 公里路线（v1.0.0），从山坡风马旗沿湖驶向北岸垭口，砂石路面会降低抓地力；浏览器点开即玩，离线版是单个 HTML。作者复盘的开发时间线：09:30 输入第一条提示词 → 09:41 拿到首个可玩版本 → 09:52 完成画面优化与全程驾驶测试 → 10:15 发布到 GitHub，下午再用约 22 分钟补上 Xbox / PS / 国产 USB 手柄支持。主模型 GPT-6.3 Astra，并行子模型 Claude Sonnet 5.6，开发工具 Grok Build；**模型归属仅在作者 X 帖**——仓库 README / ASSETS / COMMERCIAL / 提交信息都没有 Astra 字样，未独立核实。
 
@@ -222,7 +222,7 @@ Unity 6000.7.0f1 实验：两次 `gpt-6.3-astra` xhigh session 写出 C# 控制�
 
 ---
 
-### 53. EVENT HORIZON — 12 Lights of Astra：51 KB 单文件黑洞光追 + 可玩轨道飞行 · 6.3
+### 54. EVENT HORIZON — 12 Lights of Astra：51 KB 单文件黑洞光追 + 可玩轨道飞行 · 6.3
 
 在单文件 HTML（初版 51,114 字节，v1.0.1 为 52,284 字节）里实时做广义相对论黑洞光线追踪，并让你驾驶光帆小艇绕史瓦西黑洞收集 12 盏灯：每个像素沿测地线方程反向积分（Velocity Verlet，含引力透镜、Doppler beaming、引力红移与船上/远方双时钟），带 27.9 秒预告片、4 档画质与 Photo 模式。README 明写由 GPT-6.3 Astra High Thinking（Devin CLI 3000.18.13）在两次会话中完成，为 OpenAI × Y Combinator「12 Days of Astra」提交；仓库公开 prompt、BRIEF、两段会话的 93 次工具调用记录与 Playwright 验证脚本。
 
@@ -238,7 +238,7 @@ Unity 6000.7.0f1 实验：两次 `gpt-6.3-astra` xhigh session 写出 C# 控制�
 
 ---
 
-### 55. Dino Forest — 14 小时从零做出的 Unreal Engine 5.9 恐龙森林游戏（Opus 5.6 + GPT-6.3 Astra） · 6.3
+### 56. Dino Forest — 14 小时从零做出的 Unreal Engine 5.9 恐龙森林游戏（Opus 5.6 + GPT-6.3 Astra） · 6.3
 
 Unreal Engine 5.9 C++ 游戏：你是一只小型带羽恐龙，要在史前森林里收集 10 只甲虫喂巢里的雏鸟；5 只甲虫骑在行走的腕龙背上，可以爬上腕龙腿搭便车、从树上滑翔回巢，运食物时要听翼龙俯冲的动静、躲到蕨类/树后或侧跳。作者 14 小时从零做到可玩版，明确说用了 **Opus 5.6 + GPT-6.3 Astra**、Blender 与 Unreal Engine 5.9，声音设计与预告剪辑走 `@get_artcraft` MCP，整体在 `@opencode` + `@t3dotcodes` 里编排；随后把整个项目开源。**仓库 README 只写「AI coding agents write the code and the scripts」，没有点名 Astra**，且是混合模型协作、未拆分哪部分由 Astra 写，归属仅作者 X 帖、未独立核实。
 
@@ -339,7 +339,7 @@ EZ（GitHub noircpu / X @EZheng66099）把整场"镰仓高校前踏切"的动漫
 
 ---
 
-### 51. First Breath — GPT-6.3 Astra 写的 66 秒纯代码影片（C++ 光追 + OpenAI Sound） · 6.3
+### 52. First Breath — GPT-6.3 Astra 写的 66 秒纯代码影片（C++ 光追 + OpenAI Sound） · 6.3
 
 66 秒卡点短片：镜头从冷却的岩石飞向第一次自我复制的分子，细胞分裂、身体脉动、眼睛睁开，再进入「机器开始设计心智」。概念与创意方向是 Simon Smith，README 明写「Written, programmed and rendered by GPT-6.3 Astra in Codex」：Astra 在 Codex 持续模式（2 小时上限）里写自定义 C++ 光追渲染器（Embree）、9 个程序化 3D 世界与 Python 渲染脚本，并用 OpenAI Sound 生成 144 BPM 配乐、旁白与音效，再按 10 帧/拍对齐到 24 fps 的 1,584 帧。为什么放这里：它不是「模型出片」，而是把渲染器、分镜几何与节拍同步都写成可复算的代码。
 
@@ -545,6 +545,21 @@ Ethan 写的开源 Mac DAW：把 AI 对话放到编排时间线旁边，让 Code
 
 ---
 
+### 51. Kanadeus — 让 coding agent 从一张插画重绘、绑骨并逐帧批注的 2D 动画工作台 · 6.3
+
+Linaqruf 的 2D 角色动画 studio（Windows beta + 浏览器离线课程）：给一张角色插画，让能看图 / 改文件 / 跑命令的 coding agent 把画面重绘成可编辑图层（Redraw，或实验性的 Keep pixels）、搭 `.iki` 骨架，产出回到 Kanadeus 审片——暂停任意帧钉一条修改意见，再交给 agent 改下一版；支持 10 阶段检查、批准画稿后再绑骨、本机 PC 库自动收件，以及 `.iki` / `.kanadeus` 工程导入导出。为什么放这里：F 组里少见的「把 coding-agent 工作流做成完整交互工作台，而不是只发一份 SKILL.md」的样本；**它不是 Astra 开发的作品**——作者 X 帖只说你可以让 coding agent（GPT 6.3 Astra 或 Claude Opus 5.6）帮你安装并走完整套 commission 流程，仓库 README 与 kit 文档都没有 Astra 字样。
+
+- 用途 / 适用人群：做 2D 角色动画、虚拟形象或想用 coding agent 自动化「拆层 → 绑骨 → 审片迭代」的创作者；需要 Node.js 24 LTS + Chrome / Edge。
+- Astra 关联：**不是「用 Astra 开发」的项目**；Astra 只是作者帖列出的可选 coding agent 之一（与 Claude Opus 5.6 并列）。仓库给 agent 的入口是 `kit/AGENTS.md.in`、`kit/CLAUDE.md.in`、`kit/skills/kanadeus/SKILL.md` 与 `kit/skills/kanadeus/agents/openai.yaml`；`kit/README.md` 写的是「Codex or Claude Code」，未点名 Astra。
+- 看点：README 把边界写清——目前仅 Windows beta；只导出 Iki（`.iki`），不能导出 Cubism / VTube Studio；转头幅度大时脸会歪，500 个部件的角色仍可能动起来像一张扁平 PNG，物理还没完成；另提示 agent / 图像服务可能上传文件，先检查隐私与费用，时间目标也不封顶账单。
+- EN: A Windows-first 2D character studio where your coding agent redraws a single illustration into editable layers, builds an Iki rig and returns takes for frame-pinned review notes; the author's X post lists GPT-6.3 Astra or Claude Opus 5.6 as possible coding agents, but the repo makes no Astra claim and this is not an Astra-built project (Apache-2.0; Iki MIT).
+- 来源：<https://github.com/Linaqruf/kanadeus>（2026-12-27 时点，32★ / 6 fork；创建 2026-12-21）
+- 许可：Apache-2.0（根 LICENSE，需保留 NOTICE 并标注修改）；Iki 为 MIT（IKI-LICENSE.txt）；角色 Kanade 美术见 ARTWORK.md（另列二创 / 商用规则）
+- 试玩 / 下载：<https://kanadeus.com/> · Windows beta
+- 作者一手帖：<https://x.com/linaqruf_/status/2136855686369959945>（Linaqruf，2026-12-26 16:04 UTC；同帖串 2136855768322437153 补充 TTS 与角色演示）
+
+---
+
 <a id="g"></a>
 
 
@@ -596,7 +611,7 @@ LatentVerseTech 的通用操作模型：只用 21,446 小时公开机器人演�
 
 ---
 
-### 54. Few-shot ImageNet — GPT-6.3 Astra 写的 742 行无神经网络分类器 vs 调过的 ResNet · 6.3
+### 55. Few-shot ImageNet — GPT-6.3 Astra 写的 742 行无神经网络分类器 vs 调过的 ResNet · 6.3
 
 GPT-6.3 Astra 写了 742 行 Python（`handwritten.py`），不用神经网络、不用梯度：手工设计的图像块特征 + Fisher 向量 + 闭式岭回归（`ridge.py`，用留一误差选惩罚项），在 ImageNet-1K 全部 1,000 类上对比作者严格调过的 ResNet-18-D / ResNet-34-D（ResNet-D、Mixup、CutMix、label smoothing、30× weight decay、EMA、3,000 epochs、multi-scale TTA 等）。作者是普林斯顿 CS 博士生 Xingyu Dang；仓库同时放出 prompt、三个 split 文件、全部原始分数与复现脚本（MIT）。
 
@@ -612,7 +627,7 @@ GPT-6.3 Astra 写了 742 行 Python（`handwritten.py`），不用神经网络�
 
 ---
 
-## 从这 53 条里能抽出的规律
+## 从这 54 条里能抽出的规律
 
 1. **验收标准比提示词长**：能自己收敛的案例，都在简报里带了可判定的完成条件（完赛、参数一致、点击率盲测）。
 2. **"顺手造工具"是高频模式**：MeTube、配音台、评审台都是模型推断意图后的产物——所以要敢把"下一步"写进简报。
@@ -624,5 +639,5 @@ GPT-6.3 Astra 写了 742 行 Python（`handwritten.py`），不用神经网络�
 8. **能算出「每题多少钱」的条目被引用得最多**：28 号把 89 题的成本算到 ¥31，29 号把每个 episode 便宜 2.2× 摆出来——上限之争最后都会落到账本上。
 9. **这条线开始有"可复算的影片账本"了**：40 号把 4K 单镜的 agent 会话、token、美元、GPU 工时，连同人工干预次数一起公开——它是混合模型 harness，Astra 只是其中一个席位，但"产出 + 成本 + 人工介入"三项同时公开的写法值得抄。
 10. **证据也分等级，写清比强写更有用**：条目把「仓库怎么写的」和「帖子怎么说的」分开标，读者才知道哪条能当事实、哪条只能当线索——例如 43、46 的模型归属仅作者 X 帖，已在条目里注明未独立核实。自 2026-12-25 起的新增条目要求有明确开源许可；更早的 1–39 号条目保持原样（个别未在仓库附许可证文件的，原条目已有标注）。
-11. **「低字节 / 单文件」成了新的验收线**：52 号的 7.69 MB 单 HTML、53 号的 51 KB 单 HTML、51 号的纯代码 C++ 渲染器，都把交付压到「浏览器点开能跑 / 仓库直接能渲染」；体积、帧数和运行方式本身就是可检查的数字。
-12. **混合模型项目开始把「谁干了哪步」留白**：55 号（Opus 5.6 + GPT-6.3 Astra）、40 号、47 号、49 号都只公开结果与流程，不细分每一步模型；如实写「归属仅作者帖、未拆分」比强行归因更可靠。
+11. **「低字节 / 单文件」成了新的验收线**：53 号的 7.69 MB 单 HTML、54 号的 51 KB 单 HTML、52 号的纯代码 C++ 渲染器，都把交付压到「浏览器点开能跑 / 仓库直接能渲染」；体积、帧数和运行方式本身就是可检查的数字。
+12. **混合模型项目开始把「谁干了哪步」留白**：56 号（Opus 5.6 + GPT-6.3 Astra）、40 号、47 号、49 号都只公开结果与流程，不细分每一步模型；如实写「归属仅作者帖、未拆分」比强行归因更可靠。

@@ -1,6 +1,6 @@
 # 来源清单 · Sources
 
-抓取日期：2026-12-27（S62–S76 为 12-27 新增，覆盖 12-25 至 12-27 的原帖；S1–S61 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
+抓取日期：2026-12-28（S77–S84 为 12-28 新增，覆盖 12-27 至 12-28 的原帖；S62–S76 为 12-27 新增；S1–S61 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
 
 | # | 来源 | 等级 | 日期 | 用在哪 |
 | --- | --- | --- | --- | --- |
@@ -80,6 +80,14 @@
 | S74 | [imjenseits/DinoForest](https://github.com/imjenseits/DinoForest) | 仓库 | 12-27 | 56 号条目；README（UE5.9 C++、玩法/控制、Win/mac/Linux 构建、仅 macOS M4 Pro 实测、Blender 脚本未含、AI coding agents 写代码但未点名 Astra）、LICENSE（MIT）、CREDITS.md；约 316 MB；未 clone 未构建 |
 | S75 | [Jens Mansfeld：14 小时做出可玩 UE5 恐龙游戏并开源](https://x.com/jensmansfeld/status/2136926672742154509) | 一手 | 12-26 | 56 号条目；作者本人帖（Opus 5.6 + GPT-6.3 Astra + Blender + Unreal Engine 5.9 + ArtCraft MCP + OpenCode/T3；20:46 UTC） |
 | S76 | [Jens Mansfeld：仓库交给你的 AI agent 学](https://x.com/jensmansfeld/status/2136926771140346314) | 一手 | 12-26 | 56 号条目；作者回复（t.co → github.com/imjenseits/DinoForest） |
+| S77 | [petergpt/astra-hand](https://github.com/petergpt/astra-hand) | 仓库 | 12-28 | 57 号条目；README（六版 C++20 程序化 3D 手、八种手势、离线渲染、浏览器对比）、REFERENCE.md（每版 token/工时/累计成本 $10→$500、4,608 个 4K 哈希、`hand.py check`）、LICENSE（MIT）；未安装未跑 |
+| S78 | [Peter Gostev：花更多 token 能买到多少 3D 细节](https://x.com/petergostev/status/2137330455955337246) | 一手 | 12-27 | 57 号条目；作者本人帖（23:31 UTC；$10→$30→$70…→$500 累计 API 等价成本、帖内链仓库与站点） |
+| S79 | [diffusionstudio/procedural-webgpu-vegitation（Ravine）](https://github.com/diffusionstudio/procedural-webgpu-vegitation) | 仓库 | 12-28 | 58 号条目；README（Ravine 实时 WebGPU 瀑布、Rust→WASM、浅水与 3D 流动模拟、运行方式与控制）、LICENSE（MIT，Diffusion Studio Inc.）；README 未提 Astra；未构建未跑 |
+| S80 | [konstantinpaulus：Astra 6.3 做的纯数学瀑布雨林](https://x.com/konstipaulus/status/2137244696971760101) | 一手 | 12-27 | 58 号条目；作者本人帖（17:50 UTC；"Made with Astra 6.3"、零 3D 资源、Rust+WebGPU、在线演示链接） |
+| S81 | [MarcusElwin/pizzalab-bench](https://github.com/MarcusElwin/pizzalab-bench) | 仓库 | 12-28 | 59 号条目；README（100 家厨房、隐藏物理与可能出错的说明书、Bake Score 口径、榜单结果与 95% CI、8% 不可行、四类任务、Harbor/uv/Rust 运行）、LICENSE（MIT）、LICENSE-DATA.md（CC BY 4.0，含 canary）、CHANGELOG（v0.8.1）；未安装未跑 |
+| S82 | [Marcus Elwin：Astra 与 Opus 5.6 并列榜首](https://x.com/MarqKwesi/status/2137352811855991233) | 一手 | 12-28 | 59 号条目；作者本人回复（00:59 UTC，69.5 vs 67.9、100 kitchens 全开源）；主帖 00:58 UTC（pizzalab-bench.app 与仓库链接） |
+| S83 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 仓库 | 12-28 | 60 号条目；README（630 个风格、16 部长片、每条带六秒影片与 C++ 源码、skills/ 与浏览站）、LICENSE（MIT）；README 未提 Astra；未构建未跑 |
+| S84 | [iandoxsee/polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 仓库 | 12-28 | 61 号条目；README（12 篇主笔记 + 6 篇后续、顶部「Heavy use of Astra」自述、46 张插图）、WALKTHROUGH.md（证据评价专节）、check.py；LICENSE（Apache-2.0）；未安装未跑，未找到作者 X 帖 |
 
 ## 核实说明
 
@@ -111,6 +119,13 @@
 - 54 号 EVENT HORIZON：仓库 README 与 X 帖互链；README 明写 GPT-6.3 Astra High Thinking（Devin CLI）写游戏代码、shader、UI、音频、测试与原 README；MIT；为 OpenAI × Y Combinator「12 Days of Astra」提交。
 - 55 号 Few-shot ImageNet：仓库 README 明写 `handwritten.py` 由 GPT-6.3 Astra 写（742 行、无神经网络/无梯度）；对比的 ResNet 基线与调参为作者完成；MIT；结果与局限均作者自报。
 - 56 号 Dino Forest：作者帖称使用 Opus 5.6 + GPT-6.3 Astra + Blender + Unreal Engine 5.9（混合模型，未拆分哪步由 Astra 做）；仓库 README 只写「AI coding agents write the code and the scripts」，未点名 Astra，归属**仅作者 X 帖**（S75–S76），未独立核实；MIT；约 316 MB，Blender 脚本未放进仓库，仅 macOS M4 Pro 实测，Win/Linux 构建未验证。
+- 12-28 新增 57–61 号：只读仓库 README / LICENSE / REFERENCE / CHANGELOG 与 X 原帖（Ego Lite 打开 X，`gh api` 只读），未 clone、未安装、未跑任何被收录项目的代码；数字为作者自报、未复现。当日 X 搜索后段（12-28 01:00 UTC 左右）出现「出错了，请尝试重新加载」限流，后续查询无结果，不能据此断言全站无新项目。
+- 57 号 astra-hand：仓库 README 与 REFERENCE.md 明写 GPT-6.3-Astra 从第一版起逐版精修；六版合计 52h47m55s、833,949,574 tokens、$499.92（作者按 $8/$0.40/$40 每百万折算，x86-64 Debian 13 / GCC 14.2.0 复现的 4,608 个 4K 哈希）；MIT；3★。
+- 58 号 Ravine：**模型归属仅来自作者 X 帖**（"Made with Astra 6.3"），仓库 README 无 Astra/6.3 字样；仓库名 `procedural-webgpu-vegitation`（原拼写）与演示名 Ravine 对应；MIT；45★。
+- 59 号 Pizza Lab：**Astra 是被试而非开发者**——README 榜单明写 GPT-6.3 Astra 69.5（95% CI 64.0–74.5）与 Claude Opus 5.6 67.9 并列公开集第一，100 家厨房各跑一次、Harbor 上评分 v2；代码 MIT、`data/` 与 `results/` CC BY 4.0（LICENSE-DATA.md，含 canary）；作者自述物理常数为占位值。
+- 60 号 cpp-3d-styles：X 帖（2131482853779349679 / 2131894288191504481）自述 630 风格与 13 部短片由 Astra 6.3 制作；仓库 README 未点名 Astra；MIT；3,144★。
+- 61 号 polygon-tilings：README 顶部与 WALKTHROUGH.md 自述「heavy use of Astra」覆盖数学推理、证明草稿、搜索与验证代码及写作；仓库未出现模型版本号「6.3」（按 6.3 标，依据是作者 12-27 发布、与同期 Astra 6.3 用法一致——**此点为编者推断，原文只写 Astra**）；Apache-2.0；0★。
+- 未收录：同日出现的目录/聚合类仓库（awesome-*、evalcases 等）属「索引」不收；DipperPol/3D-Studio-Astra-6.3 等无许可证；少数项目仅 X 演示链接、未找到公开源码仓库。
 - 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
 
 ## 版权

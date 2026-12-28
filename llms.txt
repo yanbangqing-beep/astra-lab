@@ -4,7 +4,7 @@
 > reusable briefs, toolchains and acceptance checks. Every entry carries a source link.
 > 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。许可证能确认时写明；自 2026-12-25 起的新增条目要求有明确开源许可，更早的 1–39 号条目保持原样。
 
-## 内容 · What is in here (54 entries in 7 groups: A–G; counts: 35 builds + 15 tools and infrastructure + 4 research and tests)
+## 内容 · What is in here (59 entries in 7 groups: A–G; counts: 42 builds + 15 tools and infrastructure + 2 research and tests)
 
 ### A. 评审台与小工具（模型顺手造出来的"判断器"）
 
@@ -32,6 +32,8 @@
 - 53. Changthang Drive（羌塘无人区）— 7.69 MB 单文件 Three.js 西藏无人区 3D 越野；主模型 GPT-6.3 Astra + 并行 Claude Sonnet 5.6 + Grok Build（归属仅作者 X 帖），ISC；作者续报 V1.2 20 km/6 地貌 · 6.3
 - 54. EVENT HORIZON — 12 Lights of Astra：51 KB 单文件 WebGL2 黑洞广义相对论光追 + 可玩轨道飞行（Astra High Thinking / Devin CLI 两段会话），MIT · 6.3
 - 56. Dino Forest — 14 小时做出的 Unreal Engine 5.9 C++ 恐龙森林游戏（Opus 5.6 + GPT-6.3 Astra + Blender/MCP；仓库只写 AI coding agents，Astra 归属仅作者 X 帖），MIT · 6.3
+- 57. astra-hand — GPT-6.3-Astra 连续精修六版的 C++20 程序化 3D 手：$10 → $500 累计 token 成本，八种手势，4K 哈希基线 + 浏览器对比站，MIT · 6.3
+- 58. Ravine — Rust/WASM + WebGPU 程序化瀑布雨林，零 3D 资源；模型归属仅作者 X 帖，README 未点名 Astra，MIT · 6.3
 
 ### C. 音视频与多模态
 
@@ -80,21 +82,24 @@
 - 39. awesome-astra-side-channel — 90 条侧信道动手测试：笔杆、按键声、反光、唇读 · 6.3
 - 49. Versal — 语言可控的跨本体机器人操作模型；Astra 当上层规划（RoboDojo 126 次运行成功率 35.7% → 40.5%）；CC BY-NC 4.0 · 6.3
 - 55. Few-shot ImageNet — GPT-6.3 Astra 写的 742 行无神经网络/无梯度 ImageNet 分类器（固定图像块特征 + Fisher 向量 + 岭回归）对比调过的 ResNet-18/34；5 张/类 22.8% vs 15.1%，50 张被 ResNet-34 反超，MIT · 6.3
+- 59. Pizza Lab — 100 家披萨店隐藏物理基准（说明书可能撒谎；Bake Score 由确定性 Rust 模拟器算，Astra 69.5 与 Opus 5.6 并列第一，照说明书施工 46.7）；代码 MIT / 数据 CC BY 4.0 · 6.3
+- 60. cpp-3d-styles — 630 个 C++ 3D 风格配方 + 16 部长片，每条带影片/配方/源码；作者称由 Astra 6.3 写成（README 未点名），MIT · 6.3
+- 61. polygon-tilings — 18 篇多边形铺砌研究笔记（12 主篇 + 6 后续），附 Python/C++ 验证与搜索日志；README 自述大量使用 Astra（数学、证明草稿、验证代码、写作），Apache-2.0 · 6.3
 
 
 
 
 ## 文件 · Files
 
-- `README.md` — English main entry: one-line value, project index (54 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
-- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 54 条、最新收录、五条上手路径、简报模板）
+- `README.md` — English main entry: one-line value, project index (59 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
+- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 59 条、最新收录、五条上手路径、简报模板）
 - `README.en.md` — alias of README.md（旧英文链接，保留兼容）
 - `catalog/01-official.md` — 发布信息、能力边界、持续模式怎么开
-- `catalog/02-projects.md` — 全部分条目（54 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
+- `catalog/02-projects.md` — 全部分条目（59 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
 - `catalog/03-briefs.md` — 5 个简报模板（A–E）+ 通用三条
 - `catalog/04-toolchain.md` — 工具链与基建
 - `catalog/05-cost.md` — 套餐、社区实测成本账
-- `sources.md` — 每条来源（S1–S76），含未采用的同类索引与核实说明
+- `sources.md` — 每条来源（S1–S84），含未采用的同类索引与核实说明
 - `NOTIFY.md` — 已通知作者表
 - 脚本：`scripts/find-candidates.py`（每日/每周候选扫描）、`scripts/check-counts.py`（计数一致性，CI）、`scripts/check-links.sh`（失效链接扫描）、`scripts/check-links.sh` 的每周 CI 在 `.github/workflows/link-check.yml`
 

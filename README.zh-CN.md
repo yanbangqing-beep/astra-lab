@@ -2,11 +2,11 @@
 
 **把别人用 GPT-6.3 Astra 做成的开源项目、工具和派单写法，收成一份能直接复用的索引。** 每条都带来源；能确认许可证的写明，许可不明如实标注「未标注」；2026-12-25 起新增条目必须有明确开源许可。中文版在这里，英文主入口是 [README.md](README.md)。
 
-> 更新：2026-12-27 · 54 条（35 个案例 + 15 个工具与基建 + 4 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 6 条（51 工具 / 52 案例 / 53 案例 / 54 案例 / 55 研究 / 56 案例）
+> 更新：2026-12-28 · 59 条（42 个案例 + 15 个工具与基建 + 2 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 5 条（57 案例 / 58 案例 / 59 研究 / 60 案例 / 61 研究）
 
 模型于 **2026-12-11** 发布，在 ChatGPT、Codex 和 API 上线（模型名 `gpt-6.3-astra`）。这个仓库不追新闻，只收集**能被再次派活的样本**：别人做成了什么、用了什么栈、简报怎么写的、怎么判断做完了。数字默认是作者自报、我们未复现；核过的会写明。
 
-给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 54 条压成一页，含分组、文件说明与引用规则。
+给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 59 条压成一页，含分组、文件说明与引用规则。
 
 **本页导航**：[项目索引](#项目索引) · [最新收录](#最新收录) · [五条上手路径](#五条上手路径) · [简报模板 A–E](#简报模板-ae) · [一个例子](#一个例子从我想做到派单) · [收录标准](#收录标准) · [更新节奏](#更新节奏) · [许可](#许可)
 
@@ -46,6 +46,8 @@
 | [羌塘无人区（Changthang Drive）](https://github.com/www222fff/changthang-drive) | 7.69 MB 单文件 Three.js 西藏无人区 3D 越野（Astra 证据仅作者 X 帖） | ISC |
 | [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) | 51 KB 单文件 WebGL2 黑洞光追 + 可玩轨道飞行，Astra 两次会话写成 | MIT |
 | [Dino Forest](https://github.com/imjenseits/DinoForest) | 14 小时做出的 Unreal Engine 5.9 恐龙森林游戏（Opus 5.6 + GPT-6.3 Astra，混合模型） | MIT |
+| [astra-hand](https://github.com/petergpt/astra-hand) | Astra 用 C++20 连续精修六版的程序化 3D 手，累计 $10 → $500 token 预算，附离线渲染器与完整成本账本 | MIT |
+| [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) | Rust/WASM + WebGPU 程序化瀑布雨林，零 3D 资源；模型归属仅作者 X 帖 | MIT |
 
 ### C · 音视频与多模态
 
@@ -104,21 +106,25 @@
 | [awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel) | 90 条侧信道动手测试：笔杆、按键声、反光、唇读 | 未标注 |
 | [Versal](https://github.com/LatentVerseTech/Versal) | 跨本体机器人操作模型；Astra 当上层规划「大脑」 | CC BY-NC 4.0 |
 | [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet) | Astra 写的 742 行无梯度分类器：5–10 张/类胜调过的 ResNet，50 张被 ResNet-34 反超 | MIT |
+| [Pizza Lab](https://github.com/MarcusElwin/pizzalab-bench) | 100 家藏着隐藏物理、说明书可能撒谎的披萨店基准；Astra 69.5 居公开集榜首 | MIT 代码 / CC BY 4.0 数据 |
+| [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 个 C++ 3D 风格配方 + 16 部长片，作者称由 Astra 6.3 写成 | MIT |
+| [polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 12 篇多边形铺砌研究笔记 + 6 篇后续调查，附验证代码；README 自述大量使用 Astra | Apache-2.0 |
 
 ---
 
 ## 最新收录
 
-2026-12-27 最新收录的 6 条（详见 [项目库](catalog/02-projects.md)）：
+2026-12-28 最新收录的 5 条（详见 [项目库](catalog/02-projects.md)）：
 
 | Project | Description | License |
 | --- | --- | --- |
-| [Kanadeus](https://github.com/Linaqruf/kanadeus) | 2D 角色动画工作台：coding agent 把单张插画重绘成可编辑图层并绑骨，再按帧批注迭代；作者帖把 GPT-6.3 Astra 与 Claude Opus 5.6 并列为可用 coding agent（非 Astra 开发作品） | Apache-2.0（Iki MIT） |
-| [First Breath](https://github.com/simonmesmith/first-breath) | 66 秒纯代码影片：Astra 写并渲染自定义 C++ 光追（1,584 帧），配乐由 OpenAI Sound 生成 | 代码 MIT / 影片 CC BY 4.0 |
-| [羌塘无人区（Changthang Drive）](https://github.com/www222fff/changthang-drive) | 7.69 MB 单文件 Three.js 西藏无人区 3D 越野；Astra 证据仅作者 X 帖 | ISC |
-| [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) | 51 KB 单文件 WebGL2 黑洞光追 + 可玩轨道飞行，Astra 两次会话写成 | MIT |
-| [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet) | Astra 写的 742 行无梯度分类器：5–10 张/类胜调过的 ResNet，50 张被 ResNet-34 反超 | MIT |
-| [Dino Forest](https://github.com/imjenseits/DinoForest) | 14 小时的 Unreal Engine 5.9 C++ 恐龙森林游戏（Opus 5.6 + GPT-6.3 Astra + Blender/MCP；混合模型） | MIT |
+| [astra-hand](https://github.com/petergpt/astra-hand) | 六版 C++20 程序化 3D 手：每版在上一版基础上由 GPT-6.3-Astra 继续精修，$10 → $500 累计成本，八种手势、4K 哈希基线与浏览器对比站 | MIT |
+| [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) | Rust/WASM + WebGPU 实时瀑布与雨林，零 3D 资源；归属仅作者 X 帖，README 未点名模型 | MIT |
+| [Pizza Lab](https://github.com/MarcusElwin/pizzalab-bench) | 100 家披萨店隐藏物理基准，说明书可能撒谎；Astra 69.5，压过照说明书施工的 46.7，数据全公开 | MIT 代码 / CC BY 4.0 数据 |
+| [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 个 C++ 3D 风格配方 + 16 部长片，每条带影片、配方与源码；作者称由 Astra 6.3 写成 | MIT |
+| [polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 18 篇多边形铺砌研究笔记（12 主篇 + 6 后续），附 Python/C++ 验证；README 自述证明、代码与写作大量用 Astra | Apache-2.0 |
+
+2026-12-27 已收录：[Kanadeus](https://github.com/Linaqruf/kanadeus)（Apache-2.0，非 Astra 开发作品）· [First Breath](https://github.com/simonmesmith/first-breath)（代码 MIT / 影片 CC BY 4.0）· [羌塘无人区（Changthang Drive）](https://github.com/www222fff/changthang-drive)（ISC）· [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon)（MIT）· [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet)（MIT）· [Dino Forest](https://github.com/imjenseits/DinoForest)（MIT）。
 
 2026-12-26 已收录：[micro-voice-isolation](https://github.com/MrFruitDude/micro-voice-isolation)（Apache-2.0）· [GOAT-BENCH](https://github.com/rpinho/goat-bench)（CC BY 4.0）· [Versal](https://github.com/LatentVerseTech/Versal)（CC BY-NC 4.0）· [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config)（MIT）。
 

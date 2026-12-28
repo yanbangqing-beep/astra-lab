@@ -2,11 +2,11 @@
 
 **An index of open-source projects, tools and brief templates built with GPT-6.3 Astra** — each entry carries a source, a license where one is confirmed, and a plain note on whether the model's part is verified. English first; the Simplified Chinese edition lives in [README.zh-CN.md](README.zh-CN.md), and `README.en.md` redirects here.
 
-> Updated 2026-12-27 · 54 entries (35 builds + 15 tools and infrastructure + 4 research and tests) · 5 brief templates · every entry sourced · 6 new entries (51 tool; 52, 53, 54, 56 builds; 55 research)
+> Updated 2026-12-28 · 59 entries (42 builds + 15 tools and infrastructure + 2 research and tests) · 5 brief templates · every entry sourced · 5 new entries (57, 60 builds; 58 build; 59, 61 research)
 
 GPT-6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-astra`). This is not a news feed. It collects **samples you can pass back to the model**: what got built, with what stack, briefed how, and how "done" was judged. Numbers are author-reported unless marked as checked by us.
 
-For agents: [`llms.txt`](llms.txt) flattens all 54 entries into one page with grouping, file notes and citation rules.
+For agents: [`llms.txt`](llms.txt) flattens all 59 entries into one page with grouping, file notes and citation rules.
 
 **On this page:** [Project index](#project-index) · [Latest additions](#latest-additions) · [Five ways in](#five-ways-in) · [Brief templates A–E](#brief-templates-ae) · [Worked example](#worked-example) · [What gets in](#what-gets-in) · [Cadence](#cadence) · [License](#license)
 
@@ -46,6 +46,8 @@ Full details — notes, English line, sources, model attribution and license cav
 | [Changthang Drive](https://github.com/www222fff/changthang-drive) | A 7.69 MB single-file Three.js off-road drive across the Tibetan plateau; Astra attribution in author posts only | ISC |
 | [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) | A 51 KB single-file WebGL2 black hole ray tracer with playable orbital flight, written by Astra in two sessions | MIT |
 | [Dino Forest](https://github.com/imjenseits/DinoForest) | A 14-hour Unreal Engine 5.9 C++ dinosaur game built with Opus 5.6 + GPT-6.3 Astra (Astra attribution in author post only) | MIT |
+| [astra-hand](https://github.com/petergpt/astra-hand) | Six sequential C++20 procedural 3D hands by Astra, $10 → $500 cumulative token budget, with an offline renderer and a full cost ledger | MIT |
+| [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) | Real-time WebGPU waterfall and rainforest generated procedurally in Rust/WASM; Astra attribution in the author post only | MIT |
 
 ### C · Audio, video & multimodal
 
@@ -104,21 +106,25 @@ Full details — notes, English line, sources, model attribution and license cav
 | [awesome-astra-side-channel](https://github.com/sumleo/awesome-astra-side-channel) | 90 hands-on side-channel tests: pen, keystrokes, reflections, lip-reading | not stated |
 | [Versal](https://github.com/LatentVerseTech/Versal) | Cross-embodiment robot manipulation model; Astra is the upper planning brain | CC BY-NC 4.0 |
 | [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet) | GPT-6.3 Astra's 742-line gradient-free classifier vs tuned ResNets at 5–50 shots per class | MIT |
+| [Pizza Lab](https://github.com/MarcusElwin/pizzalab-bench) | 100 fictional pizzerias with hidden physics and a spec sheet that may be wrong; Astra scores 69.5, top of the public set | MIT code / CC BY 4.0 data |
+| [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 reusable C++ 3D style recipes and 16 longer films; the author says Astra 6.3 made them | MIT |
+| [polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 12 polygon-tiling research notes + 6 follow-up investigations with verification code; README states heavy Astra use | Apache-2.0 |
 
 ---
 
 ## Latest additions
 
-Six entries added 2026-12-27 (details in the [project library](catalog/02-projects.md)):
+Five entries added 2026-12-28 (details in the [project library](catalog/02-projects.md)):
 
 | Project | What it is | License |
 | --- | --- | --- |
-| [Kanadeus](https://github.com/Linaqruf/kanadeus) | 2D character studio where a coding agent redraws one illustration into editable layers and an Iki rig, then returns for frame-pinned notes; the author lists GPT-6.3 Astra or Claude Opus 5.6 as possible agents (not an Astra-built project) | Apache-2.0 (Iki MIT) |
-| [First Breath](https://github.com/simonmesmith/first-breath) | 66-second beat-synced film: Astra wrote and rendered a custom C++ Embree ray tracer (1,584 frames); score via OpenAI Sound | code MIT / film CC BY 4.0 |
-| [Changthang Drive](https://github.com/www222fff/changthang-drive) | 7.69 MB single-file Three.js off-road drive across the Tibetan plateau; Astra attribution in author posts only | ISC |
-| [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) | 51 KB single-file WebGL2 black hole ray tracer + playable orbital flight, written by Astra in two sessions | MIT |
-| [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet) | Astra's 742-line gradient-free classifier beats tuned ResNets at 5–10 shots; ResNet-34 overtakes at 50 | MIT |
-| [Dino Forest](https://github.com/imjenseits/DinoForest) | 14-hour Unreal Engine 5.9 C++ dinosaur game built with Opus 5.6 + GPT-6.3 Astra and MCP tools; whole MIT repo published | MIT |
+| [astra-hand](https://github.com/petergpt/astra-hand) | Six versions of a procedural C++20 3D hand, each refined by GPT-6.3-Astra on top of the last, $10 → $500 cumulative API-equivalent cost, eight gestures, 4K hash baseline and browser comparison viewer | MIT |
+| [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) | Rust/WASM + WebGPU waterfall and rainforest with zero 3D assets; attribution in the author's X post only, README does not name the model | MIT |
+| [Pizza Lab](https://github.com/MarcusElwin/pizzalab-bench) | Benchmark of 100 pizzerias with hidden physics and a possibly wrong spec sheet; Astra 69.5 vs 46.7 for trusting the spec sheet, 100 kitchens public | MIT code / CC BY 4.0 data |
+| [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 C++ 3D style recipes + 16 longer films, each with clip, recipe and source; the author credits Astra 6.3 | MIT |
+| [polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 18 polygon-tiling research notes (12 main + 6 follow-ups) with Python/C++ verification; README states heavy Astra use across proofs, code and writing | Apache-2.0 |
+
+Added 2026-12-27: [Kanadeus](https://github.com/Linaqruf/kanadeus) (Apache-2.0; not an Astra-built project) · [First Breath](https://github.com/simonmesmith/first-breath) (code MIT / film CC BY 4.0) · [Changthang Drive](https://github.com/www222fff/changthang-drive) (ISC) · [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) (MIT) · [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet) (MIT) · [Dino Forest](https://github.com/imjenseits/DinoForest) (MIT).
 
 Added 2026-12-26: [micro-voice-isolation](https://github.com/MrFruitDude/micro-voice-isolation) (Apache-2.0) · [GOAT-BENCH](https://github.com/rpinho/goat-bench) (CC BY 4.0) · [Versal](https://github.com/LatentVerseTech/Versal) (CC BY-NC 4.0) · [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) (MIT).
 

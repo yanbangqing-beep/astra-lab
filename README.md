@@ -2,11 +2,11 @@
 
 **An index of open-source projects, tools and brief templates built with GPT-6.3 Astra** — each entry carries a source, a license where one is confirmed, and a plain note on whether the model's part is verified. English first; the Simplified Chinese edition lives in [README.zh-CN.md](README.zh-CN.md), and `README.en.md` redirects here.
 
-> Updated 2026-12-28 · 59 entries (42 builds + 15 tools and infrastructure + 2 research and tests) · 5 brief templates · every entry sourced · 5 new entries (57, 60 builds; 58 build; 59, 61 research)
+> Updated 2026-12-28 · 60 entries (42 builds + 16 tools and infrastructure + 2 research and tests) · 5 brief templates · every entry sourced · 6 new entries (57, 58, 60 builds; 59, 61 research; 62 related tool)
 
 GPT-6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-astra`). This is not a news feed. It collects **samples you can pass back to the model**: what got built, with what stack, briefed how, and how "done" was judged. Numbers are author-reported unless marked as checked by us.
 
-For agents: [`llms.txt`](llms.txt) flattens all 59 entries into one page with grouping, file notes and citation rules.
+For agents: [`llms.txt`](llms.txt) flattens all 60 entries into one page with grouping, file notes and citation rules.
 
 **On this page:** [Project index](#project-index) · [Latest additions](#latest-additions) · [Five ways in](#five-ways-in) · [Brief templates A–E](#brief-templates-ae) · [Worked example](#worked-example) · [What gets in](#what-gets-in) · [Cadence](#cadence) · [License](#license)
 
@@ -96,6 +96,7 @@ Full details — notes, English line, sources, model attribution and license cav
 | [TEMPU](https://github.com/ethanplusai/tempu) | A tool letting Codex work inside a macOS DAW — not a work made by Astra | MIT ($29 installer) |
 | [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | Shared AGENTS.md / rules for Codex (Astra) + Antigravity, plus a read-only config auditor | MIT |
 | [Kanadeus](https://github.com/Linaqruf/kanadeus) | A 2D character studio: a coding agent redraws an illustration into layers and an Iki rig, then returns for frame-pinned notes; Astra is only named as a possible agent in the author's post | Apache-2.0 (Iki MIT) |
+| [3DAnimals](https://github.com/3DAnimals/3DAnimals) | Related tool / extension reference: MagicPony, 3D-Fauna and Ponymation in one repo — single-image mesh reconstruction and motion for animals; no Astra involvement or integration claimed | MIT |
 
 ### G · Research: the model as subject
 
@@ -114,7 +115,7 @@ Full details — notes, English line, sources, model attribution and license cav
 
 ## Latest additions
 
-Five entries added 2026-12-28 (details in the [project library](catalog/02-projects.md)):
+Six entries added 2026-12-28 (details in the [project library](catalog/02-projects.md)):
 
 | Project | What it is | License |
 | --- | --- | --- |
@@ -123,6 +124,7 @@ Five entries added 2026-12-28 (details in the [project library](catalog/02-proje
 | [Pizza Lab](https://github.com/MarcusElwin/pizzalab-bench) | Benchmark of 100 pizzerias with hidden physics and a possibly wrong spec sheet; Astra 69.5 vs 46.7 for trusting the spec sheet, 100 kitchens public | MIT code / CC BY 4.0 data |
 | [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 C++ 3D style recipes + 16 longer films, each with clip, recipe and source; the author credits Astra 6.3 | MIT |
 | [polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 18 polygon-tiling research notes (12 main + 6 follow-ups) with Python/C++ verification; README states heavy Astra use across proofs, code and writing | Apache-2.0 |
+| [3DAnimals](https://github.com/3DAnimals/3DAnimals) | Unified Codebase for MagicPony (category-specific single-image articulated 3D animals), 3D-Fauna (pan-category quadruped reconstruction) and Ponymation (articulated animal motion generation); listed as a related tool / extension reference — no Astra evidence or integration | MIT |
 
 Added 2026-12-27: [Kanadeus](https://github.com/Linaqruf/kanadeus) (Apache-2.0; not an Astra-built project) · [First Breath](https://github.com/simonmesmith/first-breath) (code MIT / film CC BY 4.0) · [Changthang Drive](https://github.com/www222fff/changthang-drive) (ISC) · [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) (MIT) · [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet) (MIT) · [Dino Forest](https://github.com/imjenseits/DinoForest) (MIT).
 

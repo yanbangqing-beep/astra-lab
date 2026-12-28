@@ -1,6 +1,6 @@
 # 来源清单 · Sources
 
-抓取日期：2026-12-28（S77–S84 为 12-28 新增，覆盖 12-27 至 12-28 的原帖；S62–S76 为 12-27 新增；S1–S61 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
+抓取日期：2026-12-28（S77–S86 为 12-28 新增，覆盖 12-27 至 12-28 的原帖；S62–S76 为 12-27 新增；S1–S61 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
 
 | # | 来源 | 等级 | 日期 | 用在哪 |
 | --- | --- | --- | --- | --- |
@@ -88,6 +88,8 @@
 | S82 | [Marcus Elwin：Astra 与 Opus 5.6 并列榜首](https://x.com/MarqKwesi/status/2137352811855991233) | 一手 | 12-28 | 59 号条目；作者本人回复（00:59 UTC，69.5 vs 67.9、100 kitchens 全开源）；主帖 00:58 UTC（pizzalab-bench.app 与仓库链接） |
 | S83 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 仓库 | 12-28 | 60 号条目；README（630 个风格、16 部长片、每条带六秒影片与 C++ 源码、skills/ 与浏览站）、LICENSE（MIT）；README 未提 Astra；未构建未跑 |
 | S84 | [iandoxsee/polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 仓库 | 12-28 | 61 号条目；README（12 篇主笔记 + 6 篇后续、顶部「Heavy use of Astra」自述、46 张插图）、WALKTHROUGH.md（证据评价专节）、check.py；LICENSE（Apache-2.0）；未安装未跑，未找到作者 X 帖 |
+| S85 | [3DAnimals/3DAnimals](https://github.com/3DAnimals/3DAnimals) | 仓库 | 12-28 | 62 号条目；README（MagicPony / 3D-Fauna / Ponymation 三项目统一代码库、单图重建与动作生成、渲染模式、测试时纹理微调、4D 重建 WIP、数据与预训练下载脚本）、LICENSE（MIT，© 2023 Shangzhe Wu）；全库无 Astra / GPT-6.3 字样；未安装未跑 |
+| S86 | [cutetoxicguy：3DAnimals 介绍帖](https://x.com/cutetoxicguy/status/2137269786635559093) | 介绍（非作者） | 12-27 | 62 号条目；介绍 MagicPony / 3D Fauna / Ponymation、超过 100 个物种、单图重建与动作采样；**不是作者证明**，不能作为 Astra 参与的依据 |
 
 ## 核实说明
 
@@ -126,6 +128,8 @@
 - 60 号 cpp-3d-styles：X 帖（2131482853779349679 / 2131894288191504481）自述 630 风格与 13 部短片由 Astra 6.3 制作；仓库 README 未点名 Astra；MIT；3,144★。
 - 61 号 polygon-tilings：README 顶部与 WALKTHROUGH.md 自述「heavy use of Astra」覆盖数学推理、证明草稿、搜索与验证代码及写作；仓库未出现模型版本号「6.3」（按 6.3 标，依据是作者 12-27 发布、与同期 Astra 6.3 用法一致——**此点为编者推断，原文只写 Astra**）；Apache-2.0；0★。
 - 未收录：同日出现的目录/聚合类仓库（awesome-*、evalcases 等）属「索引」不收；DipperPol/3D-Studio-Astra-6.3 等无许可证；少数项目仅 X 演示链接、未找到公开源码仓库。
+- 62 号 3DAnimals（**相关工具 / 扩展参考**）：按主人点名收录；仓库 README / LICENSE 与代码检索均**无 Astra 或 GPT-6.3 字样**，X 介绍帖（S86）也非作者证明，因此**不计为 Astra 开发作品、不暗示与 Astra 集成**，日更标准（有明确开源许可 + 可核 Astra 归属）对它不适用——它是经主人确认的例外收录。
+- 62 号要点：MagicPony（按类别的单图关节点化 3D 重建，马/长颈鹿/斑马/牛/鸟）、3D-Fauna（跨类别四足动物单图重建，100+ 物种）、Ponymation（从无标注视频学关节点化 3D 动作生成）；MIT；150★ / 18 fork；最后推送 2025-10-12；未安装未跑。
 - 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
 
 ## 版权

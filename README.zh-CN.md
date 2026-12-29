@@ -2,11 +2,11 @@
 
 **把别人用 GPT-6.3 Astra 做成的开源项目、工具和派单写法，收成一份能直接复用的索引。** 每条都带来源；能确认许可证的写明，许可不明如实标注「未标注」；2026-12-25 起新增条目必须有明确开源许可。中文版在这里，英文主入口是 [README.md](README.md)。
 
-> 更新：2026-12-28 · 60 条（42 个案例 + 16 个工具与基建 + 2 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 6 条（57 案例 / 58 案例 / 59 研究 / 60 案例 / 61 研究 / 62 相关工具）
+> 更新：2026-12-29 · 66 条（44 个案例 + 18 个工具与基建 + 4 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 6 条（63 案例 / 64 案例 / 65 工具 / 66 工具 / 67 研究 / 68 研究）
 
 模型于 **2026-12-11** 发布，在 ChatGPT、Codex 和 API 上线（模型名 `gpt-6.3-astra`）。这个仓库不追新闻，只收集**能被再次派活的样本**：别人做成了什么、用了什么栈、简报怎么写的、怎么判断做完了。数字默认是作者自报、我们未复现；核过的会写明。
 
-给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 60 条压成一页，含分组、文件说明与引用规则。
+给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 66 条压成一页，含分组、文件说明与引用规则。
 
 **本页导航**：[项目索引](#项目索引) · [最新收录](#最新收录) · [五条上手路径](#五条上手路径) · [简报模板 A–E](#简报模板-ae) · [一个例子](#一个例子从我想做到派单) · [收录标准](#收录标准) · [更新节奏](#更新节奏) · [许可](#许可)
 
@@ -48,6 +48,7 @@
 | [Dino Forest](https://github.com/imjenseits/DinoForest) | 14 小时做出的 Unreal Engine 5.9 恐龙森林游戏（Opus 5.6 + GPT-6.3 Astra，混合模型） | MIT |
 | [astra-hand](https://github.com/petergpt/astra-hand) | Astra 用 C++20 连续精修六版的程序化 3D 手，累计 $10 → $500 token 预算，附离线渲染器与完整成本账本 | MIT |
 | [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) | Rust/WASM + WebGPU 程序化瀑布雨林，零 3D 资源；模型归属仅作者 X 帖 | MIT |
+| [symplect3d](https://github.com/tuzuminami/symplect3d) | 不靠 NVIDIA GPU 的 Rust 3D 物理与 CPU 光追引擎：纯公式生成影像，Beauty/Clay 双输出做质检，附 13 条提示词配方 | MIT |
 
 ### C · 音视频与多模态
 
@@ -71,6 +72,7 @@
 | [Sloop Studio](https://willfrancis.com/gpt-6-3-astra-review/) | 给 60 美元硬件合成器编程：71 个设置、16 步序列读回一致 | 未标注 |
 | [BarkLM](https://github.com/GudevPatrik/BarkLM) | 树莓派 5 上 18 ms 听狗叫，再让 Astra 猜它要什么 | MIT |
 | [blood-pico](https://github.com/chalkers/blood-pico) | Blood 语言裸机跑 Game Boy 模拟器（RP2350） | MIT |
+| [ESPgotchi](https://github.com/yungbose/ESPgotchi) | 把 ESP-Mosaico 变成自家狗狗的电子宠物：29–60 fps 用 C 实时叠画毛发、黏液与影子；GPT-6.3 Astra 写引擎，Opus 5.6 建模 | 代码 Apache-2.0 / 美术 CC BY-NC-SA 4.0 |
 
 ### E · 编码与推理压力测试
 
@@ -97,6 +99,8 @@
 | [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | 给 Codex（Astra）+ Antigravity 的精简 AGENTS.md / rules 与 1 秒只读审计器 | MIT |
 | [Kanadeus](https://github.com/Linaqruf/kanadeus) | 2D 角色动画工作台：coding agent 把单张插画重绘成可编辑图层并绑骨、逐帧批注；Astra 仅为作者帖点名的可选 coding agent | Apache-2.0（Iki MIT） |
 | [3DAnimals](https://github.com/3DAnimals/3DAnimals) | 相关工具 / 扩展参考：MagicPony、3D-Fauna、Ponymation 统一代码库，单图动物网格重建 + 动作生成；无 Astra 参与或集成声明 | MIT |
+| [DexHarness](https://github.com/krafton-ai/DexHarness) | KRAFTON AI 灵巧操作 harness：harness learning 把 GPT-6.3 Astra 在 DexBench 从 44.7% 提到 76.3%，HandsOn 56.3% → 67.5%，真机 40% → 70% | Apache-2.0 |
+| [XN-agent-link](https://github.com/xiangningzz/XN-agent-link) | 让 Codex（GPT-6.3 Astra）与 Antigravity（Gemini Neon）在本机互相派活、只读审查、留言的零依赖 Skill | MIT |
 
 ### G · 研究：把模型当被试
 
@@ -110,21 +114,25 @@
 | [Pizza Lab](https://github.com/MarcusElwin/pizzalab-bench) | 100 家藏着隐藏物理、说明书可能撒谎的披萨店基准；Astra 69.5 居公开集榜首 | MIT 代码 / CC BY 4.0 数据 |
 | [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 个 C++ 3D 风格配方 + 16 部长片，作者称由 Astra 6.3 写成 | MIT |
 | [polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 12 篇多边形铺砌研究笔记 + 6 篇后续调查，附验证代码；README 自述大量使用 Astra | Apache-2.0 |
+| [emery-cars](https://github.com/crmne/emery-cars) | 30 个 GPT-6.3 Astra agent（medium / Codex 0.180.0）用 Emery、Rust、Rattle、Blood、Ruby 各画 6 辆体素跑车：token/行数/耗时全公开 | MIT |
+| [physics-tower](https://github.com/petergpt/physics-tower) | 8 个模型写 30 块积木塔物理模拟的代码行数 benchmark：39 份提交；Max 档 Opus 5.6 只用 60 行但消耗 47× Astra 的输出 token | MIT |
 
 ---
 
 ## 最新收录
 
-2026-12-28 最新收录的 6 条（详见 [项目库](catalog/02-projects.md)）：
+2026-12-29 最新收录的 6 条（详见 [项目库](catalog/02-projects.md)）：
 
 | Project | Description | License |
 | --- | --- | --- |
-| [astra-hand](https://github.com/petergpt/astra-hand) | 六版 C++20 程序化 3D 手：每版在上一版基础上由 GPT-6.3-Astra 继续精修，$10 → $500 累计成本，八种手势、4K 哈希基线与浏览器对比站 | MIT |
-| [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) | Rust/WASM + WebGPU 实时瀑布与雨林，零 3D 资源；归属仅作者 X 帖，README 未点名模型 | MIT |
-| [Pizza Lab](https://github.com/MarcusElwin/pizzalab-bench) | 100 家披萨店隐藏物理基准，说明书可能撒谎；Astra 69.5，压过照说明书施工的 46.7，数据全公开 | MIT 代码 / CC BY 4.0 数据 |
-| [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 个 C++ 3D 风格配方 + 16 部长片，每条带影片、配方与源码；作者称由 Astra 6.3 写成 | MIT |
-| [polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 18 篇多边形铺砌研究笔记（12 主篇 + 6 后续），附 Python/C++ 验证；README 自述证明、代码与写作大量用 Astra | Apache-2.0 |
-| [3DAnimals](https://github.com/3DAnimals/3DAnimals) | MagicPony（按类别的单图关节点化 3D 动物）、3D-Fauna（跨类别四足重建）、Ponymation（动物动作生成）统一代码库；作为相关工具 / 扩展参考收录，无 Astra 证据或集成 | MIT |
+| [symplect3d](https://github.com/tuzuminami/symplect3d) | 不靠 NVIDIA GPU 的 Rust 3D 物理/CPU 光追引擎：公式生成影像，Beauty/Clay 成对质检；README 称 GPT-6.3 Astra 做初版、后与 Claude Opus 重写 | MIT |
+| [ESPgotchi](https://github.com/yungbose/ESPgotchi) | ESP-Mosaico 上的自家狗狗电子宠物：29–60 fps C 渲染毛发、黏液与影子；GPT-6.3 Astra 写引擎，Opus 5.6 建模 | 代码 Apache-2.0 / 美术 CC BY-NC-SA 4.0 |
+| [DexHarness](https://github.com/krafton-ai/DexHarness) | KRAFTON AI 灵巧操作 harness learning：GPT-6.3 Astra 在 DexBench 44.7% → 76.3%，HandsOn 56.3% → 67.5%，真机 40% → 70% | Apache-2.0 |
+| [XN-agent-link](https://github.com/xiangningzz/XN-agent-link) | 本地跨模型 Skill：Codex（GPT-6.3 Astra）+ Antigravity（Gemini Neon）互相派活、只读审查、留言 | MIT |
+| [emery-cars](https://github.com/crmne/emery-cars) | 30 个 GPT-6.3 Astra agent（medium / Codex 0.180.0）在 5 种语言各画 6 辆体素跑车；token/行数/耗时与复跑脚本公开 | MIT |
+| [physics-tower](https://github.com/petergpt/physics-tower) | 8 个模型用最少 JS 行写 30 块积木塔模拟，39 份提交；Max 档 Opus 5.6 用了 47× Astra 的输出 token 换 60 行 | MIT |
+
+2026-12-28 已收录：[astra-hand](https://github.com/petergpt/astra-hand)（MIT）· [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation)（MIT）· [Pizza Lab](https://github.com/MarcusElwin/pizzalab-bench)（MIT 代码 / CC BY 4.0 数据）· [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)（MIT）· [polygon-tilings](https://github.com/iandoxsee/polygon-tilings)（Apache-2.0）· [3DAnimals](https://github.com/3DAnimals/3DAnimals)（MIT；相关工具，无 Astra 证据）。
 
 2026-12-27 已收录：[Kanadeus](https://github.com/Linaqruf/kanadeus)（Apache-2.0，非 Astra 开发作品）· [First Breath](https://github.com/simonmesmith/first-breath)（代码 MIT / 影片 CC BY 4.0）· [羌塘无人区（Changthang Drive）](https://github.com/www222fff/changthang-drive)（ISC）· [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon)（MIT）· [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet)（MIT）· [Dino Forest](https://github.com/imjenseits/DinoForest)（MIT）。
 

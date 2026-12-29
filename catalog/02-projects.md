@@ -1,6 +1,6 @@
 # 02 · 项目库
 
-60 条（42 个案例 + 16 个工具与基建 + 2 条研究与测试），按"产出形态"分组。每条都给：做了什么、为什么放这里、来源；能算数的都写清口径。
+66 条（44 个案例 + 18 个工具与基建 + 4 条研究与测试），按"产出形态"分组。每条都给：做了什么、为什么放这里、来源；能算数的都写清口径。
 **编号按收录时间排，分组按产出形态**，所以个别组的编号不连续——顺手补进来的新条目不会让旧编号全体移位。
 标 **6.3** 的是这一代；标 **6.x** 的是前代 Astra（6 / 6.2），放进来是因为方法仍然照搬得动。
 
@@ -11,21 +11,21 @@
 
 <p align="center">
 <a href="#a">A 评审台</a> · <a href="#b">B 游戏/3D</a> · <a href="#c">C 音视频</a> · <a href="#d">D 硬件</a> · <a href="#e">E 压力测试</a> · <a href="#f">F 工具与基建</a> · <a href="#g">G 研究</a><br>
-<b>最新：</b><a href="#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63">40 nanolize</a> · <a href="#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63">43 blood-pico</a> · <a href="#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63">44 TEMPU（工具）</a> · <a href="#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63">45 Anime Train</a> · <a href="#46-blind-crest--头盔视角的-threejs-摩托车竞速--63">46 blind-crest</a> · <a href="#47-micro-voice-isolation--rust-流式语音隔离只留离麦克风最近的人--63">47 micro-voice-isolation</a> · <a href="#48-goat-bench--盲测物理数据评史上最伟大运动员再恢复真名看偏见--63">48 GOAT-BENCH</a> · <a href="#49-versal--语言可控的跨本体机器人操作模型astra-当上层大脑--63">49 Versal</a> · <a href="#50-codex-gemini-config--给-codexastra30-规则做体检的全局配置与只读审计器--63">50 codex-gemini-config</a> · <a href="#51-kanadeus--让-coding-agent-从一张插画重绘绑骨并逐帧批注的-2d-动画工作台--63">51 Kanadeus（工具）</a> · <a href="#52-first-breath--gpt-63-astra-写的-66-秒纯代码影片c-光追--openai-sound--63">52 First Breath</a> · <a href="#53-changthang-drive羌塘无人区-769-mb-单文件-threejs-越野游戏--63">53 Changthang Drive</a> · <a href="#54-event-horizon--12-lights-of-astra51-kb-单文件黑洞光追--可玩轨道飞行--63">54 EVENT HORIZON</a> · <a href="#55-few-shot-imagenet--gpt-63-astra-写的-742-行无神经网络分类器-vs-调过的-resnet--63">55 Few-shot ImageNet</a> · <a href="#56-dino-forest--14-小时从零做出的-unreal-engine-59-恐龙森林游戏opus-56--gpt-63-astra--63">56 Dino Forest</a> · <a href="#57-astra-hand--用累计-500-的-token-把一只程序化-3d-手从-10-精修到-500--63">57 astra-hand</a> · <a href="#58-ravine--rust--webgpu-程序化瀑布雨林零-3d-资源--63">58 Ravine</a> · <a href="#59-pizza-lab--100-个说明书会撒谎的披萨店物理基准astra-695-居首--63">59 Pizza Lab（研究）</a> · <a href="#60-cpp-3d-styles--630-个-c-3d-风格配方与-16-部长片全部由-astra-写成--63">60 cpp-3d-styles</a> · <a href="#61-polygon-tilings--多边形铺砌的-18-篇研究笔记大量使用-astra--63">61 polygon-tilings（研究）</a> · <a href="#62-3danimals--单图动物网格重建--动作生成magicpony--3d-fauna--ponymation-63">62 3DAnimals（相关工具）</a>
+<b>最新：</b><a href="#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63">40 nanolize</a> · <a href="#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63">43 blood-pico</a> · <a href="#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63">44 TEMPU（工具）</a> · <a href="#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63">45 Anime Train</a> · <a href="#46-blind-crest--头盔视角的-threejs-摩托车竞速--63">46 blind-crest</a> · <a href="#47-micro-voice-isolation--rust-流式语音隔离只留离麦克风最近的人--63">47 micro-voice-isolation</a> · <a href="#48-goat-bench--盲测物理数据评史上最伟大运动员再恢复真名看偏见--63">48 GOAT-BENCH</a> · <a href="#49-versal--语言可控的跨本体机器人操作模型astra-当上层大脑--63">49 Versal</a> · <a href="#50-codex-gemini-config--给-codexastra30-规则做体检的全局配置与只读审计器--63">50 codex-gemini-config</a> · <a href="#51-kanadeus--让-coding-agent-从一张插画重绘绑骨并逐帧批注的-2d-动画工作台--63">51 Kanadeus（工具）</a> · <a href="#52-first-breath--gpt-63-astra-写的-66-秒纯代码影片c-光追--openai-sound--63">52 First Breath</a> · <a href="#53-changthang-drive羌塘无人区-769-mb-单文件-threejs-越野游戏--63">53 Changthang Drive</a> · <a href="#54-event-horizon--12-lights-of-astra51-kb-单文件黑洞光追--可玩轨道飞行--63">54 EVENT HORIZON</a> · <a href="#55-few-shot-imagenet--gpt-63-astra-写的-742-行无神经网络分类器-vs-调过的-resnet--63">55 Few-shot ImageNet</a> · <a href="#56-dino-forest--14-小时从零做出的-unreal-engine-59-恐龙森林游戏opus-56--gpt-63-astra--63">56 Dino Forest</a> · <a href="#57-astra-hand--用累计-500-的-token-把一只程序化-3d-手从-10-精修到-500--63">57 astra-hand</a> · <a href="#58-ravine--rust--webgpu-程序化瀑布雨林零-3d-资源--63">58 Ravine</a> · <a href="#59-pizza-lab--100-个说明书会撒谎的披萨店物理基准astra-695-居首--63">59 Pizza Lab（研究）</a> · <a href="#60-cpp-3d-styles--630-个-c-3d-风格配方与-16-部长片全部由-astra-写成--63">60 cpp-3d-styles</a> · <a href="#61-polygon-tilings--多边形铺砌的-18-篇研究笔记大量使用-astra--63">61 polygon-tilings（研究）</a> · <a href="#62-3danimals--单图动物网格重建--动作生成magicpony--3d-fauna--ponymation-63">62 3DAnimals（相关工具）</a> · <a href="#63-symplect3d--不靠-nvidia-gpu-的程序化-3d-物理与-cpu-渲染引擎--63">63 symplect3d</a> · <a href="#64-espgotchi--把-esp-mosaico-变成自家狗狗的电子宠物astra-写引擎opus-56-建模--63">64 ESPgotchi</a> · <a href="#65-dexharness--给机械手用的-harness把-gpt-63-astra-在-dexbench-的成功率从-447-提到-763--63">65 DexHarness（工具）</a> · <a href="#66-xn-agent-link--让-codexgpt-63-astra与-antigravitygemini-neon在本机互相派活审查--63">66 XN-agent-link（工具）</a> · <a href="#67-emery-cars--30-个-gpt-63-astra-agent-用六种语言画同一辆体素跑车--63">67 emery-cars（研究）</a> · <a href="#68-physics-tower--39-份物理塔模拟多花-token-能不能换来更少代码--63">68 physics-tower（研究）</a>
 </p>
 
 <details>
-<summary><b>展开全部 60 条目录（手机上点这里）</b></summary>
+<summary><b>展开全部 66 条目录（手机上点这里）</b></summary>
 
 | 组 | 条目 |
 | --- | --- |
 | [A · 评审台与小工具](#a) | [1 MeTube](#1-metube--youtube-选题盲测台--63) · [2 ReelDrop](#2-reeldrop--mac-上的-youtube-下载器--63) · [3 配音工作台](#3-配音工作台--先录人声动画回头对齐--63) · [27 Academic Figure Generator](#27-academic-figure-generator--论文段落--可编辑示意图--63) |
-| [B · 浏览器游戏与 3D 场景](#b) | [4 Storm Passage](#4-storm-passage--3d-帆船--63) · [5 Inside Music Studio](#5-inside-music-studio--把一首歌拆开飞进去--63) · [6 filament](#6-织物实验室-filament--可以上手撕的布料--62) · [7 Melee Royale](#7-melee-royale--25-年前的-gamecube-游戏改成-100-人网页大逃杀--6x) · [8 storm-race](#8-四驱车游戏-storm-race--6x) · [9 海洋生存游戏](#9-单文件海洋生存游戏--62) · [10 3D 飞行游戏](#10-3d-飞行游戏--hyper3d-rodinmcp--6x) · [25 One Shot 两连测](#25-one-shot-游戏两连测--保留原始-prompt-与-html--6x) · [30 Gensokyo-3D](#30-gensokyo-3d--程序化生成的东方幻想乡33-区-2863-间室内--63) · [31 salmon-run](#31-salmon-run--一片三文鱼在-webgpu-里逆流而上--63) · [32 DUT-Modeling](#32-dut-modeling--24-小时持续模式从空场景重建大连理工凌水校区--63) · [33 astra-char-motion](#33-astra-char-motion--没有动捕和动画片段让机器人走路打拳--63) · [46 blind-crest](#46-blind-crest--头盔视角的-threejs-摩托车竞速--63) · [47 micro-voice-isolation](#47-micro-voice-isolation--rust-流式语音隔离只留离麦克风最近的人--63) · [53 Changthang Drive](#53-changthang-drive羌塘无人区-769-mb-单文件-threejs-越野游戏--63) · [54 EVENT HORIZON](#54-event-horizon--12-lights-of-astra51-kb-单文件黑洞光追--可玩轨道飞行--63) · [56 Dino Forest](#56-dino-forest--14-小时从零做出的-unreal-engine-59-恐龙森林游戏opus-56--gpt-63-astra--63) · [57 astra-hand](#57-astra-hand--用累计-500-的-token-把一只程序化-3d-手从-10-精修到-500--63) · [58 Ravine](#58-ravine--rust--webgpu-程序化瀑布雨林零-3d-资源--63) |
+| [B · 浏览器游戏与 3D 场景](#b) | [4 Storm Passage](#4-storm-passage--3d-帆船--63) · [5 Inside Music Studio](#5-inside-music-studio--把一首歌拆开飞进去--63) · [6 filament](#6-织物实验室-filament--可以上手撕的布料--62) · [7 Melee Royale](#7-melee-royale--25-年前的-gamecube-游戏改成-100-人网页大逃杀--6x) · [8 storm-race](#8-四驱车游戏-storm-race--6x) · [9 海洋生存游戏](#9-单文件海洋生存游戏--62) · [10 3D 飞行游戏](#10-3d-飞行游戏--hyper3d-rodinmcp--6x) · [25 One Shot 两连测](#25-one-shot-游戏两连测--保留原始-prompt-与-html--6x) · [30 Gensokyo-3D](#30-gensokyo-3d--程序化生成的东方幻想乡33-区-2863-间室内--63) · [31 salmon-run](#31-salmon-run--一片三文鱼在-webgpu-里逆流而上--63) · [32 DUT-Modeling](#32-dut-modeling--24-小时持续模式从空场景重建大连理工凌水校区--63) · [33 astra-char-motion](#33-astra-char-motion--没有动捕和动画片段让机器人走路打拳--63) · [46 blind-crest](#46-blind-crest--头盔视角的-threejs-摩托车竞速--63) · [47 micro-voice-isolation](#47-micro-voice-isolation--rust-流式语音隔离只留离麦克风最近的人--63) · [53 Changthang Drive](#53-changthang-drive羌塘无人区-769-mb-单文件-threejs-越野游戏--63) · [54 EVENT HORIZON](#54-event-horizon--12-lights-of-astra51-kb-单文件黑洞光追--可玩轨道飞行--63) · [56 Dino Forest](#56-dino-forest--14-小时从零做出的-unreal-engine-59-恐龙森林游戏opus-56--gpt-63-astra--63) · [57 astra-hand](#57-astra-hand--用累计-500-的-token-把一只程序化-3d-手从-10-精修到-500--63) · [58 Ravine](#58-ravine--rust--webgpu-程序化瀑布雨林零-3d-资源--63) · [63 symplect3d](#63-symplect3d--不靠-nvidia-gpu-的程序化-3d-物理与-cpu-渲染引擎--63) |
 | [C · 音视频与多模态](#c) | [11 3D 足球回放](#11-3d-足球回放--从电视转播重建--63) · [12 网球 3D 轨迹](#12-网球回合--3d-轨迹官方-demo--63) · [13 英国 3D 天气地图](#13-英国-3d-天气地图--63) · [14 22 页 PowerPoint](#14-22-页-powerpoint--63) · [34 Liar Liar](#34-liar-liar--逐帧对手势和嘴上说的对不上--63) · [40 nanolize](#40-nano-code2video--nanolize--用公开模型复现gpt-ada-同款4k-代码视频--63) · [45 Anime Train](#45-anime-train--gpt-63-astra-写的-33-秒动漫镜头镰仓踏切blender-52--63) · [48 GOAT-BENCH](#48-goat-bench--盲测物理数据评史上最伟大运动员再恢复真名看偏见--63) · [52 First Breath](#52-first-breath--gpt-63-astra-写的-66-秒纯代码影片c-光追--openai-sound--63) |
-| [D · 硬件与制造](#d) | [15 对话设备原型](#15-对话设备原型--一周内出外壳电路界面--6x) · [16 Sloop Studio](#16-sloop-studio--给-60-美元的硬件合成器编程--63) · [35 BarkLM](#35-barklm--树莓派-5-上-18-ms-听狗叫再让-astra-猜它要什么--63) · [43 blood-pico](#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63) |
+| [D · 硬件与制造](#d) | [15 对话设备原型](#15-对话设备原型--一周内出外壳电路界面--6x) · [16 Sloop Studio](#16-sloop-studio--给-60-美元的硬件合成器编程--63) · [35 BarkLM](#35-barklm--树莓派-5-上-18-ms-听狗叫再让-astra-猜它要什么--63) · [43 blood-pico](#43-blood-pico--用-blood-语言在树莓派-pico-rp2350-上写-game-boy-模拟器--63) · [64 ESPgotchi](#64-espgotchi--把-esp-mosaico-变成自家狗狗的电子宠物astra-写引擎opus-56-建模--63) |
 | [E · 编码与推理压力测试](#e) | [17 周日填字游戏](#17-周日填字游戏--8-个模型里第一--63) · [18 官方端到端三连](#18-官方端到端三连--63) |
-| [F · 给模型做的工具与基建](#f-给模型做的工具与基建不是产出是让别人用上它的东西) | [19 FreeHand](#19-freehand--把-harness-砍到只剩一个-bash-工具--63) · [20 ldraw-nova](#20-ldraw-nova--把做个乐高模型做成一整条-agent-流水线--63) · [21 codex-astra-luna-orchestrator](#21-codex-astra-luna-orchestrator--astra-当大脑luna-当手--6x) · [22 codex-pooler](#22-codex-pooler--团队共用一个-codex-网关--6x) · [23 ModelTrace](#23-modeltrace--先问一句这真是那个模型吗--6x) · [24 Astra-Ares](#24-astra-ares--让任务自己决定想多久--63) · [28 若存 RuoCun](#28-若存-ruocun--一个用中文课教出来的-coding-agent--63) · [36 101-percent-of-astra-6.3](#36-101-percent-of-astra-63--16-个-agent-skills-给-astra-换一套工作习惯--63) · [37 astra-lint](#37-astra-lint--在-astra-读-agentsmd-之前先给规则做体检--63) · [38 unity-codex-astra-games](#38-unity-codex-astra-games--让-codex-真去看-unity-的-game-视图--63) · [44 TEMPU](#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63) · [50 codex-gemini-config](#50-codex-gemini-config--给-codexastra30-规则做体检的全局配置与只读审计器--63) · [51 Kanadeus](#51-kanadeus--让-coding-agent-从一张插画重绘绑骨并逐帧批注的-2d-动画工作台--63) · [62 3DAnimals](#62-3danimals--单图动物网格重建--动作生成magicpony--3d-fauna--ponymation-63) |
-| [G · 研究](#g) | [26 RoboICL](#26-roboicl--少样本学机器人操作--63) · [29 PyRUA-Lean](#29-pyrua-lean--让机器人-agent-少花-token-多拿成功率--63) · [39 awesome-astra-side-channel](#39-awesome-astra-side-channel--90-条侧信道动手测试笔杆按键声反光唇读--63) · [49 Versal](#49-versal--语言可控的跨本体机器人操作模型astra-当上层大脑--63) · [55 Few-shot ImageNet](#55-few-shot-imagenet--gpt-63-astra-写的-742-行无神经网络分类器-vs-调过的-resnet--63) · [59 Pizza Lab](#59-pizza-lab--100-个说明书会撒谎的披萨店物理基准astra-695-居首--63) · [60 cpp-3d-styles](#60-cpp-3d-styles--630-个-c-3d-风格配方与-16-部长片全部由-astra-写成--63) · [61 polygon-tilings](#61-polygon-tilings--多边形铺砌的-18-篇研究笔记大量使用-astra--63) |
+| [F · 给模型做的工具与基建](#f-给模型做的工具与基建不是产出是让别人用上它的东西) | [19 FreeHand](#19-freehand--把-harness-砍到只剩一个-bash-工具--63) · [20 ldraw-nova](#20-ldraw-nova--把做个乐高模型做成一整条-agent-流水线--63) · [21 codex-astra-luna-orchestrator](#21-codex-astra-luna-orchestrator--astra-当大脑luna-当手--6x) · [22 codex-pooler](#22-codex-pooler--团队共用一个-codex-网关--6x) · [23 ModelTrace](#23-modeltrace--先问一句这真是那个模型吗--6x) · [24 Astra-Ares](#24-astra-ares--让任务自己决定想多久--63) · [28 若存 RuoCun](#28-若存-ruocun--一个用中文课教出来的-coding-agent--63) · [36 101-percent-of-astra-6.3](#36-101-percent-of-astra-63--16-个-agent-skills-给-astra-换一套工作习惯--63) · [37 astra-lint](#37-astra-lint--在-astra-读-agentsmd-之前先给规则做体检--63) · [38 unity-codex-astra-games](#38-unity-codex-astra-games--让-codex-真去看-unity-的-game-视图--63) · [44 TEMPU](#44-tempu--给-codex默认-gpt-63-astra在-daw-里干活的工具不是-astra-自制作品--63) · [50 codex-gemini-config](#50-codex-gemini-config--给-codexastra30-规则做体检的全局配置与只读审计器--63) · [51 Kanadeus](#51-kanadeus--让-coding-agent-从一张插画重绘绑骨并逐帧批注的-2d-动画工作台--63) · [62 3DAnimals](#62-3danimals--单图动物网格重建--动作生成magicpony--3d-fauna--ponymation-63) · [65 DexHarness](#65-dexharness--给机械手用的-harness把-gpt-63-astra-在-dexbench-的成功率从-447-提到-763--63) · [66 XN-agent-link](#66-xn-agent-link--让-codexgpt-63-astra与-antigravitygemini-neon在本机互相派活审查--63) |
+| [G · 研究](#g) | [26 RoboICL](#26-roboicl--少样本学机器人操作--63) · [29 PyRUA-Lean](#29-pyrua-lean--让机器人-agent-少花-token-多拿成功率--63) · [39 awesome-astra-side-channel](#39-awesome-astra-side-channel--90-条侧信道动手测试笔杆按键声反光唇读--63) · [49 Versal](#49-versal--语言可控的跨本体机器人操作模型astra-当上层大脑--63) · [55 Few-shot ImageNet](#55-few-shot-imagenet--gpt-63-astra-写的-742-行无神经网络分类器-vs-调过的-resnet--63) · [59 Pizza Lab](#59-pizza-lab--100-个说明书会撒谎的披萨店物理基准astra-695-居首--63) · [60 cpp-3d-styles](#60-cpp-3d-styles--630-个-c-3d-风格配方与-16-部长片全部由-astra-写成--63) · [61 polygon-tilings](#61-polygon-tilings--多边形铺砌的-18-篇研究笔记大量使用-astra--63) · [67 emery-cars](#67-emery-cars--30-个-gpt-63-astra-agent-用六种语言画同一辆体素跑车--63) · [68 physics-tower](#68-physics-tower--39-份物理塔模拟多花-token-能不能换来更少代码--63) |
 
 </details>
 
@@ -284,6 +284,20 @@ Diffusion Studio 的实时 WebGPU 瀑布演示，以 `procedural-webgpu-vegitati
 
 ---
 
+### 63. symplect3d — 不靠 NVIDIA GPU 的程序化 3D 物理与 CPU 渲染引擎 · 6.3
+
+皆実つづみ（Tuzumi Minami）的 Rust 3D 引擎：不用外部 3D 模型、贴图、实拍或音效素材，SDF 形状、物理场、风化材质、ACES/Rec.709 色调映射乃至 48 kHz 24-bit 环境声都由代码生成，在普通多核 CPU 上跑（可选 GPU 只用于粒子与噪声；不需要 CUDA）。为什么放这里：把「纯代码 3D」的验收写进了工具本身——同一帧同时输出成品 Beauty 与素模 Clay，配 `scripts/qa_diagnostics.py` 检查对齐与过曝，并把 8 个 gallery 样本、13 条可复现提示词配方与原始提示词汇总公开。
+
+- 用途 / 适用人群：想做无 GPU 可复现 3D 短片、程序化材质/物理、SDF 光线步进的图形开发者与 AI 影片创作者；需要 Rust 1.85+，无显卡也能渲染，v0.2.0 起支持水、烟尘、雪崩、滚石、布料/头发、肥皂泡、竹林鹿威等示例。
+- Astra 贡献：README 写明「the first request went to GrokBot, to be implemented by GPT-6.3-Astra in Codex. Astra and Claude Opus soon rewrote it to suit GrokBot's virtual machine」；作者 v0.1.0 发布帖称用 Codex Astra 与 Claude Opus 5.6 做了交叉审查。属混合模型：README 的 8 个 gallery 样本多数由 Claude Opus 5.6（max）/ Sonnet 5.5 制作，且这些着色与物理 crate 未进仓库；Astra 明确参与初版实现、重写与审查。
+- 看点：测试从 v0.1.0 的 51 项增加到 v0.2.0 的 401 项（作者帖）；Apple M3 Pro 上 1920×1080 单帧从 0.73s/1.64s 降到 0.14s/0.32s（作者自报）；README 也列出当前边界：海面不做破碎波/飞沫、不做水的体积流动、不加载外部模型/贴图。
+- EN: A CUDA-free Rust 3D physics and CPU ray-tracing engine that draws procedural scenes and films from formulas alone, pairing every rendered frame with a clay view for QA; the author says GPT-6.3-Astra did the first Codex implementation and later rewrote it with Claude Opus, while most gallery samples were made with Claude Opus 5.6 (MIT).
+- 来源：<https://github.com/tuzuminami/symplect3d>（2026-12-29 时点，63★ / 4 fork；创建 2026-12-27）
+- 许可：MIT（根 LICENSE）
+- 作者一手帖：<https://x.com/tuzuminami/status/2137192302661480680>（2026-12-27 14:22 UTC，v0.1.0 开源）；<https://x.com/tuzuminami/status/2137484587882496401>（2026-12-28 09:43 UTC，v0.2.0）
+
+---
+
 <a id="c"></a>
 
 
@@ -423,6 +437,21 @@ Bare-metal 的 Blood 语言移植到 Raspberry Pi Pico / Pico 2：全部应用�
 - 来源：<https://github.com/chalkers/blood-pico>（0★，2026-12-25 时点）
 - 许可：MIT
 - 作者一手帖：<https://x.com/chalkers/status/2136177590138556716>（Chalkers，2026-12-25 03:10 UTC）
+
+---
+
+### 64. ESPgotchi — 把 ESP-Mosaico 变成自家狗狗的电子宠物：Astra 写引擎，Opus 5.6 建模 · 6.3
+
+Raunaq Bose 给 ESP-Mosaico（ESP32-S31 小触摸屏）做的桌面宠物：屏幕里是自家吉娃娃 Lēbu，可喂食、抚摸、摸肚皮、戳鼻子打喷嚏、接零食、盖被、翻转/摇晃把她从 2D 世界甩出来，还有 24 种珠子音效与带声音的 3D 短片。为什么放这里：在没有 3D 图形硬件的便宜芯片上，主处理器以 29–60 fps 实时叠画多层（LCD、影子、头发、黏液/手指），把「嵌入式 + AI 生成美术」做成了完整可复刻项目，还给出用约 10 张照片制作自家狗狗的提示词与步骤。
+
+- 用途 / 适用人群：玩 ESP-Mosaico / ESP32 的硬件与嵌入式开发者、想做虚拟宠物或低成本图形 Demo 的创作者；装到设备需要命令行经验，Mac/Linux 可用 `tools/preview.sh` 离线合成影片。
+- Astra 贡献：README 写明「GPT-6.3 Astra wrote most of the engine, and Claude Opus 5.6 modelled Lēbu from photos and put it all together」；作者帖（2026-12-27 16:20 UTC）进一步说明「astra 6.3 做 engine（物理 / 布偶 / 毛发 / 黏液 / 声音），Opus 5.6 用照片建模、动画并编排整个会话（包括对 Astra 产出的视觉审阅）」。混合模型，Astra 负责引擎主体。
+- 看点：代码 Apache-2.0（可商用构建），但 Lēbu、影片与声音为 CC BY-NC-SA 4.0（不可转售）；仓库含设备安装、移植到其他板、自定义外观/声音/动作与制作过程文档；作者承诺前 100 位回复宠物照片的人免费帮做。
+- EN: A custom tamagotchi of the author's dog Lēbu running on the ESP-Mosaico touchscreen: 29–60 fps of C-rendered fur, slime, shadows and LCD layers on a chip with no 3D GPU; the author says GPT-6.3 Astra wrote most of the engine while Claude Opus 5.6 modelled the dog from photos and orchestrated (code Apache-2.0; Lēbu artwork CC BY-NC-SA 4.0).
+- 来源：<https://github.com/yungbose/ESPgotchi>（2026-12-29 时点，41★ / 17 fork；创建 2026-12-27）
+- 许可：代码 Apache-2.0（根 LICENSE）；Lēbu 美术、影片与声音 CC BY-NC-SA 4.0（LICENSE-ARTWORK；分工见 LICENSING.md）
+- 试玩 / 影片：<https://yungbose.github.io/ESPgotchi/>
+- 作者一手帖：<https://x.com/yungbose/status/2137222067720163453>（Raunaq Bose，2026-12-27 16:20 UTC；GitHub 链接在其回复 <https://x.com/yungbose/status/2137222468918231501>，16:21 UTC）
 
 ---
 
@@ -606,6 +635,34 @@ Linaqruf 的 2D 角色动画 studio（Windows beta + 浏览器离线课程）：
 
 ---
 
+### 65. DexHarness — 给机械手用的 harness：把 GPT-6.3 Astra 在 DexBench 的成功率从 44.7% 提到 76.3% · 6.3
+
+KRAFTON AI 的灵巧操作 harness 论文与开源代码（Dongjae Jeon、Hyunseung Kim、Kangwook Lee；Yonsei / KAIST / Ludo Robotics）：让语言模型直接用相机图像与传感器反馈控制灵巧机械手，输出末端执行器位姿与 3D 指尖目标。方法叫「harness learning」——模型权重冻结，由一个 coding agent 看 rollout 轨迹迭代改 harness 的代码与提示词；先预训练共享指令/工具，再并行后训练 15 个任务技能合入一个 skill library。为什么放这里：同一个 GPT-6.3 Astra 仅靠改 harness 就把成功率从 Base 44.7% → 预训练 60.7% → DexHarness 76.3%，并在 HandsOn（56.3% → 67.5%）与真机（40% → 70%）上迁移验证。
+
+- 用途 / 适用人群：机器人操作、具身智能、agent harness 评测研究者；仓库带 DexBench / HandsOn 启动器、15 个技能、共享指令与工具；跑评分需要 NVIDIA GPU、仿真器资产与有权限的模型账号，真机控制器未开源。
+- Astra 贡献：**Astra 是被 harness 接入的模型，不是被声明为作者**。README 与官方博客给出同一模型在 DexBench 15 任务 × 20 未见场景的对比：GPT-6.3 Astra 44.7% → 76.3%（GPT-6.2 Astra 19.7% → 42.3%），高于最强 action model OpenWAM alpha 的 24.8%；HandsOn 8 任务 56.3% → 67.5%；真机 2 任务 40% → 70%；DexBench 11/15 任务提升、4 个持平（最大提升 conveyor picking 5% → 95%）。
+- 看点：也给出负结果（HandsOn 有 1 个任务下降，Pass Block 30% → 70%，Pour Seasonings 100% → 90%），并与 Meta-Harness / Robota-RSI 对比；Apache-2.0；4★。
+- EN: KRAFTON AI's harness learning codebase for dexterous robot hands: a coding agent revises prompts and tools while model weights stay frozen, raising GPT-6.3 Astra's success on DexBench from 44.7% (Base) to 60.7% (pre-trained) and 76.3% (post-trained), 56.3% → 67.5% on HandsOn and 40% → 70% on a real robot (Apache-2.0).
+- 来源：<https://github.com/krafton-ai/DexHarness>（2026-12-29 时点，4★；创建 2026-12-28）
+- 许可：Apache-2.0（根 LICENSE，Copyright 2026 KRAFTON AI）
+- 官方博客：<https://krafton.ai/blog/dexharness/>（2026-12，含结果图与方法）
+
+---
+
+### 66. XN-agent-link — 让 Codex（GPT-6.3 Astra）与 Antigravity（Gemini Neon）在本机互相派活、审查 · 6.3
+
+相宁（@xiangning0）的本地跨模型协作 Skill：把 `agent-link` 装进项目 `.agents/skills/agent-link/`，Codex 与 Google Antigravity 就能用自然语言互相派任务、只读审查对方代码、查进度/追问、留本地留言。为什么放这里：把「Astra 写、Neon 审」或「Neon 写、Astra 审」做成一条可执行的本地脚本工作流（Python 标准库、零第三方依赖），属于 F 组「让模型互相监督」的新样本。
+
+- 用途 / 适用人群：同时用 Codex CLI 与 Antigravity CLI 的开发者；需 Python 3.10+、两端 CLI 已登录并在同一项目/同一系统环境；支持 `doctor` 体检、`models` 列模型、`--role execute|review|ask`、`--model` / `--effort`、后台任务与等待、本地留言与桌面会话查看。
+- Astra 贡献：**不是 Astra 开发的作品**；它是围绕 Codex 的 GPT-6.3 Astra 与 Antigravity 的 Gemini Neon 设计的互通层，README 示例与参数直接写 `gpt-6.3-astra`（如「调用 Codex 的 GPT-6.3 Astra 来执行，再让本端审查」）；仓库未声明自身由哪个模型编写。作者一手帖称两者「单打独斗」与「互相打通」不是一个物种，帖子约 49.6K 浏览。
+- 看点：实测环境为 Windows Python 3.12.10 + Codex 0.177.1 / 0.178.0-alpha.3；macOS/Linux 有适配与自动测试但未实测真账号；明确写了限制（旧版 agy 可能只支持命令行参数，敏感任务不要用 `--allow-argv`，临时会话不继承原窗口记忆，索引不可读时仍可建任务）。MIT；59★。
+- EN: A zero-dependency local Skill that lets Codex (with GPT-6.3 Astra) and Google Antigravity (Gemini Neon) dispatch work to each other, review each other's diffs read-only, wait on background tasks and leave local notes; it is a tool built for Astra/Neon workflows rather than a project authored by Astra (MIT).
+- 来源：<https://github.com/xiangningzz/XN-agent-link>（2026-12-29 时点，59★ / 2 fork；创建 2026-12-27）
+- 许可：MIT（根 LICENSE）
+- 作者一手帖：<https://x.com/xiangning0/status/2137330186349883576>（相宁，2026-12-27 23:30 UTC）
+
+---
+
 
 <a id="g"></a>
 
@@ -719,7 +776,35 @@ Ian Doxsee 的计算数学研究仓库：12 篇主笔记 + 6 篇后续调查（�
 
 ---
 
-## 从这 60 条里能抽出的规律
+### 67. emery-cars — 30 个 GPT-6.3 Astra agent 用六种语言画同一辆体素跑车 · 6.3
+
+Carmine Paolino（@paolino，RubyLLM 作者、Emery 语言作者）的跨语言 benchmark：同一份 brief（用体素画一辆红色跑车），6 个 agent × 5 种语言（Emery、Rust、Rattle、Blood、Ruby）共 30 个 agent；README 明写「Each agent was GPT-6.3 Astra at medium effort in Codex 0.180.0」，Emery/Rust/Ruby 跑于 12-26，Rattle/Blood 跑于 12-27。为什么放这里：用同一个模型与同一任务对比五种语言，把 token、最终行数、运行时间与失败构建都列出来，并公开 30 个程序、brief 与计时脚本。
+
+- 用途 / 适用人群：语言/编译器设计者、coding agent 基准研究者、想看「未发布的新语言靠 Skill 能不能写得比 Rust/Ruby 更短更快」的工程师；需要 Ruby 3.2+ 与 Rust 1.94+（Rattle/Blood 需各自编译器）。
+- Astra 贡献：全部 30 个 agent 都是 GPT-6.3 Astra（medium，Codex 0.180.0），README 给出完整命令 `codex exec -m gpt-6.3-astra --effort medium ...`；X 主帖（2026-12-28 14:42 UTC）先公布 18 个 agent 的 Emery/Rust/Ruby 结果，15:01 UTC 补充 Blood/Rattle 后称 Emery 全类别领先。
+- 看点：中位数结果（README）：Emery 写 5,375 token / 成品 204 行 / 3.97 ms；Rust 5,723 / 378 / 7.40 ms；Rattle 5,784 / 335 / 6.94 ms；Blood 6,481 / 227 / 5.26 ms；Ruby 6,514 / 253 / 141.91 ms。诚实边界：每语言只有 6 次、单一模型与单任务、无人 rating；原始 agent 日志未公开（含本机路径），计时机为 Ryzen AI 9 HX 370。MIT；7★。
+- EN: Thirty GPT-6.3 Astra agents at medium effort in Codex each wrote a voxel sports car — six each in Emery, Rust, Rattle, Blood and Ruby — with every program, the brief, token/line/timing data and a rerun script published; Emery led the median at 204 lines and 3.97 ms while Ruby took 141.91 ms (MIT).
+- 来源：<https://github.com/crmne/emery-cars>（2026-12-29 时点，7★；创建 2026-12-27）
+- 许可：MIT（根 LICENSE）
+- 作者一手帖：<https://x.com/paolino/status/2137559838116717014>（2026-12-28 14:42 UTC）；<https://x.com/paolino/status/2137564624539009172>（2026-12-28 15:01 UTC，追加 Blood/Rattle）
+
+---
+
+### 68. physics-tower — 39 份物理塔模拟：多花 token 能不能换来更少代码？ · 6.3
+
+Peter Gostev（同 57 号 astra-hand、60 号 cpp-3d-styles 作者）的 benchmark：让 8 个模型用尽量少的 JavaScript 写出 30 块积木塔的物理模拟（球撞击后要自然倒塌并稳定），场景与控制由作者提供；收集 47 次完成的无计时运行，每个模型 × 推理档留最短的一份，共 39 份提交。为什么放这里：把「token 花得越多，代码越短吗？」做成可复算的数据集——同一套提示词/规范/评分标准、原始代码、离线浏览器 viewer（可直接播放并看源码）与验证脚本一起公开。
+
+- 用途 / 适用人群：研究推理预算与代码质量的评测者、coding agent 用户、想比较不同模型/档位风格差异的工程师；需要 Node.js 22+，无需安装依赖，跑 `node verification/verify.mjs` 可复算 39 份代码长度。
+- Astra 贡献：Astra 是 8 个被比较模型之一。GPT-6.3-Astra 在 Max 档写出 157 行 / 6,083 bytes / 46,761 输出 token / 19m11s；同档 Claude Opus 5.6 用 47× 输出 token（2,206,956）、19h48m，但行数少 62%（60 行）、bytes 少 47%（3,206）；GPT-6.3-Astra 六个档位（low 192、medium 181、high 186、xhigh 160、max 157、persistent 165 行）全部公开。**不是用 Astra 开发的项目，Astra 是被试。**
+- 看点：作者自公开的两条发现：token 更多不一定更短（Fable 5.2 在 Xhigh 与 Max 同为 103 行，但 Xhigh 少 364,033 输出 token、还小 392 bytes）；Opus 用一个 map 跟踪接触，Astra 每个 body 缓存一次，接触求解循环 2 行 vs 12 行。边界：39 份是筛选后的结果，部分行数/bytes 是格式化后口径，tokenizer 与工具记账不同，运动观感未评分。MIT；1★。
+- EN: A benchmark asking eight models to simulate a 30-block physics tower in as few lines of JavaScript as possible, publishing 39 submissions, raw code, data and an offline viewer; at Max, GPT-6.3-Astra used 47× fewer output tokens than Claude Opus 5.6 but wrote 157 lines vs 60 (MIT).
+- 来源：<https://github.com/petergpt/physics-tower>（2026-12-29 时点，1★；创建 2026-12-27）
+- 许可：MIT（根 LICENSE）
+- 作者一手帖：<https://x.com/petergostev/status/2137226058793451736>（2026-12-27 16:36 UTC）；<https://x.com/petergostev/status/2137301319719202871>（2026-12-27 21:35 UTC，代码开源）
+
+---
+
+## 从这 66 条里能抽出的规律
 
 1. **验收标准比提示词长**：能自己收敛的案例，都在简报里带了可判定的完成条件（完赛、参数一致、点击率盲测）。
 2. **"顺手造工具"是高频模式**：MeTube、配音台、评审台都是模型推断意图后的产物——所以要敢把"下一步"写进简报。

@@ -4,7 +4,7 @@
 > reusable briefs, toolchains and acceptance checks. Every entry carries a source link.
 > 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。许可证能确认时写明；自 2026-12-25 起的新增条目要求有明确开源许可，更早的 1–39 号条目保持原样。
 
-## 内容 · What is in here (60 entries in 7 groups: A–G; counts: 42 builds + 16 tools and infrastructure + 2 research and tests)
+## 内容 · What is in here (66 entries in 7 groups: A–G; counts: 44 builds + 18 tools and infrastructure + 4 research and tests)
 
 ### A. 评审台与小工具（模型顺手造出来的"判断器"）
 
@@ -34,6 +34,7 @@
 - 56. Dino Forest — 14 小时做出的 Unreal Engine 5.9 C++ 恐龙森林游戏（Opus 5.6 + GPT-6.3 Astra + Blender/MCP；仓库只写 AI coding agents，Astra 归属仅作者 X 帖），MIT · 6.3
 - 57. astra-hand — GPT-6.3-Astra 连续精修六版的 C++20 程序化 3D 手：$10 → $500 累计 token 成本，八种手势，4K 哈希基线 + 浏览器对比站，MIT · 6.3
 - 58. Ravine — Rust/WASM + WebGPU 程序化瀑布雨林，零 3D 资源；模型归属仅作者 X 帖，README 未点名 Astra，MIT · 6.3
+- 63. symplect3d — 不靠 NVIDIA GPU 的 Rust 3D 物理与 CPU 光追引擎：纯公式生成影像，Beauty/Clay 双输出做质检；README 称 GPT-6.3 Astra 做初版、后与 Claude Opus 重写，样本多为 Opus 5.6，MIT · 6.3
 
 ### C. 音视频与多模态
 
@@ -53,6 +54,7 @@
 - 16. Sloop Studio — 给 60 美元的硬件合成器编程 · 6.3
 - 35. BarkLM — 树莓派 5 上 18 ms 听狗叫，再让 Astra 猜它要什么 · 6.3
 - 43. blood-pico — 用 Blood 语言在树莓派 Pico (RP2350) 上写 Game Boy 模拟器（Astra 证据仅作者 X 帖）· 6.3
+- 64. ESPgotchi — 把 ESP-Mosaico 变成自家狗狗的电子宠物：29–60 fps C 渲染毛发/黏液/影子；GPT-6.3 Astra 写引擎，Opus 5.6 建模；代码 Apache-2.0 / 美术 CC BY-NC-SA 4.0 · 6.3
 
 ### E. 编码与推理压力测试
 
@@ -75,6 +77,8 @@
 - 50. codex-gemini-config — 给 Codex（Astra）+ Antigravity 的精简 AGENTS.md / rules 与只读配置审计器（MIT）· 6.3
 - 51. Kanadeus — 2D 角色动画工作台：coding agent 把单张插画重绘成可编辑图层、搭 Iki 骨架并逐帧批注；作者帖把 GPT-6.3 Astra 与 Claude Opus 5.6 并列为可用 coding agent，仓库无 Astra 字样，不是 Astra 开发作品（Apache-2.0；Iki MIT）· 6.3
 - 62. 3DAnimals — 相关工具 / 扩展参考：MagicPony + 3D-Fauna + Ponymation 统一代码库，单图动物网格重建与动作生成；**无 Astra 参与证据、不与 Astra 集成**，非 Astra 作品（MIT）· 6.3
+- 65. DexHarness — KRAFTON AI 灵巧操作 harness：harness learning 把 GPT-6.3 Astra 在 DexBench 从 44.7% 提到 76.3%，HandsOn 56.3% → 67.5%，真机 40% → 70%（Apache-2.0）· 6.3
+- 66. XN-agent-link — Codex（GPT-6.3 Astra）与 Antigravity（Gemini Neon）本机互派的零依赖 Skill：互相派活/只读审查/留言；工具而非 Astra 作品（MIT）· 6.3
 
 ### G. 研究：把模型当被试
 
@@ -86,21 +90,23 @@
 - 59. Pizza Lab — 100 家披萨店隐藏物理基准（说明书可能撒谎；Bake Score 由确定性 Rust 模拟器算，Astra 69.5 与 Opus 5.6 并列第一，照说明书施工 46.7）；代码 MIT / 数据 CC BY 4.0 · 6.3
 - 60. cpp-3d-styles — 630 个 C++ 3D 风格配方 + 16 部长片，每条带影片/配方/源码；作者称由 Astra 6.3 写成（README 未点名），MIT · 6.3
 - 61. polygon-tilings — 18 篇多边形铺砌研究笔记（12 主篇 + 6 后续），附 Python/C++ 验证与搜索日志；README 自述大量使用 Astra（数学、证明草稿、验证代码、写作），Apache-2.0 · 6.3
+- 67. emery-cars — 30 个 GPT-6.3 Astra agent（medium / Codex 0.180.0）用 Emery、Rust、Rattle、Blood、Ruby 各画 6 辆体素跑车：token/行数/耗时全公开，Emery 中位 204 行 / 3.97 ms（MIT）· 6.3
+- 68. physics-tower — 8 个模型写 30 块积木塔物理模拟的代码行数 benchmark：39 份提交；Max 档 Opus 5.6 只用 60 行但耗 47× Astra 的输出 token（MIT）· 6.3
 
 
 
 
 ## 文件 · Files
 
-- `README.md` — English main entry: one-line value, project index (60 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
-- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 60 条、最新收录、五条上手路径、简报模板）
+- `README.md` — English main entry: one-line value, project index (66 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
+- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 66 条、最新收录、五条上手路径、简报模板）
 - `README.en.md` — alias of README.md（旧英文链接，保留兼容）
 - `catalog/01-official.md` — 发布信息、能力边界、持续模式怎么开
-- `catalog/02-projects.md` — 全部分条目（60 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
+- `catalog/02-projects.md` — 全部分条目（66 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
 - `catalog/03-briefs.md` — 5 个简报模板（A–E）+ 通用三条
 - `catalog/04-toolchain.md` — 工具链与基建
 - `catalog/05-cost.md` — 套餐、社区实测成本账
-- `sources.md` — 每条来源（S1–S86），含未采用的同类索引与核实说明
+- `sources.md` — 每条来源（S1–S101），含未采用的同类索引与核实说明
 - `NOTIFY.md` — 已通知作者表
 - 脚本：`scripts/find-candidates.py`（每日/每周候选扫描）、`scripts/check-counts.py`（计数一致性，CI）、`scripts/check-links.sh`（失效链接扫描）、`scripts/check-links.sh` 的每周 CI 在 `.github/workflows/link-check.yml`
 

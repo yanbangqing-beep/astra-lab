@@ -1,6 +1,6 @@
 # 来源清单 · Sources
 
-抓取日期：2026-12-28（S77–S86 为 12-28 新增，覆盖 12-27 至 12-28 的原帖；S62–S76 为 12-27 新增；S1–S61 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
+抓取日期：2026-12-29（S87–S101 为 12-29 新增，覆盖 12-27 至 12-29 的原帖与仓库；S77–S86 为 12-28 新增；S62–S76 为 12-27 新增；S1–S61 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
 
 | # | 来源 | 等级 | 日期 | 用在哪 |
 | --- | --- | --- | --- | --- |
@@ -90,6 +90,21 @@
 | S84 | [iandoxsee/polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 仓库 | 12-28 | 61 号条目；README（12 篇主笔记 + 6 篇后续、顶部「Heavy use of Astra」自述、46 张插图）、WALKTHROUGH.md（证据评价专节）、check.py；LICENSE（Apache-2.0）；未安装未跑，未找到作者 X 帖 |
 | S85 | [3DAnimals/3DAnimals](https://github.com/3DAnimals/3DAnimals) | 仓库 | 12-28 | 62 号条目；README（MagicPony / 3D-Fauna / Ponymation 三项目统一代码库、单图重建与动作生成、渲染模式、测试时纹理微调、4D 重建 WIP、数据与预训练下载脚本）、LICENSE（MIT，© 2023 Shangzhe Wu）；全库无 Astra / GPT-6.3 字样；未安装未跑 |
 | S86 | [cutetoxicguy：3DAnimals 介绍帖](https://x.com/cutetoxicguy/status/2137269786635559093) | 介绍（非作者） | 12-27 | 62 号条目；介绍 MagicPony / 3D Fauna / Ponymation、超过 100 个物种、单图重建与动作采样；**不是作者证明**，不能作为 Astra 参与的依据 |
+| S87 | [tuzuminami/symplect3d](https://github.com/tuzuminami/symplect3d) | 仓库 | 12-29 | 63 号条目；README（无 CUDA 的 Rust 3D 物理与 CPU 渲染、Beauty/Clay 双输出、8 个 gallery 样本与 13 条提示词配方、限制；首版由 GPT-6.3-Astra 在 Codex 实现，后由 Astra 与 Claude Opus 重写；样本制作多为 Opus 5.6/5.5）、prompts/origin/README.md（原始请求改写与归属自述）、LICENSE（MIT）；未安装未跑 |
+| S88 | [皆実つづみ：symplect3d v0.1.0 开源](https://x.com/tuzuminami/status/2137192302661480680) | 一手 | 12-27 | 63 号条目；作者本人帖（14:22 UTC；Rust + Rayon、无 NVIDIA GPU、Beauty/Clay 与 OpenCV 诊断、与 Codex Astra / Claude Opus 5.6 交叉审查、51 项 Rust 测试） |
+| S89 | [皆実つづみ：symplect3d v0.2.0](https://x.com/tuzuminami/status/2137484587882496401) | 一手 | 12-28 | 63 号条目；作者本人帖（09:43 UTC；水/烟尘/雪崩/滚石/布料头发/汽水泡/鹿威与 401 项测试、M3 Pro 帧时、可选 GPU 后端） |
+| S90 | [yungbose/ESPgotchi](https://github.com/yungbose/ESPgotchi) | 仓库 | 12-29 | 64 号条目；README（ESP-Mosaico 虚拟宠物 Lēbu、29–60 fps C 分层渲染、Blender 身体/尾巴、24 种珠子音效、制作与移植文档；GPT-6.3 Astra 写引擎、Opus 5.6 建模与编排）、LICENSE（Apache-2.0）、LICENSE-ARTWORK（CC BY-NC-SA 4.0）、LICENSING.md；未安装未跑 |
+| S91 | [Raunaq Bose：ESPgotchi（Astra 6.3 做引擎）](https://x.com/yungbose/status/2137222067720163453) | 一手 | 12-27 | 64 号条目；作者本人帖（16:20 UTC；说用 astra 6.3 做 engine——物理/布偶/毛发/黏液/声音，Opus 5.6 做 Lēbu 建模、动画与会话编排；GitHub 链接在回复 2137222468918231501，16:21 UTC） |
+| S92 | [krafton-ai/DexHarness](https://github.com/krafton-ai/DexHarness) | 仓库 | 12-29 | 65 号条目；README（DexHarness / harness learning、DexBench 与 HandsOn 启动器、15 个技能、prompt_rules/server、GPT-6.3 Astra 44.7→60.7→76.3、GPT-6.2 Astra 19.7→42.3、HandsOn 56.3→67.5、真机 40→70、OpenWAM alpha 24.8）、LICENSE（Apache-2.0）、NOTICE.md；未安装未跑 |
+| S93 | [KRAFTON AI Blog：DexHarness](https://krafton.ai/blog/dexharness/) | 官方 | 12-28 | 65 号条目；KRAFTON AI 官方博客（结果图、方法、预训练 60.7% 与后训练 76.3%、HandsOn 与真机、真实控制器未开源） |
+| S94 | [xiangningzz/XN-agent-link](https://github.com/xiangningzz/XN-agent-link) | 仓库 | 12-29 | 66 号条目；README（Codex 与 Antigravity 双向协作 Skill、自然语言调用、doctor/models/ask --role/--model/--effort、本地留言与桌面会话、Windows 实测与 macOS/Linux 适配、隐私与卸载）、LICENSE（MIT）；未安装未跑 |
+| S95 | [相宁：让 Codex 与 Antigravity 互通的 agent-link](https://x.com/xiangning0/status/2137330186349883576) | 一手 | 12-27 | 66 号条目；作者本人帖（23:30 UTC；称单打独斗的 6.3 Astra 与 Neon 和互相打通不是一个物种，可直接让 Codex 与 Antigravity 互审；约 49.6K 浏览） |
+| S96 | [crmne/emery-cars](https://github.com/crmne/emery-cars) | 仓库 | 12-29 | 67 号条目；README（30 agents = 6×Emery/Rust/Rattle/Blood/Ruby、全部 GPT-6.3 Astra medium in Codex 0.180.0、代价与行数/运行时间中位数、cars.csv、bench.rb/draw.rb、局限）、LICENSE（MIT）；未安装未跑 |
+| S97 | [Carmine Paolino：18 个 AI agent 画体素跑车](https://x.com/paolino/status/2137559838116717014) | 一手 | 12-28 | 67 号条目；作者本人帖（14:42 UTC；Emery 36× Ruby、204 行、5,375 token；Rust 19×、378 行；Ruby 253 行；附 GitHub 链接） |
+| S98 | [Carmine Paolino：追加 Blood 与 Rattle 结果](https://x.com/paolino/status/2137564624539009172) | 一手 | 12-28 | 67 号条目；作者本人回复（15:01 UTC；Emery 全类别领先） |
+| S99 | [petergpt/physics-tower](https://github.com/petergpt/physics-tower) | 仓库 | 12-29 | 68 号条目；README（8 模型、30 块塔、39 份提交、GPT-6.3-Astra 各档行数/token/时长、Opus 对比、离线 viewer、verification/verify.mjs、局限）、LICENSE（MIT）；未安装未跑 |
+| S100 | [Peter Gostev：30 块物理塔代码行数 benchmark](https://x.com/petergostev/status/2137226058793451736) | 一手 | 12-27 | 68 号条目；作者本人帖（16:36 UTC；Opus 5.6 Max 60 行但 2.2M token/20 小时，Astra 等对比） |
+| S101 | [Peter Gostev：physics-tower 代码开源](https://x.com/petergostev/status/2137301319719202871) | 一手 | 12-27 | 68 号条目；作者本人回复（21:35 UTC；链到 petergpt/physics-tower） |
 
 ## 核实说明
 
@@ -130,6 +145,13 @@
 - 未收录：同日出现的目录/聚合类仓库（awesome-*、evalcases 等）属「索引」不收；DipperPol/3D-Studio-Astra-6.3 等无许可证；少数项目仅 X 演示链接、未找到公开源码仓库。
 - 62 号 3DAnimals（**相关工具 / 扩展参考**）：按主人点名收录；仓库 README / LICENSE 与代码检索均**无 Astra 或 GPT-6.3 字样**，X 介绍帖（S86）也非作者证明，因此**不计为 Astra 开发作品、不暗示与 Astra 集成**，日更标准（有明确开源许可 + 可核 Astra 归属）对它不适用——它是经主人确认的例外收录。
 - 62 号要点：MagicPony（按类别的单图关节点化 3D 重建，马/长颈鹿/斑马/牛/鸟）、3D-Fauna（跨类别四足动物单图重建，100+ 物种）、Ponymation（从无标注视频学关节点化 3D 动作生成）；MIT；150★ / 18 fork；最后推送 2025-10-12；未安装未跑。
+- 12-29 新增 63–68 号：只读仓库 README / LICENSE / 关键文件与 X 原帖（Ego Lite 打开 X 与作者时间线，`gh api` 只读），未 clone、未安装、未跑任何被收录项目的代码；数字为作者自报、未复现。12-29 的 X 搜索按 `"GPT-6.3 Astra" since:2026-12-28`、`min_faves:5`、`"Astra 6.3" since:2026-12-28`、`github.com` 组合等查询，01:05–01:35 UTC 前后多次出现「Something went wrong / 出错了」限流，之后恢复；另用作者时间线、直链帖文与 `gh api search/repositories` 补查。限流期间不能据此断言全站无新项目。
+- 63 号 symplect3d：README 与 `prompts/origin/README.md` 记载首版由 GPT-6.3-Astra 在 Codex 实现，后 Astra 与 Claude Opus 5.6 按 GrokBot 虚拟机重写；作者 X 帖补充 v0.1.0 用 Codex Astra / Claude Opus 5.6 交叉审查、v0.2.0 扩到 401 项测试与可选 GPU。**混合模型**：README 的 8 个 gallery 样本制作表写明多数为 Claude Opus 5.6（max）/ Sonnet 5.5，且这些着色/物理 crate 未进仓库；MIT；63★。
+- 64 号 ESPgotchi：README 与作者帖互证 GPT-6.3 Astra 写大部分引擎（物理/布偶/毛发/黏液/声音），Claude Opus 5.6 用照片建模 Lēbu 并编排会话；代码 Apache-2.0（可商用），但 Lēbu 美术、影片与声音是 CC BY-NC-SA 4.0（不可转售，见 LICENSE-ARTWORK / LICENSING.md）；41★；未安装未跑。
+- 65 号 DexHarness：KRAFTON AI 的 harness learning 项目；Astra 是被 harness 接入的模型，**无「由 Astra 开发」声明**；README 与官方博客给出 DexBench 44.7→60.7→76.3、HandsOn 56.3→67.5、真机 40→70 等作者自报结果；真机控制器未开源、评分跑通需 GPU/仿真资产/账号；Apache-2.0；4★；未安装未跑。
+- 66 号 XN-agent-link：面向 Codex（GPT-6.3 Astra）与 Antigravity（Gemini Neon）的本地协作 Skill；README 示例与参数直接写 `gpt-6.3-astra`，但**未声明由 Astra 编写**，属工具；作者 X 帖为 @xiangning0 的 2137330186349883576（约 49.6K 浏览）；MIT；59★；未安装未跑。
+- 67 号 emery-cars：README 明写 30 个 agent 全为 GPT-6.3 Astra medium in Codex 0.180.0（6 个/语言 × 5 语言）；X 主帖先报 18 个（Emery/Rust/Ruby），15:01 UTC 追加 Blood/Rattle；中位数为作者自报，每语言仅 6 次、单任务、无人工评分，原始 agent 日志未公开；MIT；7★；未安装未跑。
+- 68 号 physics-tower：README 与 `data.csv` 列出 8 个模型、39 份提交；GPT-6.3-Astra 是被试之一，Max 档 157 行/6,083 bytes/46,761 token；Opus 5.6 用 47× 输出 token 换到 60 行（少 62% 行、少 47% bytes）；**不是用 Astra 开发的项目**；MIT；1★；未安装未跑。
 - 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
 
 ## 版权

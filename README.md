@@ -2,11 +2,11 @@
 
 **An index of open-source projects, tools and brief templates built with GPT-6.3 Astra** — each entry carries a source, a license where one is confirmed, and a plain note on whether the model's part is verified. English first; the Simplified Chinese edition lives in [README.zh-CN.md](README.zh-CN.md), and `README.en.md` redirects here.
 
-> Updated 2026-12-28 · 60 entries (42 builds + 16 tools and infrastructure + 2 research and tests) · 5 brief templates · every entry sourced · 6 new entries (57, 58, 60 builds; 59, 61 research; 62 related tool)
+> Updated 2026-12-29 · 66 entries (44 builds + 18 tools and infrastructure + 4 research and tests) · 5 brief templates · every entry sourced · 6 new entries (63, 64 builds; 65, 66 tools; 67, 68 research)
 
 GPT-6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-astra`). This is not a news feed. It collects **samples you can pass back to the model**: what got built, with what stack, briefed how, and how "done" was judged. Numbers are author-reported unless marked as checked by us.
 
-For agents: [`llms.txt`](llms.txt) flattens all 60 entries into one page with grouping, file notes and citation rules.
+For agents: [`llms.txt`](llms.txt) flattens all 66 entries into one page with grouping, file notes and citation rules.
 
 **On this page:** [Project index](#project-index) · [Latest additions](#latest-additions) · [Five ways in](#five-ways-in) · [Brief templates A–E](#brief-templates-ae) · [Worked example](#worked-example) · [What gets in](#what-gets-in) · [Cadence](#cadence) · [License](#license)
 
@@ -48,6 +48,7 @@ Full details — notes, English line, sources, model attribution and license cav
 | [Dino Forest](https://github.com/imjenseits/DinoForest) | A 14-hour Unreal Engine 5.9 C++ dinosaur game built with Opus 5.6 + GPT-6.3 Astra (Astra attribution in author post only) | MIT |
 | [astra-hand](https://github.com/petergpt/astra-hand) | Six sequential C++20 procedural 3D hands by Astra, $10 → $500 cumulative token budget, with an offline renderer and a full cost ledger | MIT |
 | [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) | Real-time WebGPU waterfall and rainforest generated procedurally in Rust/WASM; Astra attribution in the author post only | MIT |
+| [symplect3d](https://github.com/tuzuminami/symplect3d) | CUDA-free Rust 3D physics & CPU ray tracer rendering procedural films from formulas; Beauty/Clay QA pairs and 13 prompt recipes | MIT |
 
 ### C · Audio, video & multimodal
 
@@ -71,6 +72,7 @@ Full details — notes, English line, sources, model attribution and license cav
 | [Sloop Studio](https://willfrancis.com/gpt-6-3-astra-review/) | Programming a $60 hardware synth; 71 params & 16 steps read back identical | not stated |
 | [BarkLM](https://github.com/GudevPatrik/BarkLM) | An 18 ms on-device dog-bark detector feeding Astra's intent classifier | MIT |
 | [blood-pico](https://github.com/chalkers/blood-pico) | A bare-metal Blood-language Game Boy (DMG) emulator on a Pico (RP2350) | MIT |
+| [ESPgotchi](https://github.com/yungbose/ESPgotchi) | A custom tamagotchi of the author's dog on an ESP-Mosaico: C-rendered fur, slime & shadows at 29–60 fps; GPT-6.3 Astra wrote the engine, Opus 5.6 modelled the dog | Apache-2.0 code / CC BY-NC-SA 4.0 artwork |
 
 ### E · Coding & reasoning stress tests
 
@@ -97,6 +99,8 @@ Full details — notes, English line, sources, model attribution and license cav
 | [codex-gemini-config](https://github.com/justianbuilds/codex-gemini-config) | Shared AGENTS.md / rules for Codex (Astra) + Antigravity, plus a read-only config auditor | MIT |
 | [Kanadeus](https://github.com/Linaqruf/kanadeus) | A 2D character studio: a coding agent redraws an illustration into layers and an Iki rig, then returns for frame-pinned notes; Astra is only named as a possible agent in the author's post | Apache-2.0 (Iki MIT) |
 | [3DAnimals](https://github.com/3DAnimals/3DAnimals) | Related tool / extension reference: MagicPony, 3D-Fauna and Ponymation in one repo — single-image mesh reconstruction and motion for animals; no Astra involvement or integration claimed | MIT |
+| [DexHarness](https://github.com/krafton-ai/DexHarness) | KRAFTON AI's harness learning for dexterous robot hands: raises GPT-6.3 Astra from 44.7% to 76.3% on DexBench (56.3% → 67.5% on HandsOn, 40% → 70% on a real robot) | Apache-2.0 |
+| [XN-agent-link](https://github.com/xiangningzz/XN-agent-link) | A local Skill letting Codex (GPT-6.3 Astra) and Antigravity (Gemini Neon) dispatch work, review each other read-only and leave notes | MIT |
 
 ### G · Research: the model as subject
 
@@ -110,21 +114,25 @@ Full details — notes, English line, sources, model attribution and license cav
 | [Pizza Lab](https://github.com/MarcusElwin/pizzalab-bench) | 100 fictional pizzerias with hidden physics and a spec sheet that may be wrong; Astra scores 69.5, top of the public set | MIT code / CC BY 4.0 data |
 | [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 reusable C++ 3D style recipes and 16 longer films; the author says Astra 6.3 made them | MIT |
 | [polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 12 polygon-tiling research notes + 6 follow-up investigations with verification code; README states heavy Astra use | Apache-2.0 |
+| [emery-cars](https://github.com/crmne/emery-cars) | 30 GPT-6.3 Astra agents each write a voxel sports car in Emery, Rust, Rattle, Blood or Ruby; tokens, lines & timings published | MIT |
+| [physics-tower](https://github.com/petergpt/physics-tower) | Eight models simulate a 30-block physics tower in as few JS lines as possible; 39 submissions, code & offline viewer | MIT |
 
 ---
 
 ## Latest additions
 
-Six entries added 2026-12-28 (details in the [project library](catalog/02-projects.md)):
+Six entries added 2026-12-29 (details in the [project library](catalog/02-projects.md)):
 
 | Project | What it is | License |
 | --- | --- | --- |
-| [astra-hand](https://github.com/petergpt/astra-hand) | Six versions of a procedural C++20 3D hand, each refined by GPT-6.3-Astra on top of the last, $10 → $500 cumulative API-equivalent cost, eight gestures, 4K hash baseline and browser comparison viewer | MIT |
-| [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) | Rust/WASM + WebGPU waterfall and rainforest with zero 3D assets; attribution in the author's X post only, README does not name the model | MIT |
-| [Pizza Lab](https://github.com/MarcusElwin/pizzalab-bench) | Benchmark of 100 pizzerias with hidden physics and a possibly wrong spec sheet; Astra 69.5 vs 46.7 for trusting the spec sheet, 100 kitchens public | MIT code / CC BY 4.0 data |
-| [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 C++ 3D style recipes + 16 longer films, each with clip, recipe and source; the author credits Astra 6.3 | MIT |
-| [polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 18 polygon-tiling research notes (12 main + 6 follow-ups) with Python/C++ verification; README states heavy Astra use across proofs, code and writing | Apache-2.0 |
-| [3DAnimals](https://github.com/3DAnimals/3DAnimals) | Unified Codebase for MagicPony (category-specific single-image articulated 3D animals), 3D-Fauna (pan-category quadruped reconstruction) and Ponymation (articulated animal motion generation); listed as a related tool / extension reference — no Astra evidence or integration | MIT |
+| [symplect3d](https://github.com/tuzuminami/symplect3d) | CUDA-free Rust 3D physics/CPU renderer; procedural scenes from formulas with Beauty/Clay QA; the README says GPT-6.3 Astra did the first implementation and later rewrote it with Claude Opus | MIT |
+| [ESPgotchi](https://github.com/yungbose/ESPgotchi) | Custom tamagotchi of Lēbu on an ESP-Mosaico: 29–60 fps C-rendered fur/slime/shadows; GPT-6.3 Astra wrote the engine, Claude Opus 5.6 modelled the dog | Apache-2.0 code / CC BY-NC-SA 4.0 artwork |
+| [DexHarness](https://github.com/krafton-ai/DexHarness) | KRAFTON AI harness learning for dexterous robot hands; GPT-6.3 Astra 44.7% → 76.3% on DexBench, 56.3% → 67.5% on HandsOn, 40% → 70% on a real robot | Apache-2.0 |
+| [XN-agent-link](https://github.com/xiangningzz/XN-agent-link) | Local cross-model Skill: Codex (GPT-6.3 Astra) + Antigravity (Gemini Neon) dispatch work, review each other read-only and leave notes | MIT |
+| [emery-cars](https://github.com/crmne/emery-cars) | 30 GPT-6.3 Astra agents (medium, Codex 0.180.0) draw one voxel sports car in 6 × 5 languages; tokens, lines, timings and rerun scripts published | MIT |
+| [physics-tower](https://github.com/petergpt/physics-tower) | 8 models, 30-block tower simulation in the fewest JS lines; 39 submissions; at Max Opus 5.6 wrote 60 lines with 47× Astra's output tokens | MIT |
+
+Added 2026-12-28: [astra-hand](https://github.com/petergpt/astra-hand) (MIT) · [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) (MIT) · [Pizza Lab](https://github.com/MarcusElwin/pizzalab-bench) (MIT code / CC BY 4.0 data) · [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) (MIT) · [polygon-tilings](https://github.com/iandoxsee/polygon-tilings) (Apache-2.0) · [3DAnimals](https://github.com/3DAnimals/3DAnimals) (MIT; related tool, no Astra evidence).
 
 Added 2026-12-27: [Kanadeus](https://github.com/Linaqruf/kanadeus) (Apache-2.0; not an Astra-built project) · [First Breath](https://github.com/simonmesmith/first-breath) (code MIT / film CC BY 4.0) · [Changthang Drive](https://github.com/www222fff/changthang-drive) (ISC) · [EVENT HORIZON · 12 Lights of Astra](https://github.com/mevlanayalcin/astra-horizon) (MIT) · [Few-shot ImageNet](https://github.com/dangxingyu/few-shot-imagenet) (MIT) · [Dino Forest](https://github.com/imjenseits/DinoForest) (MIT).
 

@@ -1,6 +1,6 @@
 # 来源清单 · Sources
 
-抓取日期：2026-12-29（S87–S101 为 12-29 新增，覆盖 12-27 至 12-29 的原帖与仓库；S77–S86 为 12-28 新增；S62–S76 为 12-27 新增；S1–S61 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
+抓取日期：2026-12-30（S102–S114 为 12-30 新增，覆盖 12-27 至 12-30 的原帖与仓库；S87–S101 为 12-29 新增；S77–S86 为 12-28 新增；S62–S76 为 12-27 新增；S1–S61 中较早条目的抓取日见各行的日期列与核实说明）。证据等级：`官方` / `一手`（作者本人发布）/ `二手`（转述或摘要）/ `索引`（聚合列表，未逐条核实）。
 
 | # | 来源 | 等级 | 日期 | 用在哪 |
 | --- | --- | --- | --- | --- |
@@ -105,6 +105,19 @@
 | S99 | [petergpt/physics-tower](https://github.com/petergpt/physics-tower) | 仓库 | 12-29 | 68 号条目；README（8 模型、30 块塔、39 份提交、GPT-6.3-Astra 各档行数/token/时长、Opus 对比、离线 viewer、verification/verify.mjs、局限）、LICENSE（MIT）；未安装未跑 |
 | S100 | [Peter Gostev：30 块物理塔代码行数 benchmark](https://x.com/petergostev/status/2137226058793451736) | 一手 | 12-27 | 68 号条目；作者本人帖（16:36 UTC；Opus 5.6 Max 60 行但 2.2M token/20 小时，Astra 等对比） |
 | S101 | [Peter Gostev：physics-tower 代码开源](https://x.com/petergostev/status/2137301319719202871) | 一手 | 12-27 | 68 号条目；作者本人回复（21:35 UTC；链到 petergpt/physics-tower） |
+| S102 | [ashhart/Orbit](https://github.com/ashhart/Orbit) | 仓库 | 12-30 | 69 号条目；README（原生 iPhone/iPad 电脑遥控台、屏幕共享/SSH/SFTP/tmux/Tailscale/Widgets/Watch、Xcode 构建与隐私说明、MIT 条款）、LICENSE（MIT，12-28 commit `bdac5bd` 补入）；README 无 Astra 字样；未安装未编译 |
+| S103 | [Ash Hart：通宵用 Astra 6.3 做 Orbit 并开源](https://x.com/ashxhart/status/2137230855152005328) | 一手 | 12-27 | 69 号条目；作者本人帖（16:55 UTC；贴出 github.com/ashhart/Orbit 并引用 12-27 通宵开发原帖；另见 2137187639979573631「Astra 6.3 在前端稳居榜首」） |
+| S104 | [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | 仓库 | 12-30 | 70 号条目；README（GPT-6.3 Astra · Codex · Blender · Python、OSM+Scottish LiDAR、14 幅静帧/44 秒短片/14 段运镜/两处 360°、构建与验证文档）、LICENSE（MIT 代码与文档 + CC BY 4.0 原创模型/场景/影片/配乐）；创建 12-12，本轮补录；无 X 帖；未安装未跑 |
+| S105 | [river031167-alt/windbell-harbour](https://github.com/river031167-alt/windbell-harbour) | 仓库 | 12-30 | 71 号条目；README（三花猫纸船/玻璃球/敲击节奏、GPT-6.3 Astra in Codex、build.py/verify.py、0.42.0、Web Is Wild 收录）、PROMPTS.md（中文原话+英译）、PROCESS.md（0.42.0 制作手记）、LICENSE（MIT）；无 X 帖；未安装未跑 |
+| S106 | [ronak14p/theaters-of-1942-1944](https://github.com/ronak14p/theaters-of-1942-1944) | 仓库 | 12-30 | 72 号条目；README（三场 90 秒、功能/控制/测试/技术说明、零后端）、PROMPTS.md（标题 Astra 6.3 remix prompts，六节 brief）、LICENSE（MIT）；仓库描述与 PROMPTS.md 提 Astra，README 正文未点名；无 X 帖；未安装未跑 |
+| S107 | [asj252/blubber-blitz](https://github.com/asj252/blubber-blitz) | 仓库 | 12-30 | 73 号条目；README（玩法、169 物种 Yeakel fat-scaling 数据与限制、Built by playing it 给 `gpt-6.3-astra` 新约束、本地运行）、PROMPTS.md（Prototype→Release 逐轮中文反馈与改动）、LICENSE（MIT 正文 + 数据/Three.js 附注）、CREDITS.txt；无 X 帖；未安装未跑 |
+| S108 | [ChetasLua/moonbloom](https://github.com/ChetasLua/moonbloom) | 仓库 | 12-30 | 74 号条目；README（1000 万高斯椭圆、7680×4320、283 MiB 可运行场景包、CPU 离线、verify_native.py 94 点双精度校验、ImageGen/Real-ESRGAN 与限制）、MATH.md、refit_moonbloom.py、LICENSE（MIT）；README 未点名 Astra；未安装未跑 |
+| S109 | [Chetaslua：Astra 6.3 做的 8K 椭圆壁纸](https://x.com/chetaslua/status/2137693240166175143) | 一手 | 12-28 | 74 号条目；作者本人帖（23:32 UTC；"Astra 6.3 made this wallpaper. Rendered entirely from 10 million ellipses using code and numerical data. No external images, textures or AI required at render time."） |
+| S110 | [copula-lab/intact-zero-hl](https://github.com/copula-lab/intact-zero-hl) | 仓库 | 12-30 | 75 号条目；README（5,099 B 纯 Python 策略、5 个双臂 PiPER MuJoCo 任务、2,500/2,500 held-out 种子、Built by Copula Lab with GPT-6.3 Astra、无 NN/梯度/演示、评测约束与限制）、LICENSE（MIT + 第三方 PiPER MJCF 说明）、eval/plan.json 与 scripts；GitHub API 识别为 NOASSERTION；未安装未跑 |
+| S111 | [Jiaren(Jade) Cai：用 GPT-6.3 Astra 在 MuJoCo 实现 5 个双臂任务](https://x.com/JiarenCai/status/2137975661340017056) | 一手 | 12-29 | 75 号条目；作者本人帖（18:14 UTC；Zero Demonstrations、约 5KB 纯代码、代码与 Playground 链接，引用 @Trinkle23897 的 idea 帖 2137792253796175998；同文另见 2137975218140479567） |
+| S112 | [cderinbogaz/cable-car-bench](https://github.com/cderinbogaz/cable-car-bench) | 仓库 | 12-30 | 76 号条目；README（同一 3,280 字符 prompt、GPT-6.3 Astra Medium in Codex vs GLM-5.3 in OpenCode、307 帧/10.23s 对比、$1.16 RunnerHut、限制）、LICENSE（MIT）、prompts/run.json、scenes/、results/；无 X 帖；未安装未跑 |
+| S113 | [supermeipork/codex-reasoning-audit](https://github.com/supermeipork/codex-reasoning-audit) | 仓库 | 12-30 | 77 号条目；README 与 README.zh-CN（151 会话/54,292 reasoning turns、8 组隔离 A/B、原始 HTTP/SSE、config 覆盖 6.4×–10.5×、服务端预算上限、诚实边界）、LICENSE（MIT）、data/、docs/、scripts/；无 X 帖；未独立复现 |
+| S114 | [megamen32/two-real-tasks-benchmark](https://github.com/megamen32/two-real-tasks-benchmark) | 仓库 | 12-30 | 78 号条目；README（俄语，附 English；GrepMesh 与 agent-herder 两个真实任务、评分表、结果、周限额公式推导与限制）、RESULTS.md、limit/fit.py、LICENSE（MIT）；Astra 是被试之一；无 X 帖；未复现 |
 
 ## 核实说明
 
@@ -152,6 +165,18 @@
 - 66 号 XN-agent-link：面向 Codex（GPT-6.3 Astra）与 Antigravity（Gemini Neon）的本地协作 Skill；README 示例与参数直接写 `gpt-6.3-astra`，但**未声明由 Astra 编写**，属工具；作者 X 帖为 @xiangning0 的 2137330186349883576（约 49.6K 浏览）；MIT；59★；未安装未跑。
 - 67 号 emery-cars：README 明写 30 个 agent 全为 GPT-6.3 Astra medium in Codex 0.180.0（6 个/语言 × 5 语言）；X 主帖先报 18 个（Emery/Rust/Ruby），15:01 UTC 追加 Blood/Rattle；中位数为作者自报，每语言仅 6 次、单任务、无人工评分，原始 agent 日志未公开；MIT；7★；未安装未跑。
 - 68 号 physics-tower：README 与 `data.csv` 列出 8 个模型、39 份提交；GPT-6.3-Astra 是被试之一，Max 档 157 行/6,083 bytes/46,761 token；Opus 5.6 用 47× 输出 token 换到 60 行（少 62% 行、少 47% bytes）；**不是用 Astra 开发的项目**；MIT；1★；未安装未跑。
+- 12-30 新增 69–78 号：只读仓库 README / LICENSE / 关键文件、作者 X 时间线/直链帖文（Ego Lite）与 `gh api`，未 clone、未安装、未跑任何被收录项目的代码；数字为作者自报、未复现；星数与 fork 为 2026-12-30 09:5x CST 时点。搜索覆盖 12-28 至 12-30（与上次成功提交 12-29 01:29 UTC 重叠）：先跑 `"GPT-6.3 Astra" github / open source / 开源 / repo`、`"Astra 6.3" github / 开源 / 做了 / built`、`"GPT 6.3 Astra" github / made`、`"built with GPT-6.3 Astra"`、`"GPT-6.3-Astra"`、`"GPT-6.3 Astra" 做了 / 我` 等查询，01:00 UTC 之后 `x.com/search` 连续返回「Something went wrong / 出错了。请尝试重新加载」且 article 数为 0（多次重试仍复现），改用作者时间线与直链帖文补读，并用 `gh api search/repositories`（`gpt-6.3-astra`、`astra "6.3"`、`"GPT-6.3 Astra" in:readme`、`topic:gpt-6-3-astra` 等）补查；限流期间不能据此断言全站无新项目。
+- 69 号 Orbit：README 无 Astra 字样，**归属仅作者 X 帖**（S103）；仓库 12-27 创建、12-28 以 commit `bdac5bd` 补 MIT，当前根 LICENSE 确认为 MIT；只读未编译。
+- 70 号 Edinburgh Through the Lens：创建于 2026-12-12，早于此前日更窗口，**本轮补录**；README 顶部明写 GPT-6.3 Astra · Codex · Blender · Python，无 X 帖；代码/文档 MIT，原创模型/场景/影片/配乐 CC BY 4.0。
+- 71 号 Windbell Harbour：README、PROMPTS.md、PROCESS.md 自述由 GPT-6.3 Astra in Codex 开发；无 X 帖；MIT；**无 X 原帖**。
+- 72 号 Theaters of 1942–1944：README 正文未点名 Astra，归属来自仓库描述与 PROMPTS.md（标题 Astra 6.3 remix prompts）；无 X 帖；MIT。
+- 73 号 Blubber Blitz：README/PROMPTS.md 自述逐轮给 `gpt-6.3-astra` 新约束；LICENSE 正文为 MIT（末尾附数据/Three.js 说明，故 GitHub API 标 NOASSERTION）；数据为 Yeakel fatscaling（CC BY 4.0）；无 X 帖。
+- 74 号 Moonbloom：**归属仅作者 X 帖**（S109），README 未点名 Astra；参考图和细节研究由 OpenAI ImageGen 生成、准备阶段用 Real-ESRGAN 与多尺度融合，最终渲染只用椭圆表，属拟合重建；MIT；作者帖发于 12-28 23:32 UTC，上一轮未收，本轮补录。
+- 75 号 intact-zero-hl：README 与作者 X 帖互证；根 LICENSE 为 MIT（末尾附第三方 AgileX PiPER MJCF MIT 说明，GitHub API 标 NOASSERTION）；2,500/2,500 held-out 为作者自报、未复现；仅仿真、输入含状态与目标等限制已写入条目；MIT。
+- 76 号 cable-car-bench：README 明确同题对比 Astra Medium vs GLM-5.3；无 X 帖；仅一次运行、两个 harness 不同，作者明确不推断一般模型排名；MIT。
+- 77 号 codex-reasoning-audit：研究对象为 GPT-6.3-Astra 本身，**不是用 Astra 开发的项目**；作者自报、未独立复现，两个测试账号的用量/切换与「未公开 shadow compute throttle」边界保留在条目中；MIT。
+- 78 号 two-real-tasks-benchmark：Astra 是被试之一，**非 Astra 开发项目**；每模型/任务只跑一次，限额公式由单日代理日志反推（作者承认 OpenAI 未公开），Opus 为不同订阅；MIT。
+- 12-30 核验但未纳入（不凑数）：`remi-guan/anime-3d`（Astra 6.3 3D 建模流程，无 LICENSE）、`rileycx/better-microcopy`（仅以 Astra 做测试/交叉评审，非用 Astra 开发）、`anadim/cifaraki`（多模型混合，Astra 仅为 Dec 阶段 GitHub Copilot 三模型之一，贡献无法拆分）、`iPwnXX/Film2Doc`（多模型影视建档工具，未声明由 Astra 开发）、`victornoleto/telltop`（支持 Astra 作为可选 AI，非 Astra 开发）、`KanlorekDUH/OpenPet`（仅仓库描述提 Astra，代码 MIT 但美术/角色不授权）、`super-hercules/live2d-debugger`（README 自述 Astra 参与，但较垂直且无 X 帖，留待后续）、`HeGuanhao/Velvet-Companion`（无 LICENSE）。
 - 所有 X 链接为公开帖；引用的是帖文文字，不转载其视频/图片。
 
 ## 版权

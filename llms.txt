@@ -4,7 +4,7 @@
 > reusable briefs, toolchains and acceptance checks. Every entry carries a source link.
 > 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。许可证能确认时写明；自 2026-12-25 起的新增条目要求有明确开源许可，更早的 1–39 号条目保持原样。
 
-## 内容 · What is in here (66 entries in 7 groups: A–G; counts: 44 builds + 18 tools and infrastructure + 4 research and tests)
+## 内容 · What is in here (76 entries in 7 groups: A–G; counts: 50 builds + 18 tools and infrastructure + 8 research and tests)
 
 ### A. 评审台与小工具（模型顺手造出来的"判断器"）
 
@@ -12,6 +12,7 @@
 - 2. ReelDrop — Mac 上的 YouTube 下载器 · 6.3
 - 3. 配音工作台 — 先录人声，动画回头对齐 · 6.3
 - 27. Academic Figure Generator — 论文段落 → 可编辑示意图 · 6.3
+- 69. Orbit — 原生 iPhone/iPad 电脑遥控台：屏幕共享、SSH、SFTP、tmux 工作区、Tailscale 与 Watch 小组件；作者称 GPT-6.3 Astra 通宵做出（README 未点名），MIT · 6.3
 
 ### B. 浏览器游戏与 3D 场景
 
@@ -35,6 +36,10 @@
 - 57. astra-hand — GPT-6.3-Astra 连续精修六版的 C++20 程序化 3D 手：$10 → $500 累计 token 成本，八种手势，4K 哈希基线 + 浏览器对比站，MIT · 6.3
 - 58. Ravine — Rust/WASM + WebGPU 程序化瀑布雨林，零 3D 资源；模型归属仅作者 X 帖，README 未点名 Astra，MIT · 6.3
 - 63. symplect3d — 不靠 NVIDIA GPU 的 Rust 3D 物理与 CPU 光追引擎：纯公式生成影像，Beauty/Clay 双输出做质检；README 称 GPT-6.3 Astra 做初版、后与 Claude Opus 重写，样本多为 Opus 5.6，MIT · 6.3
+- 70. Edinburgh Through the Lens — 用 GPT-6.3 Astra 写的 Python 在 Blender 重建爱丁堡老城：14 幅静帧、44 秒短片、14 段运镜与两处 360° 全景；代码 MIT / 场景与短片 CC BY 4.0 · 6.3
+- 71. Windbell Harbour（记忆星海 · 风铃港）— 玻璃球里的 Three.js 双语 3D 游戏：敲玻璃节奏（最多 8 下）会在回家时回放；公开提示词、制作手记与校验脚本，MIT · 6.3
+- 72. Theaters of 1942–1944 — 奥马哈/巴斯托涅/中途岛三场 90 秒程序化 3D 历史展：镜头轨、自由环视、单位卡、实时打击、Web Audio 与 Playwright 检查；README 未点名，归属见仓库描述与 PROMPTS.md，MIT · 6.3
+- 73. Blubber Blitz — 体脂率算攻击、对数体重算血量的 3D 生存小游戏；169 物种 fat-scaling 数据与逐轮试玩反馈驱动，MIT · 6.3
 
 ### C. 音视频与多模态
 
@@ -47,6 +52,7 @@
 - 45. Anime Train — GPT-6.3 Astra 写的 33 秒镰仓踏切动漫镜头（7,315 行 Python，24 版迭代；代码 MIT / Blender 文件 CC BY 4.0）· 6.3
 - 48. GOAT-BENCH — 盲测物理数据评史上最伟大运动员，再恢复真名测偏见（Astra 为主榜第 3、独立复核裁判；4 运动/40 传奇/22 模型）· 6.3
 - 52. First Breath — GPT-6.3 Astra 写的 66 秒纯代码影片（C++ Embree 光追渲染器 + 9 个 3D 世界卡点 1,584 帧；配乐/旁白/音效由 OpenAI Sound 生成）；代码 MIT / 影片 CC BY 4.0 · 6.3
+- 74. Moonbloom — 1000 万个彩色椭圆拟合出的 8K 壁纸与 CPU 离线渲染器；283 MiB 数值场景包 + 双精度验证；作者 X 帖称由 Astra 6.3 制作（README 未点名），MIT · 6.3
 
 ### D. 硬件与制造
 
@@ -92,21 +98,25 @@
 - 61. polygon-tilings — 18 篇多边形铺砌研究笔记（12 主篇 + 6 后续），附 Python/C++ 验证与搜索日志；README 自述大量使用 Astra（数学、证明草稿、验证代码、写作），Apache-2.0 · 6.3
 - 67. emery-cars — 30 个 GPT-6.3 Astra agent（medium / Codex 0.180.0）用 Emery、Rust、Rattle、Blood、Ruby 各画 6 辆体素跑车：token/行数/耗时全公开，Emery 中位 204 行 / 3.97 ms（MIT）· 6.3
 - 68. physics-tower — 8 个模型写 30 块积木塔物理模拟的代码行数 benchmark：39 份提交；Max 档 Opus 5.6 只用 60 行但耗 47× Astra 的输出 token（MIT）· 6.3
+- 75. intact-zero-hl — 5,099 字节纯 Python 启发式策略解 5 个双臂 PiPER MuJoCo 接触任务，零演示；2,500/2,500 冻结 held-out 种子通过；README 称 Copula Lab 用 GPT-6.3 Astra 构建，MIT · 6.3
+- 76. cable-car-bench — 同一句 prompt 下 GPT-6.3 Astra Medium（Codex）与 GLM-5.3（OpenCode）的 Blender 程序化街景对比：307 帧对比片、builder、验证脚本与 $1.16 GPU 账单，MIT · 6.3
+- 77. codex-reasoning-audit — 151 会话 / 54,292 reasoning turns、8 组隔离 A/B 与 SSE 抓包，审计 GPT-6.3-Astra 推理变浅；官方 config 覆盖带来 6.4×–10.5×，MIT · 6.3
+- 78. two-real-tasks-benchmark — Opus 5.6 / Sol / Astra 做两个真实任务；Astra 得 95 与 22 分、用掉 Pro 20x 周限额 1.88%，同 token 限额是 Sol 的 1.87×（MIT）· 6.3
 
 
 
 
 ## 文件 · Files
 
-- `README.md` — English main entry: one-line value, project index (66 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
-- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 66 条、最新收录、五条上手路径、简报模板）
+- `README.md` — English main entry: one-line value, project index (76 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
+- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 76 条、最新收录、五条上手路径、简报模板）
 - `README.en.md` — alias of README.md（旧英文链接，保留兼容）
 - `catalog/01-official.md` — 发布信息、能力边界、持续模式怎么开
-- `catalog/02-projects.md` — 全部分条目（66 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
+- `catalog/02-projects.md` — 全部分条目（76 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
 - `catalog/03-briefs.md` — 5 个简报模板（A–E）+ 通用三条
 - `catalog/04-toolchain.md` — 工具链与基建
 - `catalog/05-cost.md` — 套餐、社区实测成本账
-- `sources.md` — 每条来源（S1–S101），含未采用的同类索引与核实说明
+- `sources.md` — 每条来源（S1–S114），含未采用的同类索引与核实说明
 - `NOTIFY.md` — 已通知作者表
 - 脚本：`scripts/find-candidates.py`（每日/每周候选扫描）、`scripts/check-counts.py`（计数一致性，CI）、`scripts/check-links.sh`（失效链接扫描）、`scripts/check-links.sh` 的每周 CI 在 `.github/workflows/link-check.yml`
 

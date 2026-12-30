@@ -4,6 +4,6 @@ The English README has moved to [README.md](README.md). The Chinese edition live
 
 ---
 
-**An index of open-source projects, tools and brief templates built with GPT-6.3 Astra** — see [README.md](README.md) for the full project index (66 entries), five ways in, brief templates A–E and what gets in.
+**An index of open-source projects, tools and brief templates built with GPT-6.3 Astra** — see [README.md](README.md) for the full project index (76 entries), five ways in, brief templates A–E and what gets in.
 
 中文：[README.zh-CN.md](README.zh-CN.md)

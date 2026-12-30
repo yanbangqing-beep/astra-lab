@@ -2,11 +2,11 @@
 
 **An index of open-source projects, tools and brief templates built with GPT-6.3 Astra** — each entry carries a source, a license where one is confirmed, and a plain note on whether the model's part is verified. English first; the Simplified Chinese edition lives in [README.zh-CN.md](README.zh-CN.md), and `README.en.md` redirects here.
 
-> Updated 2026-12-29 · 66 entries (44 builds + 18 tools and infrastructure + 4 research and tests) · 5 brief templates · every entry sourced · 6 new entries (63, 64 builds; 65, 66 tools; 67, 68 research)
+> Updated 2026-12-30 · 76 entries (50 builds + 18 tools and infrastructure + 8 research and tests) · 5 brief templates · every entry sourced · 10 new entries (69, 70, 71, 72, 73, 74 builds; 75, 76, 77, 78 research)
 
 GPT-6.3 Astra shipped **2026-12-11** in ChatGPT, Codex and the API (`gpt-6.3-astra`). This is not a news feed. It collects **samples you can pass back to the model**: what got built, with what stack, briefed how, and how "done" was judged. Numbers are author-reported unless marked as checked by us.
 
-For agents: [`llms.txt`](llms.txt) flattens all 66 entries into one page with grouping, file notes and citation rules.
+For agents: [`llms.txt`](llms.txt) flattens all 76 entries into one page with grouping, file notes and citation rules.
 
 **On this page:** [Project index](#project-index) · [Latest additions](#latest-additions) · [Five ways in](#five-ways-in) · [Brief templates A–E](#brief-templates-ae) · [Worked example](#worked-example) · [What gets in](#what-gets-in) · [Cadence](#cadence) · [License](#license)
 
@@ -24,6 +24,7 @@ Full details — notes, English line, sources, model attribution and license cav
 | [ReelDrop](https://willfrancis.com/gpt-6-3-astra-review/) | A Mac YouTube downloader built in ~10 minutes | not stated |
 | [Voiceover Workbench](https://willfrancis.com/gpt-6-3-astra-review/) | Record narration freely; model retimes animation & captions to it | not stated |
 | [Academic Figure Generator](https://github.com/Fanglei-Liu/Academic-Figure-Generator-OpenAI) | Paper passages → editable scientific figures (local SVG/PDF) | not stated |
+| [Orbit](https://github.com/ashhart/Orbit) | A native iPhone/iPad fleet console: screen sharing, SSH, SFTP, tmux workspaces, Tailscale and Watch widgets; the author says GPT-6.3 Astra built it overnight (repo README does not name the model) | MIT |
 
 ### B · Browser games & 3D scenes
 
@@ -49,6 +50,10 @@ Full details — notes, English line, sources, model attribution and license cav
 | [astra-hand](https://github.com/petergpt/astra-hand) | Six sequential C++20 procedural 3D hands by Astra, $10 → $500 cumulative token budget, with an offline renderer and a full cost ledger | MIT |
 | [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) | Real-time WebGPU waterfall and rainforest generated procedurally in Rust/WASM; Astra attribution in the author post only | MIT |
 | [symplect3d](https://github.com/tuzuminami/symplect3d) | CUDA-free Rust 3D physics & CPU ray tracer rendering procedural films from formulas; Beauty/Clay QA pairs and 13 prompt recipes | MIT |
+| [Edinburgh Through the Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | A procedural Blender rebuild of Edinburgh's Old Town: 14 stills, a 44-second film, 14 camera moves and two 360° views | code MIT / scene & film CC BY 4.0 |
+| [Windbell Harbour](https://github.com/river031167-alt/windbell-harbour) | A bilingual Three.js harbour inside a glass sphere where a cat's knock rhythm is remembered; build and verify scripts plus raw prompts | MIT |
+| [Theaters of 1942–1944](https://github.com/ronak14p/theaters-of-1942-1944) | Three 90-second procedural WWII dioramas (Omaha, Bastogne, Midway) with free orbit, field cards and Playwright checks | MIT |
+| [Blubber Blitz](https://github.com/asj252/blubber-blitz) | A 3D browser survival game where body-fat % is attack and log mass is health, fitted to 169 species; playtest-driven prompt rounds | MIT |
 
 ### C · Audio, video & multimodal
 
@@ -63,6 +68,7 @@ Full details — notes, English line, sources, model attribution and license cav
 | [anime-train](https://github.com/noircpu/anime-train) | A 33-second Kamakura crossing anime scene; 7,315 lines of Python by Astra | src MIT / Blender CC BY 4.0 |
 | [GOAT-BENCH](https://github.com/rpinho/goat-bench) | 4 sports, 40 legends, 22 models judge athletes blind, then with names; Astra is a subject and a referee | CC BY 4.0 (README; no LICENSE file) |
 | [First Breath](https://github.com/simonmesmith/first-breath) | A 66-second pure-code film from matter to the Singularity: Astra wrote a custom C++ ray tracer and beat-synced 9 worlds | MIT code / CC BY 4.0 film |
+| [Moonbloom](https://github.com/ChetasLua/moonbloom) | 10,000,000 colored ellipses fitted to render an 8K wallpaper offline on CPU; 283 MiB runnable scene and numerical verifier | MIT |
 
 ### D · Hardware & making
 
@@ -116,21 +122,31 @@ Full details — notes, English line, sources, model attribution and license cav
 | [polygon-tilings](https://github.com/iandoxsee/polygon-tilings) | 12 polygon-tiling research notes + 6 follow-up investigations with verification code; README states heavy Astra use | Apache-2.0 |
 | [emery-cars](https://github.com/crmne/emery-cars) | 30 GPT-6.3 Astra agents each write a voxel sports car in Emery, Rust, Rattle, Blood or Ruby; tokens, lines & timings published | MIT |
 | [physics-tower](https://github.com/petergpt/physics-tower) | Eight models simulate a 30-block physics tower in as few JS lines as possible; 39 submissions, code & offline viewer | MIT |
+| [intact-zero-hl](https://github.com/copula-lab/intact-zero-hl) | A 5,099-byte pure-Python heuristic policy solves 5 bimanual PiPER MuJoCo tasks with zero demos; 2,500/2,500 held-out seeds | MIT |
+| [cable-car-bench](https://github.com/cderinbogaz/cable-car-bench) | One 3,280-char prompt, two procedural Blender streets: GPT-6.3 Astra Medium vs GLM-5.3, 307-frame comparison and $1.16 remote render bill | MIT |
+| [codex-reasoning-audit](https://github.com/supermeipork/codex-reasoning-audit) | 151 sessions / 54,292 reasoning turns, 8 isolated A/B runs and SSE captures audit GPT-6.3-Astra's reasoning drop; config fix gives 6.4× | MIT |
+| [two-real-tasks-benchmark](https://github.com/megamen32/two-real-tasks-benchmark) | Opus 5.6, GPT-6.2 Sol and GPT-6.3 Astra on two real tasks with scored checks; Astra consumes 1.87× the weekly limit per token vs Sol | MIT |
 
 ---
 
 ## Latest additions
 
-Six entries added 2026-12-29 (details in the [project library](catalog/02-projects.md)):
+Ten entries added 2026-12-30 (details in the [project library](catalog/02-projects.md)):
 
 | Project | What it is | License |
 | --- | --- | --- |
-| [symplect3d](https://github.com/tuzuminami/symplect3d) | CUDA-free Rust 3D physics/CPU renderer; procedural scenes from formulas with Beauty/Clay QA; the README says GPT-6.3 Astra did the first implementation and later rewrote it with Claude Opus | MIT |
-| [ESPgotchi](https://github.com/yungbose/ESPgotchi) | Custom tamagotchi of Lēbu on an ESP-Mosaico: 29–60 fps C-rendered fur/slime/shadows; GPT-6.3 Astra wrote the engine, Claude Opus 5.6 modelled the dog | Apache-2.0 code / CC BY-NC-SA 4.0 artwork |
-| [DexHarness](https://github.com/krafton-ai/DexHarness) | KRAFTON AI harness learning for dexterous robot hands; GPT-6.3 Astra 44.7% → 76.3% on DexBench, 56.3% → 67.5% on HandsOn, 40% → 70% on a real robot | Apache-2.0 |
-| [XN-agent-link](https://github.com/xiangningzz/XN-agent-link) | Local cross-model Skill: Codex (GPT-6.3 Astra) + Antigravity (Gemini Neon) dispatch work, review each other read-only and leave notes | MIT |
-| [emery-cars](https://github.com/crmne/emery-cars) | 30 GPT-6.3 Astra agents (medium, Codex 0.180.0) draw one voxel sports car in 6 × 5 languages; tokens, lines, timings and rerun scripts published | MIT |
-| [physics-tower](https://github.com/petergpt/physics-tower) | 8 models, 30-block tower simulation in the fewest JS lines; 39 submissions; at Max Opus 5.6 wrote 60 lines with 47× Astra's output tokens | MIT |
+| [Orbit](https://github.com/ashhart/Orbit) | Native iPhone/iPad fleet console: screen sharing, SSH, SFTP, tmux workspaces, Tailscale and Watch widgets; the author says GPT-6.3 Astra built it in one overnight session | MIT |
+| [Edinburgh Through the Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) | Procedural Blender rebuild of Edinburgh's Old Town: 14 stills, a 44-second film, 14 camera moves and two 360° views; catch-up entry created 12-12 | MIT code / CC BY 4.0 scene & film |
+| [Windbell Harbour](https://github.com/river031167-alt/windbell-harbour) | Bilingual Three.js harbour inside a glass sphere: the cat's knock rhythm (up to 8 knocks) is remembered and replayed on the voyage home; prompts and process notes published | MIT |
+| [Theaters of 1942–1944](https://github.com/ronak14p/theaters-of-1942-1944) | Three 90-second procedural WWII dioramas (Omaha, Bastogne, Midway) with director rails, free orbit, field cards, live strikes, Web Audio and Playwright checks | MIT |
+| [Blubber Blitz](https://github.com/asj252/blubber-blitz) | A 3D survival game where body-fat % is attack and log mass is health; 169-species fat-scaling data and playtest-driven prompts published | MIT |
+| [Moonbloom](https://github.com/ChetasLua/moonbloom) | 10,000,000 colored ellipses render a 7680×4320 wallpaper offline on CPU; 283 MiB runnable numeric scene, MATH.md and a double-precision verifier | MIT |
+| [intact-zero-hl](https://github.com/copula-lab/intact-zero-hl) | 5,099-byte pure-Python heuristic policy solves 5 contact-rich bimanual PiPER tasks in MuJoCo, zero demos; 2,500/2,500 frozen held-out seeds pass | MIT |
+| [cable-car-bench](https://github.com/cderinbogaz/cable-car-bench) | Same 3,280-char prompt to GPT-6.3 Astra Medium (Codex) and GLM-5.3 (OpenCode) for a procedural Blender street; 307-frame comparison, builders and $1.16 GPU bill | MIT |
+| [codex-reasoning-audit](https://github.com/supermeipork/codex-reasoning-audit) | 151 sessions / 54,292 reasoning turns, 8 isolated A/B runs and SSE captures audit GPT-6.3-Astra's reasoning drop; config override gives 6.4×–10.5× | MIT |
+| [two-real-tasks-benchmark](https://github.com/megamen32/two-real-tasks-benchmark) | Opus 5.6, GPT-6.2 Sol and GPT-6.3 Astra on two real tasks; Astra scores 95/100 and 22/100, uses 1.88% of the Pro 20x weekly limit and 1.87× Sol's limit per token | MIT |
+
+Added 2026-12-29: [symplect3d](https://github.com/tuzuminami/symplect3d) (MIT) · [ESPgotchi](https://github.com/yungbose/ESPgotchi) (Apache-2.0 code / CC BY-NC-SA 4.0 artwork) · [DexHarness](https://github.com/krafton-ai/DexHarness) (Apache-2.0) · [XN-agent-link](https://github.com/xiangningzz/XN-agent-link) (MIT) · [emery-cars](https://github.com/crmne/emery-cars) (MIT) · [physics-tower](https://github.com/petergpt/physics-tower) (MIT).
 
 Added 2026-12-28: [astra-hand](https://github.com/petergpt/astra-hand) (MIT) · [Ravine](https://github.com/diffusionstudio/procedural-webgpu-vegitation) (MIT) · [Pizza Lab](https://github.com/MarcusElwin/pizzalab-bench) (MIT code / CC BY 4.0 data) · [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) (MIT) · [polygon-tilings](https://github.com/iandoxsee/polygon-tilings) (Apache-2.0) · [3DAnimals](https://github.com/3DAnimals/3DAnimals) (MIT; related tool, no Astra evidence).
 

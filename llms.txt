@@ -4,7 +4,7 @@
 > reusable briefs, toolchains and acceptance checks. Every entry carries a source link.
 > 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。许可证能确认时写明；自 2026-12-25 起的新增条目要求有明确开源许可，更早的 1–39 号条目保持原样。
 
-## 内容 · What is in here (76 entries in 7 groups: A–G; counts: 50 builds + 18 tools and infrastructure + 8 research and tests)
+## 内容 · What is in here (89 entries in 7 groups: A–G; counts: 60 builds + 20 tools and infrastructure + 9 research and tests)
 
 ### A. 评审台与小工具（模型顺手造出来的"判断器"）
 
@@ -13,6 +13,7 @@
 - 3. 配音工作台 — 先录人声，动画回头对齐 · 6.3
 - 27. Academic Figure Generator — 论文段落 → 可编辑示意图 · 6.3
 - 69. Orbit — 原生 iPhone/iPad 电脑遥控台：屏幕共享、SSH、SFTP、tmux 工作区、Tailscale 与 Watch 小组件；作者称 GPT-6.3 Astra 通宵做出（README 未点名），MIT · 6.3
+- 86. nearlyMac — 用 Rust 给 Windows 10/11 加 macOS 风格桌面：程序坞、访达、台前调度、菜单栏、内置应用、WinGet App Store 与 8 张 6K 壁纸；由 GPT-6.3 Astra 辅助开发，MIT · 6.3
 
 ### B. 浏览器游戏与 3D 场景
 
@@ -40,6 +41,13 @@
 - 71. Windbell Harbour（记忆星海 · 风铃港）— 玻璃球里的 Three.js 双语 3D 游戏：敲玻璃节奏（最多 8 下）会在回家时回放；公开提示词、制作手记与校验脚本，MIT · 6.3
 - 72. Theaters of 1942–1944 — 奥马哈/巴斯托涅/中途岛三场 90 秒程序化 3D 历史展：镜头轨、自由环视、单位卡、实时打击、Web Audio 与 Playwright 检查；README 未点名，归属见仓库描述与 PROMPTS.md，MIT · 6.3
 - 73. Blubber Blitz — 体脂率算攻击、对数体重算血量的 3D 生存小游戏；169 物种 fat-scaling 数据与逐轮试玩反馈驱动，MIT · 6.3
+- 79. Stillpoint — 可以停时间的英式海边小村：150 位居民各有记忆、野心、关系与经济，按 Q 停时继续走；作者 X 帖称用 Claude Fable 5.2 + GPT-6.3 Astra 做出（仓库未点名，分工未拆分），Apache-2.0 · 6.3
+- 80. Minamo House — 从平面图长出的日式住宅：Astra 6.3 在 Codex 先建并打磨，Opus 5.6 接力约 14 小时做细节；两版代码 + 23 条技法 detail sheet，MIT · 6.3
+- 81. Saint Vaire — 同一座哥特教堂由 Opus 5.6 与 Astra 6.3 各约 10 小时建一版；双单文件 Three.js（423 KB / 849 KB），无图片或 3D 模型，MIT · 6.3
+- 82. Yingxian · 1056 — 应县木塔纯代码重建：5.87M 三角面 Three.js 交互展陈（5 可见 + 4 暗层、54 种斗拱、1,257 构件、地震演示）与 73 秒 1080p Blender Cycles 影片；6 段 Astra CLI 会话，MIT · 6.3
+- 83. Varshavskaya — 三段共 77 秒手机视频重建的莫斯科雪院，浏览器 / 手机 / VR / CPU 可走；Astra 6.3 在 Codex 复建，附 AGENTS.md 复建流程，MIT · 6.3
+- 84. Sonexo — 开源 2D/3D 音乐地图：按速度、和弦、流派等可复现特征找相似歌曲；网页版 + iPhone/iPad 离线目录 + 四套 workshop；Codex GPT 6.3-Astra 协助开发，MIT · 6.3
+- 85. Pinewood 3D · Night Shift — 单文件离线 3D 电气培训模拟器：20 灯 / 4 充电器、3 个计分决策、Free lab；GPT-6.3 Astra 在 ChatGPT 做出，730 次日落日出切换自测，MIT · 6.3
 
 ### C. 音视频与多模态
 
@@ -53,6 +61,8 @@
 - 48. GOAT-BENCH — 盲测物理数据评史上最伟大运动员，再恢复真名测偏见（Astra 为主榜第 3、独立复核裁判；4 运动/40 传奇/22 模型）· 6.3
 - 52. First Breath — GPT-6.3 Astra 写的 66 秒纯代码影片（C++ Embree 光追渲染器 + 9 个 3D 世界卡点 1,584 帧；配乐/旁白/音效由 OpenAI Sound 生成）；代码 MIT / 影片 CC BY 4.0 · 6.3
 - 74. Moonbloom — 1000 万个彩色椭圆拟合出的 8K 壁纸与 CPU 离线渲染器；283 MiB 数值场景包 + 双精度验证；作者 X 帖称由 Astra 6.3 制作（README 未点名），MIT · 6.3
+- 87. The Living Shelters — 40 秒虚构野生动物纪录片：12 镜头 / 960 帧 / 111M token / 零视频生成；公开 prompt 模板、指南、Python 生成器与 12 个 Blender 场景（763 MB）；**仅生成器 MIT，场景 / 影片未标注许可** · 6.3
+- 88. Pure-Code Animation — 20.7 秒 / 497 帧动漫镜头纯代码 1:1 重制：Opus 5.6 GLSL（~34h）vs Astra 6.3 默认（41 分钟，C++20/Cairo）与持久模式（~23h，C++17）；零 AI 媒体与参考像素；MIT（仅代码）· 6.3
 
 ### D. 硬件与制造
 
@@ -85,6 +95,8 @@
 - 62. 3DAnimals — 相关工具 / 扩展参考：MagicPony + 3D-Fauna + Ponymation 统一代码库，单图动物网格重建与动作生成；**无 Astra 参与证据、不与 Astra 集成**，非 Astra 作品（MIT）· 6.3
 - 65. DexHarness — KRAFTON AI 灵巧操作 harness：harness learning 把 GPT-6.3 Astra 在 DexBench 从 44.7% 提到 76.3%，HandsOn 56.3% → 67.5%，真机 40% → 70%（Apache-2.0）· 6.3
 - 66. XN-agent-link — Codex（GPT-6.3 Astra）与 Antigravity（Gemini Neon）本机互派的零依赖 Skill：互相派活/只读审查/留言；工具而非 Astra 作品（MIT）· 6.3
+- 89. Guitar Pro MCP Tools — Guitar Pro 8 本机 MCP 服务器（32 工具：音频辅助扒谱、智能指法、多轨编辑、自动校验）；README 明写实现 / 测试 / 文档全部由 GPT-6.3 Astra 重写，MIT（补录）· 6.3
+- 90. codex-please-stop-overdefending — 通用 AGENTS.md（+ 可选 UI 规则）治 Codex / Astra 6.3 过度防御：73 个真实合并 PR、7 语言、333 次离线跑，生产新增行 -14.7%、全量测试 13→3、通过 186/219→191/219；工具而非 Astra 作品，MIT · 6.3
 
 ### G. 研究：把模型当被试
 
@@ -105,18 +117,19 @@
 
 
 
+- 91. Whiteboard AI Tutor — 可回放 AI 白板家教；6 模型 / 288 次运行 / 64 块盲评基准（$4.83），另附 8 题 GPT-6.3 Astra 试点（7/8 全过，2 个 Astra 会话盲评；小样本、含自评）；Astra 是被试与评审而非开发者，MIT（补录）· 6.3
 
 ## 文件 · Files
 
-- `README.md` — English main entry: one-line value, project index (76 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
-- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 76 条、最新收录、五条上手路径、简报模板）
+- `README.md` — English main entry: one-line value, project index (89 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
+- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 89 条、最新收录、五条上手路径、简报模板）
 - `README.en.md` — alias of README.md（旧英文链接，保留兼容）
 - `catalog/01-official.md` — 发布信息、能力边界、持续模式怎么开
-- `catalog/02-projects.md` — 全部分条目（76 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
+- `catalog/02-projects.md` — 全部分条目（89 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
 - `catalog/03-briefs.md` — 5 个简报模板（A–E）+ 通用三条
 - `catalog/04-toolchain.md` — 工具链与基建
 - `catalog/05-cost.md` — 套餐、社区实测成本账
-- `sources.md` — 每条来源（S1–S114），含未采用的同类索引与核实说明
+- `sources.md` — 每条来源（S1–S134），含未采用的同类索引与核实说明
 - `NOTIFY.md` — 已通知作者表
 - 脚本：`scripts/find-candidates.py`（每日/每周候选扫描）、`scripts/check-counts.py`（计数一致性，CI）、`scripts/check-links.sh`（失效链接扫描）、`scripts/check-links.sh` 的每周 CI 在 `.github/workflows/link-check.yml`
 

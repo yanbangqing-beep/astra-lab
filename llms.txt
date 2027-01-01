@@ -4,7 +4,7 @@
 > reusable briefs, toolchains and acceptance checks. Every entry carries a source link.
 > 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。许可证能确认时写明；自 2026-12-25 起的新增条目要求有明确开源许可，更早的 1–39 号条目保持原样。
 
-## 内容 · What is in here (89 entries in 7 groups: A–G; counts: 60 builds + 20 tools and infrastructure + 9 research and tests)
+## 内容 · What is in here (105 entries in 7 groups: A–G; counts: 65 builds + 22 tools and infrastructure + 18 research and tests)
 
 ### A. 评审台与小工具（模型顺手造出来的"判断器"）
 
@@ -14,6 +14,7 @@
 - 27. Academic Figure Generator — 论文段落 → 可编辑示意图 · 6.3
 - 69. Orbit — 原生 iPhone/iPad 电脑遥控台：屏幕共享、SSH、SFTP、tmux 工作区、Tailscale 与 Watch 小组件；作者称 GPT-6.3 Astra 通宵做出（README 未点名），MIT · 6.3
 - 86. nearlyMac — 用 Rust 给 Windows 10/11 加 macOS 风格桌面：程序坞、访达、台前调度、菜单栏、内置应用、WinGet App Store 与 8 张 6K 壁纸；由 GPT-6.3 Astra 辅助开发，MIT · 6.3
+- 92. MX-Motion — Windows 高刷屏指针与窗口拖动平滑工具（250–1000 Hz 插值、前后对比窗、无网络/遥测）；README 称全部原始代码由 Astra 6.3 写成，0BSD · 6.3
 
 ### B. 浏览器游戏与 3D 场景
 
@@ -48,6 +49,10 @@
 - 83. Varshavskaya — 三段共 77 秒手机视频重建的莫斯科雪院，浏览器 / 手机 / VR / CPU 可走；Astra 6.3 在 Codex 复建，附 AGENTS.md 复建流程，MIT · 6.3
 - 84. Sonexo — 开源 2D/3D 音乐地图：按速度、和弦、流派等可复现特征找相似歌曲；网页版 + iPhone/iPad 离线目录 + 四套 workshop；Codex GPT 6.3-Astra 协助开发，MIT · 6.3
 - 85. Pinewood 3D · Night Shift — 单文件离线 3D 电气培训模拟器：20 灯 / 4 充电器、3 个计分决策、Free lab；GPT-6.3 Astra 在 ChatGPT 做出，730 次日落日出切换自测，MIT · 6.3
+- 93. Bellweather: The Golden Trail — 8 章 + 尾声的 Three.js 港口故事书；原始小镇/猫/引擎由 GitHub Copilot + GPT-6.3 Astra 搭建、猫设计由 GPT-6.3 生成，故事版由 Claude Code/Opus 5.6 完成，MIT（补录）· 6.3
+- 94. Neuchâtel 3D — 瑞士测量数据重建的浏览器 3D 城市：3,863 建筑、6 地点、1776–Today 历史、四语、动态光线天气；GPT Astra 6.3 与 Claude 共同写代码（分工未拆），代码 MIT / 数据另计（补录）· 6.3
+- 95. Agentic Character Modeling — Astra 6.3 做出的六个带骨骼 3D 头像 + WebGL 2 查看器、9 表情 Face Spring、41 束头发运动、分层 GLB 导出；代码 MIT-0 / 模型 CC0 · 6.3
+- 96. Montréal Vice — 1:1 蒙特利尔浏览器游戏：24 区、约 17.9 万建筑、27.3 万树、68 地铁站；GPT-6.3 Astra 与 Opus 5.6 在人工引导下贡献，pack.json 按模型署名（截至 1-1：1 Astra / 25 Opus），MIT-0 代码 · 6.3
 
 ### C. 音视频与多模态
 
@@ -97,6 +102,8 @@
 - 66. XN-agent-link — Codex（GPT-6.3 Astra）与 Antigravity（Gemini Neon）本机互派的零依赖 Skill：互相派活/只读审查/留言；工具而非 Astra 作品（MIT）· 6.3
 - 89. Guitar Pro MCP Tools — Guitar Pro 8 本机 MCP 服务器（32 工具：音频辅助扒谱、智能指法、多轨编辑、自动校验）；README 明写实现 / 测试 / 文档全部由 GPT-6.3 Astra 重写，MIT（补录）· 6.3
 - 90. codex-please-stop-overdefending — 通用 AGENTS.md（+ 可选 UI 规则）治 Codex / Astra 6.3 过度防御：73 个真实合并 PR、7 语言、333 次离线跑，生产新增行 -14.7%、全量测试 13→3、通过 186/219→191/219；工具而非 Astra 作品，MIT · 6.3
+- 97. hournull — 给 AI agent 的只读安全日志 MCP + 30 题 × 4 条件注入基准；README 称大多数代码由 GPT-6.3 Astra builder agent 写、Claude 拆活/测试/审阅，Apache-2.0 · 6.3
+- 98. Codex Fingerprint Guard — Codex 插件：每轮发消息前做模型指纹检测，`gpt-6.3-astra` 高置信更像别的模型就暂停本轮；给 Astra 用的验真工具而非 Astra 作品，MIT · 6.3
 
 ### G. 研究：把模型当被试
 
@@ -118,18 +125,27 @@
 
 
 - 91. Whiteboard AI Tutor — 可回放 AI 白板家教；6 模型 / 288 次运行 / 64 块盲评基准（$4.83），另附 8 题 GPT-6.3 Astra 试点（7/8 全过，2 个 Astra 会话盲评；小样本、含自评）；Astra 是被试与评审而非开发者，MIT（补录）· 6.3
+- 99. Serving round-once INT8 models with FP4 tensor cores — 把冻结的一次性舍入 INT8 模型精确仿真到 B300 FP4 张量核心：三组 batch-8 负载比 native INT8 快 3.18–4.15×、逐位一致，仍慢于调优 FP8 vLLM 1.42–2.14×；GPT-6 含 Astra 6.3/Sol 开发并写报告（未拆分），MIT · 6.3
+- 100. Normality of the isospectral commuting variety — 16 页代数几何预印本，唯一署名作者为 GPT Astra 6.3：等谱对易簇正规性分类及与抛物不变量/仿射 Springer 纤维的联系；证明待独立审阅，CC0-1.0（补录）· 6.3
+- 101. Testing LLMs for Physical AI — Webots 同房间两只机器狗由 GPT-6.3 Astra 与 Opus 5.6 控制：找红球 58 vs 33 次决策、$0.61 vs $0.18；空闲时 Astra 原地不动、Opus 探索 8.5 m；单次运行，附日志与回放，MIT · 6.3
+- 102. Opus 5.6 vs Astra 6.3: five browser games — 同提示同时长的五款浏览器游戏对照（两场 8h、两场 4h + 赛后 4h Dem），附全部提示词/源码/离线可玩文件；Astra 做蓝/黄两款与 Dem，MIT 代码 / 地图 ODbL（补录）· 6.3
+- 103. Complex geometry in Lean — Lean 4/Mathlib 形式化 Enriques–Kodaira、Kodaira 纤维、任意维 HRR、Dolbeault/de Rham、Serre 对偶等；GPT-6.3 Astra 为初始 Lean 实现的主要 AI 助手（另有 Opus/Fable 协助），Apache-2.0 · 6.3
+- 104. Boundary limits and weighted rigidity for rank-one Hecke characters — 36 模块 / 529 声明（414 定理引理）的 Lean 4 数论研究；GPT-6.3 Astra in Codex 主导调查/形式化/检查/报告，另有 Astra 审查与 Opus/Gemini 参与；不主张证明 H2 或 GRH，Apache-2.0 · 6.3
+- 105. Symmetric pentagons and induced cycles in rational three-space — Lean 4 证明每个正奇数 m 在 Q³ 有边长为 √(2m) 的对称五点圈，解决 Brouwer–Joe–Noble Conjecture 2；GPT-6.3 Astra 主导证明/形式化，Opus 5.6 有实质贡献；外部收据 ACCEPTED，Apache-2.0 · 6.3
+- 106. Odd coplanar vector cycles in three dimensions — 共面奇向量圈最小值研究（Z³/Q³ 判据、预设最小值、t=2p 素数公式、合数反例附录）；README 第 10 节把证明/手稿/示例/Lean 补充归功于 GPT-6.3 Astra in Codex，另有 Gemini 4 Neon 检查，Apache-2.0 · 6.3
+- 107. FinCompliance-Bench — 香港跨境金融合规红队基准（Harbor 1.4 离线 v1.3）：7 个模型里 GPT-6.3 Astra 是唯一过任何硬门者（Gated 55 / Raw 91；n=1、单专家非盲评、系统=模型+harness）；Astra 是被试非作者，MIT（补录）· 6.3
 
 ## 文件 · Files
 
-- `README.md` — English main entry: one-line value, project index (89 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
-- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 89 条、最新收录、五条上手路径、简报模板）
+- `README.md` — English main entry: one-line value, project index (105 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
+- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 105 条、最新收录、五条上手路径、简报模板）
 - `README.en.md` — alias of README.md（旧英文链接，保留兼容）
 - `catalog/01-official.md` — 发布信息、能力边界、持续模式怎么开
-- `catalog/02-projects.md` — 全部分条目（89 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
+- `catalog/02-projects.md` — 全部分条目（105 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
 - `catalog/03-briefs.md` — 5 个简报模板（A–E）+ 通用三条
 - `catalog/04-toolchain.md` — 工具链与基建
 - `catalog/05-cost.md` — 套餐、社区实测成本账
-- `sources.md` — 每条来源（S1–S134），含未采用的同类索引与核实说明
+- `sources.md` — 每条来源（S1–S150），含未采用的同类索引与核实说明
 - `NOTIFY.md` — 已通知作者表
 - 脚本：`scripts/find-candidates.py`（每日/每周候选扫描）、`scripts/check-counts.py`（计数一致性，CI）、`scripts/check-links.sh`（失效链接扫描）、`scripts/check-links.sh` 的每周 CI 在 `.github/workflows/link-check.yml`
 

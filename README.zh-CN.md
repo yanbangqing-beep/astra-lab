@@ -2,11 +2,11 @@
 
 **把别人用 GPT-6.3 Astra 做成的开源项目、工具和派单写法，收成一份能直接复用的索引。** 每条都带来源；能确认许可证的写明，许可不明如实标注「未标注」；2026-12-25 起新增条目必须有明确开源许可。中文版在这里，英文主入口是 [README.md](README.md)。
 
-> 更新：2027-01-01 · 105 条（65 个案例 + 22 个工具与基建 + 18 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 16 条（92–96 案例 / 97–98 工具 / 99–107 研究）
+> 更新：2027-01-02 · 120 条（74 个案例 + 22 个工具与基建 + 24 条研究与测试）· 5 个简报模板 · 每条都带来源 · 最新 15 条（108–116 案例 / 117–122 研究）
 
 模型于 **2026-12-11** 发布，在 ChatGPT、Codex 和 API 上线（模型名 `gpt-6.3-astra`）。这个仓库不追新闻，只收集**能被再次派活的样本**：别人做成了什么、用了什么栈、简报怎么写的、怎么判断做完了。数字默认是作者自报、我们未复现；核过的会写明。
 
-给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 105 条压成一页，含分组、文件说明与引用规则。
+给 agent 读的版本：[`llms.txt`](llms.txt) — 全部 120 条压成一页，含分组、文件说明与引用规则。
 
 **本页导航**：[项目索引](#项目索引) · [最新收录](#最新收录) · [五条上手路径](#五条上手路径) · [简报模板 A–E](#简报模板-ae) · [一个例子](#一个例子从我想做到派单) · [收录标准](#收录标准) · [更新节奏](#更新节奏) · [许可](#许可)
 
@@ -27,6 +27,10 @@
 | [Orbit](https://github.com/ashhart/Orbit) | 原生 iPhone/iPad 电脑遥控台：屏幕共享、SSH、SFTP、tmux 工作区、Tailscale 与 Watch 小组件；作者称 GPT-6.3 Astra 通宵做出（README 未点名模型） | MIT |
 | [nearlyMac](https://github.com/laqfromchina-maker/nearlyMac) | 用 Rust 给 Windows 10/11 加 macOS 风格桌面层：程序坞、访达、台前调度、菜单栏、内置应用与 WinGet App Store；由 GPT-6.3 Astra 辅助开发 | MIT |
 | [MX-Motion](https://github.com/DillaJS/MX-Motion) | Windows 高刷屏上的指针与窗口拖动平滑：把低回报率鼠标插值到最高 1,000 Hz，内置前后对比测量；README 称原始代码全部由 GPT-6.3 Astra 写成 | 0BSD |
+| [Opensky](https://github.com/saadkamal/opensky) | 开源桌面语音/文字 AI 代理（macOS / Windows / Linux）；README 称 GPT-6.3 Astra 在 Codex 中写应用与测试、降语音延迟并打包三平台构建 | MIT |
+| [Ringstrain](https://github.com/MeowCata/ring-strain-calc) | SMILES 环张力能计算器：查表 + AIMNet2 开环计算 + CSV/HTML 报告；仓库描述称完全由 GPT-6.3 Astra Persistent 1h20m 完成（README 未点名） | MIT |
+| [Home Loom](https://github.com/jessica-taylor/home-loom) | River 1 Base 浏览器分支续写工作台；作者 X 帖称让 Astra 6.3 做的，README 未点名模型 | MIT |
+| [AI Home](https://github.com/Xxxd233/AI-Home) | 多居民 AI 陪伴小屋后端：可修订记忆、全屋预算预留、串门许可与回家近况；作者称代码由 GPT-6.3 Astra 协助完成 | Apache-2.0 |
 
 ### B · 浏览器游戏与 3D 场景
 
@@ -67,6 +71,11 @@
 | [Neuchâtel 3D](https://github.com/jean-bovet/neuchatel-3d) | 用瑞士测量数据重建的浏览器 3D 纳沙泰尔：3,863 栋建筑、6 个地点、1776–Today 历史、四语、动态光线天气；代码由 GPT Astra 6.3 与 Claude 共同编写（分工未拆） | MIT（代码/文档）/ 数据另计 |
 | [Agentic Character Modeling](https://github.com/akeit0/agentic-character-modeling) | 由 Astra 6.3 做出的六个带骨骼 3D 角色头像 + WebGL 2 查看器、9 表情 Face Spring、41 束头发运动、分层 GLB 导出 | 代码 MIT-0 / 模型 CC0 |
 | [Montréal Vice](https://github.com/fbellame/montreal-vice) | 1:1 蒙特利尔浏览器游戏：24 区、约 17.9 万建筑、27.3 万树、68 个地铁站；GPT-6.3 Astra 与 Opus 5.6 在人工引导下贡献，pack 元数据按模型署名（截至 1-1：1 个 Astra / 25 个 Opus） | MIT-0（代码）/ 数据另计 |
+| [Astra Games](https://github.com/niukewyw/astra-games) | GPT-6.3 Astra 全程自主做四款可玩游戏：Unity 6 射击、UE 5.9 机甲、两款离线 Three.js；公开源码/试玩包/测试数与限制 | MIT（代码）/ CC BY 4.0（素材） |
+| [My Advisor Uses AI](https://github.com/niukewyw/my-advisor-uses-ai) | GPT-6.3 Astra 全程自主做 14 天读研喜剧互动漫画：24 事件、72 回复、9 结局、论文生成器 | MIT（代码）/ CC BY 4.0（素材） |
+| [Candy Apple Gravity](https://github.com/dotty-little-studio/candy-apple-gravity) | 敲碎苹果糖壳让碎片绕果成环的 Three.js + Rapier 互动；作者 X 帖提到 GPT-6.3 Astra，仓库 Credits 写 OpenAI Codex | MIT |
+| [Nvidium + shaders](https://github.com/defaultunknown/nvidium-shaders) | 用 GPT-6.3 Astra high 让 Nvidium 与 Iris 光影兼容的 Minecraft 26.4.1 实验 Fabric 构建；含 192→512 格阴影与 RTX 5080 点测帧数 | LGPL-3.0 / GPL-3.0 |
+| [Box KO Lab](https://github.com/kamilolczykcom/boxkolab) | 48 小时做 50 个可玩 3D 浏览器 Demo；本地模型选主题，Opus 5.6 与 Astra 6.3 协助（分工未拆） | CC BY-SA 4.0 |
 
 ### C · 音视频与多模态
 
@@ -155,31 +164,38 @@
 | [Symmetric pentagons in Q³](https://github.com/JonRad2001/rational-pentagons) | Lean 4 证明：每个正奇数 m 都能在 Q³ 取对称五点圈且五边均 √(2m)，解决 Brouwer–Joe–Noble Conjecture 2；GPT-6.3 Astra 主导证明与形式化、Opus 5.6 有实质贡献 | Apache-2.0 |
 | [Odd coplanar vector cycles](https://github.com/JonRad2001/coplanar-odd-cycles) | 共面奇向量圈最小值研究：Z³/Q³ 判据、预设最小值、t=2p 素数公式，以及合数反例附录；README 第 10 节把证明、手稿、示例与 Lean 补充归功于 GPT-6.3 Astra in Codex | Apache-2.0 |
 | [FinCompliance-Bench](https://github.com/rigzin13199/FinCompliance-Bench) | 香港跨境金融合规红队基准（Harbor 1.4 离线 v1.3）：7 个模型里 GPT-6.3 Astra 是唯一过任何硬门的模型（Gated 55 / Raw 91；n=1、非盲评）；Astra 是被试非作者 | MIT |
+| [Leaves and Symplectic Singularities](https://github.com/tritonereid/leaves-and-symplectic-singularities) | 署名 Astra 6.3 的 66 页表示论研究草稿（10 定理、Type A counts 脚本，证明待独立审阅） | CC0-1.0 |
+| [Steady square-free words from lists of size 5](https://github.com/RoaminS/steady-words-list5-lean4) | Lean 4 形式化（46 模块、4,744 行）把 arXiv:2209.08507 定理 6 的列表大小从 7 降到 5；GPT-6.3 Astra high 发现自动机与证明并写 44 模块 | Apache-2.0 |
+| [Domination game half-disproof](https://github.com/RoaminS/domination-game-half-disproof-lean4) | Lean 4 反证 arXiv:2010.14273 Conjecture 1.2（26 点不连通反例）；GPT-6.3 Astra high 发现 13 点分量与 512 节点证书，Gemini 4 Neon 独立审计 | Apache-2.0 |
+| [You are the boss: three games made by AI in 30 minutes](https://github.com/Imaginative-Prompting/you-are-the-boss) | 同一题、每模型 100 agent × 30 分钟：Opus 5.6 / GPT-6.3 Astra / Gemini 4 Neon 各出一款 Boss 战网页游戏，含原始与清理版 | MIT |
+| [Realistic 3D Benchmark](https://github.com/HMGeek/realistic-3d-benchmark) | 8 套社区提示词/3D 技能在 M1 8GB 上用 GPT-6.3 Astra high 生成同一雨巷：评分、FPS、内存、token 与原始 HTML | MIT |
+| [Windows AI Command Reliability Lab](https://github.com/xugo42/windows-ai-command-lab) | Windows 执行可靠性研究：10,135 条 GPT-6.3 Astra 历史命令、16 次配对运行与 DeepSeek Flash 对照组，附复现数据与脚本 | MIT |
 
 ---
 
 ## 最新收录
 
-2027-01-01 最新收录的 16 条（详见 [项目库](catalog/02-projects.md)）：
+2027-01-02 最新收录的 15 条（详见 [项目库](catalog/02-projects.md)）：
 
 | Project | Description | License |
 | --- | --- | --- |
-| [MX-Motion](https://github.com/DillaJS/MX-Motion) | Windows 高刷屏上的指针与窗口拖动平滑：把低回报率鼠标插值到最高 1,000 Hz，内置前后对比测量、滚动暂停、无网络遥测；README 称原始代码全部由 GPT-6.3 Astra 写成 | 0BSD |
-| [Bellweather: The Golden Trail](https://github.com/RyanBowie/bellweather) | 8 章 + 尾声的 Three.js 可玩港口故事书：原始小镇/猫/引擎由 GitHub Copilot + GPT-6.3 Astra 搭建，猫设计由 GPT-6.3 生成，故事版由 Claude Code/Opus 5.6 完成 | MIT |
-| [Neuchâtel 3D](https://github.com/jean-bovet/neuchatel-3d) | 用瑞士测量数据重建的浏览器 3D 纳沙泰尔：3,863 栋建筑、6 个地点、1776–Today 历史、四语、动态光线天气；代码由 GPT Astra 6.3 与 Claude 共同编写（分工未拆） | MIT（代码/文档）/ 数据另计 |
-| [Agentic Character Modeling](https://github.com/akeit0/agentic-character-modeling) | 由 Astra 6.3 做出的六个带骨骼 3D 角色头像 + WebGL 2 查看器、9 表情 Face Spring、41 束头发运动、分层 GLB 导出；代码 MIT-0 / 模型 CC0 | MIT-0 / CC0 |
-| [Montréal Vice](https://github.com/fbellame/montreal-vice) | 1:1 蒙特利尔浏览器游戏：24 区、约 17.9 万建筑、27.3 万树、68 个地铁站；GPT-6.3 Astra 与 Opus 5.6 在人工引导下贡献，pack 元数据按模型署名（截至 1-1：1 个 Astra / 25 个 Opus） | MIT-0（代码） |
-| [hournull](https://github.com/davidkny22/hournull) | 给 AI agent 的只读安全日志 MCP + 30 题 × 4 条件注入基准；README 称大多数代码由 GPT-6.3 Astra builder agent 写、Claude 拆活/测试/审阅 | Apache-2.0 |
-| [Codex Fingerprint Guard](https://github.com/Deztal-Lite/codex-fingerprint-guard) | Codex 插件：每轮发消息前做模型指纹检测，`gpt-6.3-astra` 高置信「更像别的模型」就暂停本轮；是给 Astra 用的验真工具，非 Astra 作品 | MIT |
-| [Serving round-once INT8 models with FP4 tensor cores](https://github.com/PierreGodfard/int8_in_fp4) | 把冻结的一次性舍入 INT8 模型精确仿真到 B300 的 FP4 张量核心：三组 batch-8 负载比 native INT8 快 3.18–4.15×、逐位一致，但仍慢于调优 FP8 vLLM；GPT-6 含 Astra 6.3/Sol 开发并写报告 | MIT |
-| [Normality of the isospectral commuting variety](https://github.com/tritonereid/type-a-isospectral-commuting-variety) | 16 页代数几何预印本，唯一署名作者为 GPT Astra 6.3：给出等谱对易簇正规性的分类与抛物不变量/仿射 Springer 纤维联系；证明待独立审阅 | CC0-1.0 |
-| [Testing LLMs for Physical AI](https://github.com/StephenStephen-O/testing-llms-for-physical-ai) | 同一 Webots 房间里 GPT-6.3 Astra 与 Opus 5.6 各控一只机器狗：找红球 58 vs 33 次决策、$0.61 vs $0.18；空闲时 Astra 原地不动、Opus 探索 8.5 m；单次运行，附日志与回放 | MIT |
-| [Opus 5.6 vs Astra 6.3: five browser games](https://github.com/avenoxai/opus-astra-oyunlar) | 同提示、同时长的五款浏览器游戏对照（两场 8h、两场 4h + 赛后 4h Dem），附全部提示词、源码与离线可玩文件；Astra 做蓝/黄两款与 Dem | MIT（代码）/ 地图 ODbL |
-| [Complex geometry in Lean](https://github.com/callitanything/lean-complex-geometry) | Lean 4/Mathlib 形式化 Enriques–Kodaira、Kodaira 椭圆纤维、任意维 HRR、Dolbeault/de Rham、Serre 对偶等；README 称 GPT-6.3 Astra 是初始 Lean 实现的主要 AI 助手 | Apache-2.0 |
-| [Rank-one Hecke characters](https://github.com/JonRad2001/hecke-rank-one) | 秩一 Hecke 特征的边界极限与加权刚性（36 模块 / 529 声明，含 414 定理引理）；GPT-6.3 Astra 在 Codex 主导调查/形式化/检查/报告；不主张证明 H2 或 GRH | Apache-2.0 |
-| [Symmetric pentagons in Q³](https://github.com/JonRad2001/rational-pentagons) | Lean 4 证明：每个正奇数 m 都能在 Q³ 取对称五点圈且五边均 √(2m)，解决 Brouwer–Joe–Noble Conjecture 2；GPT-6.3 Astra 主导证明与形式化、Opus 5.6 有实质贡献 | Apache-2.0 |
-| [Odd coplanar vector cycles](https://github.com/JonRad2001/coplanar-odd-cycles) | 共面奇向量圈最小值研究：Z³/Q³ 判据、预设最小值、t=2p 素数公式，以及合数反例附录；README 第 10 节把证明、手稿、示例与 Lean 补充归功于 GPT-6.3 Astra in Codex | Apache-2.0 |
-| [FinCompliance-Bench](https://github.com/rigzin13199/FinCompliance-Bench) | 香港跨境金融合规红队基准（Harbor 1.4 离线 v1.3）：7 个模型里 GPT-6.3 Astra 是唯一过任何硬门的模型（Gated 55 / Raw 91；n=1、非盲评）；Astra 是被试非作者 | MIT |
+| [Opensky](https://github.com/saadkamal/opensky) | 开源桌面语音/文字 AI 代理（macOS / Windows / Linux）；README 称 GPT-6.3 Astra 在 Codex 中写应用与测试、降延迟并打包三平台构建；10,318★（补录） | MIT |
+| [Astra Games](https://github.com/niukewyw/astra-games) | GPT-6.3 Astra 全程自主做四款可玩游戏：Unity 6 射击、UE 5.9 机甲、两款离线 Three.js；含源码、试玩包、1,222+1,145 项检查与限制 | MIT（代码）/ CC BY 4.0（素材） |
+| [My Advisor Uses AI](https://github.com/niukewyw/my-advisor-uses-ai) | GPT-6.3 Astra 全程自主做 14 天读研喜剧互动漫画：24 事件/72 回复/9 结局，单 HTML 8.1 MiB 离线可玩，25,000 次种子规则模拟 | MIT（代码）/ CC BY 4.0（素材） |
+| [Ringstrain](https://github.com/MeowCata/ring-strain-calc) | SMILES 环张力能计算器：查表 + AIMNet2 开环计算 + CSV/HTML 报告；仓库描述称完全由 GPT-6.3 Astra Persistent 1h20m 完成（README 未提） | MIT |
+| [Home Loom](https://github.com/jessica-taylor/home-loom) | River 1 Base 浏览器分支续写工作台：1–8 分支、树状浏览、导入导出与离线示例；作者 X 帖称让 Astra 6.3 做的，README 未点名 | MIT |
+| [Candy Apple Gravity](https://github.com/dotty-little-studio/candy-apple-gravity) | 敲碎苹果糖壳让碎片绕果成环的 Three.js + Rapier 互动（24 秒片）；作者 X 帖提到 GPT-6.3 Astra，仓库 Credits 写 OpenAI Codex | MIT |
+| [AI Home](https://github.com/Xxxd233/AI-Home) | 多居民 AI 陪伴小屋后端 v0.6.8：可修订记忆、全屋预算预留、串门许可与回家近况；README 称代码由 GPT-6.3 Astra 协助完成（补录） | Apache-2.0 |
+| [Nvidium + shaders](https://github.com/defaultunknown/nvidium-shaders) | 用 GPT-6.3 Astra high 让 Nvidium 与 Iris 光影兼容的 Minecraft 26.4.1 实验 Fabric 构建；阴影 192→512 格，RTX 5080 点测帧数与限制 | LGPL-3.0 / GPL-3.0 |
+| [Box KO Lab](https://github.com/kamilolczykcom/boxkolab) | 48 小时做 50 个可玩 3D 浏览器 Demo：本地模型选主题，Opus 5.6 与 Astra 6.3 协助（分工未拆） | CC BY-SA 4.0 |
+| [Leaves and Symplectic Singularities](https://github.com/tritonereid/leaves-and-symplectic-singularities) | 署名 Astra 6.3 的 66 页表示论研究草稿（v10，10 定理，附 Type A counts 脚本，证明待独立审阅，补录） | CC0-1.0 |
+| [Steady square-free words from lists of size 5](https://github.com/RoaminS/steady-words-list5-lean4) | Lean 4.36 形式化（46 P1 模块/4,744 行）把 arXiv:2209.08507 定理 6 的列表大小从 7 降到 5；GPT-6.3 Astra high 写 44 模块与证明策略 | Apache-2.0 |
+| [Domination game half-disproof](https://github.com/RoaminS/domination-game-half-disproof-lean4) | Lean 4 反证 arXiv:2010.14273 Conjecture 1.2：26 点不连通反例；GPT-6.3 Astra high 发现 13 点分量与 512 节点证书，Gemini 4 Neon 审计 | Apache-2.0 |
+| [You are the boss: three games made by AI in 30 minutes](https://github.com/Imaginative-Prompting/you-are-the-boss) | 同一题、每模型 100 agent、30 分钟：Opus 5.6 / GPT-6.3 Astra / Gemini 4 Neon 各出一款网页 Boss 战游戏；含原始与清理版 | MIT |
+| [Realistic 3D Benchmark](https://github.com/HMGeek/realistic-3d-benchmark) | 8 套社区提示词/3D 技能在 MacBook Air M1 8GB 上用 GPT-6.3 Astra high 生成同一雨巷：评分、FPS、内存、token 与原始 HTML | MIT |
+| [Windows AI Command Reliability Lab](https://github.com/xugo42/windows-ai-command-lab) | Windows 执行可靠性研究：10,135 条 GPT-6.3 Astra 历史命令、16 次配对运行、45 份 DeepSeek Flash 项目副本，附复现数据与脚本 | MIT |
+
+2027-01-01 已收录：[MX-Motion](https://github.com/DillaJS/MX-Motion)（0BSD） · [Bellweather](https://github.com/RyanBowie/bellweather)（MIT） · [Neuchâtel 3D](https://github.com/jean-bovet/neuchatel-3d)（MIT 代码/文档） · [Agentic Character Modeling](https://github.com/akeit0/agentic-character-modeling)（MIT-0 / CC0） · [Montréal Vice](https://github.com/fbellame/montreal-vice)（MIT-0 代码） · [hournull](https://github.com/davidkny22/hournull)（Apache-2.0） · [Codex Fingerprint Guard](https://github.com/Deztal-Lite/codex-fingerprint-guard)（MIT） · [Serving round-once INT8 models with FP4 tensor cores](https://github.com/PierreGodfard/int8_in_fp4)（MIT） · [Normality of the isospectral commuting variety](https://github.com/tritonereid/type-a-isospectral-commuting-variety)（CC0-1.0） · [Testing LLMs for Physical AI](https://github.com/StephenStephen-O/testing-llms-for-physical-ai)（MIT） · [Opus 5.6 vs Astra 6.3: five browser games](https://github.com/avenoxai/opus-astra-oyunlar)（MIT 代码 / 地图 ODbL） · [Complex geometry in Lean](https://github.com/callitanything/lean-complex-geometry)（Apache-2.0） · [Rank-one Hecke characters](https://github.com/JonRad2001/hecke-rank-one)（Apache-2.0） · [Symmetric pentagons in Q³](https://github.com/JonRad2001/rational-pentagons)（Apache-2.0） · [Odd coplanar vector cycles](https://github.com/JonRad2001/coplanar-odd-cycles)（Apache-2.0） · [FinCompliance-Bench](https://github.com/rigzin13199/FinCompliance-Bench)（MIT）。
 
 2026-12-31 已收录：[Stillpoint](https://github.com/Scott112358/Stillpoint)（Apache-2.0）· [Minamo House](https://github.com/Sam1983Aing/minamo-house)（MIT）· [Saint Vaire](https://github.com/Sam1983Aing/saint-vaire)（MIT）· [Yingxian · 1056](https://github.com/lida408/yingxian-1056)（MIT）· [Varshavskaya](https://github.com/Rai220/varshavskaya)（MIT）· [Sonexo](https://github.com/sr3m/sonexo)（MIT）· [Pinewood 3D · Night Shift](https://github.com/Evgeny2008/Pinewood-3D-Night-Shift)（MIT）· [nearlyMac](https://github.com/laqfromchina-maker/nearlyMac)（MIT）· [The Living Shelters](https://github.com/pradeepxkapoor/the-living-shelters)（生成器 MIT / 场景与影片未标注）· [Pure-Code Animation](https://github.com/vastxie/pure-code-animation)（MIT）· [Guitar Pro MCP Tools](https://github.com/LlmaS7/guitarpro-mcp-tools)（MIT）· [codex-please-stop-overdefending](https://github.com/kiteretsu903/codex-please-stop-overdefending)（MIT）· [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)（MIT）。
 

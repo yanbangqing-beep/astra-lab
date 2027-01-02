@@ -4,7 +4,7 @@
 > reusable briefs, toolchains and acceptance checks. Every entry carries a source link.
 > 数字默认是作者自报、我们未复现；条目标了 `来源`（source）指向原始帖子或仓库。许可证能确认时写明；自 2026-12-25 起的新增条目要求有明确开源许可，更早的 1–39 号条目保持原样。
 
-## 内容 · What is in here (105 entries in 7 groups: A–G; counts: 65 builds + 22 tools and infrastructure + 18 research and tests)
+## 内容 · What is in here (120 entries in 7 groups: A–G; counts: 74 builds + 22 tools and infrastructure + 24 research and tests)
 
 ### A. 评审台与小工具（模型顺手造出来的"判断器"）
 
@@ -15,6 +15,10 @@
 - 69. Orbit — 原生 iPhone/iPad 电脑遥控台：屏幕共享、SSH、SFTP、tmux 工作区、Tailscale 与 Watch 小组件；作者称 GPT-6.3 Astra 通宵做出（README 未点名），MIT · 6.3
 - 86. nearlyMac — 用 Rust 给 Windows 10/11 加 macOS 风格桌面：程序坞、访达、台前调度、菜单栏、内置应用、WinGet App Store 与 8 张 6K 壁纸；由 GPT-6.3 Astra 辅助开发，MIT · 6.3
 - 92. MX-Motion — Windows 高刷屏指针与窗口拖动平滑工具（250–1000 Hz 插值、前后对比窗、无网络/遥测）；README 称全部原始代码由 Astra 6.3 写成，0BSD · 6.3
+- 108. Opensky — 用 GPT-6.3 Astra 在 Codex 中写成的开源桌面语音/文字代理（macOS / Windows / Linux）：操作应用、点击、滚动、输入，支持 ChatGPT / API key / 本地 Qwen3-VL + Whisper；README 称 Astra 写应用与测试、降延迟并打包三平台，10,318★，MIT（补录）· 6.3
+- 111. Ringstrain — SMILES 环张力能计算器（Python/CLI/CSV/HTML）：教材/G4/RC4/RSE Atlas 查表与 AIMNet2 开环计算；仓库描述称完全由 GPT-6.3 Astra Persistent 1h20m 完成（README 未提），MIT · 6.3
+- 112. Home Loom — River 1 Base 浏览器分支续写工作台（Node 本地服务、树状分支、导入导出、离线示例）；作者 X 帖称让 Astra 6.3 做的，README 未点名，MIT · 6.3
+- 114. AI Home — 多居民 AI 陪伴小屋后端：可修订记忆、全屋预算预留、串门许可与回家近况；作者称代码由 GPT-6.3 Astra 协助完成，Apache-2.0（补录）· 6.3
 
 ### B. 浏览器游戏与 3D 场景
 
@@ -53,6 +57,11 @@
 - 94. Neuchâtel 3D — 瑞士测量数据重建的浏览器 3D 城市：3,863 建筑、6 地点、1776–Today 历史、四语、动态光线天气；GPT Astra 6.3 与 Claude 共同写代码（分工未拆），代码 MIT / 数据另计（补录）· 6.3
 - 95. Agentic Character Modeling — Astra 6.3 做出的六个带骨骼 3D 头像 + WebGL 2 查看器、9 表情 Face Spring、41 束头发运动、分层 GLB 导出；代码 MIT-0 / 模型 CC0 · 6.3
 - 96. Montréal Vice — 1:1 蒙特利尔浏览器游戏：24 区、约 17.9 万建筑、27.3 万树、68 地铁站；GPT-6.3 Astra 与 Opus 5.6 在人工引导下贡献，pack.json 按模型署名（截至 1-1：1 Astra / 25 Opus），MIT-0 代码 · 6.3
+- 109. Astra Games — GPT-6.3 Astra 全程自主做四款可玩游戏：Unity 6 射击、UE 5.9 机甲、两款离线 Three.js；公开源码/试玩包/1,222+1,145 项检查/已知限制，MIT 代码 + CC BY 4.0 素材 · 6.3
+- 110. My Advisor Uses AI — GPT-6.3 Astra 全程自主做 14 天读研喜剧互动漫画：24 事件/72 回复/9 结局，单 HTML 8.1 MiB 离线玩；25,000 种子跑规则模拟，MIT 代码 + CC BY 4.0 素材 · 6.3
+- 113. Candy Apple Gravity — 敲碎苹果糖壳让碎片绕果成环的 Three.js + Rapier 互动：118 块碎片、晨昏切换、10 语言；作者 X 帖提到 GPT-6.3 Astra（仓库 Credits 写 OpenAI Codex），MIT · 6.3
+- 115. Nvidium + shaders — 用 GPT-6.3 Astra high 让 Nvidium 与 Iris 光影兼容的 Minecraft 26.4.1 实验 Fabric 构建；阴影 192→512 格、RTX 5080 点测帧数与限制，LGPL-3.0/GPL-3.0 · 6.3
+- 116. Box KO Lab — 48 小时做 50 个可玩 3D 浏览器 Demo：本地模型选主题，Opus 5.6 与 Astra 6.3 协助（分工未拆），CC BY-SA 4.0 · 6.3
 
 ### C. 音视频与多模态
 
@@ -134,18 +143,24 @@
 - 105. Symmetric pentagons and induced cycles in rational three-space — Lean 4 证明每个正奇数 m 在 Q³ 有边长为 √(2m) 的对称五点圈，解决 Brouwer–Joe–Noble Conjecture 2；GPT-6.3 Astra 主导证明/形式化，Opus 5.6 有实质贡献；外部收据 ACCEPTED，Apache-2.0 · 6.3
 - 106. Odd coplanar vector cycles in three dimensions — 共面奇向量圈最小值研究（Z³/Q³ 判据、预设最小值、t=2p 素数公式、合数反例附录）；README 第 10 节把证明/手稿/示例/Lean 补充归功于 GPT-6.3 Astra in Codex，另有 Gemini 4 Neon 检查，Apache-2.0 · 6.3
 - 107. FinCompliance-Bench — 香港跨境金融合规红队基准（Harbor 1.4 离线 v1.3）：7 个模型里 GPT-6.3 Astra 是唯一过任何硬门者（Gated 55 / Raw 91；n=1、单专家非盲评、系统=模型+harness）；Astra 是被试非作者，MIT（补录）· 6.3
+- 117. Leaves and Symplectic Singularities — 署名 Astra 6.3 的 66 页表示论研究草稿（10 定理、Type A counts 脚本，证明待独立审阅），CC0-1.0（补录）· 6.3
+- 118. Steady square-free words from lists of size 5 — Lean 4.36 形式化（46 模块/4,744 行）把 arXiv:2209.08507 的列表大小 7 改到 5；GPT-6.3 Astra high 发现 P=8 自动机与延迟计费证明并写 44 模块，Apache-2.0 · 6.3
+- 119. Domination game half-disproof — Lean 4 反证 arXiv:2010.14273 Conjecture 1.2（26 点不连通反例）；GPT-6.3 Astra high 发现 13 点分量、Guard 证明与 512 节点证书，Gemini 4 Neon 独立审计，Apache-2.0 · 6.3
+- 120. You are the boss: three games made by AI in 30 minutes — 同一题、每模型 100 agent × 30 分钟：Opus 5.6 / GPT-6.3 Astra / Gemini 4 Neon 各出一款 Boss 战网页游戏，含原始与清理版，MIT · 6.3
+- 121. Realistic 3D Benchmark — 8 套社区提示词/3D 技能在 M1 8GB 上用 GPT-6.3 Astra high 生成同一雨巷：评分、FPS、内存、token 与原始单文件 HTML，MIT · 6.3
+- 122. Windows AI Command Reliability Lab — Windows 执行可靠性研究：10,135 条 GPT-6.3 Astra 历史命令、16 次配对运行与 DeepSeek Flash 对照组，附复现脚本，MIT · 6.3
 
 ## 文件 · Files
 
-- `README.md` — English main entry: one-line value, project index (105 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
-- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 105 条、最新收录、五条上手路径、简报模板）
+- `README.md` — English main entry: one-line value, project index (120 entries, A–G), latest additions, five ways in, brief templates A–E, what gets in
+- `README.zh-CN.md` — 中文版：与 README.md 同一结构（项目索引 120 条、最新收录、五条上手路径、简报模板）
 - `README.en.md` — alias of README.md（旧英文链接，保留兼容）
 - `catalog/01-official.md` — 发布信息、能力边界、持续模式怎么开
-- `catalog/02-projects.md` — 全部分条目（105 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
+- `catalog/02-projects.md` — 全部分条目（120 条，A–G 七组，统一格式：要点 → EN → 来源 → 许可（能确认时写；2026-12-25 起新增条目要求有明确开源许可））
 - `catalog/03-briefs.md` — 5 个简报模板（A–E）+ 通用三条
 - `catalog/04-toolchain.md` — 工具链与基建
 - `catalog/05-cost.md` — 套餐、社区实测成本账
-- `sources.md` — 每条来源（S1–S150），含未采用的同类索引与核实说明
+- `sources.md` — 每条来源（S1–S167），含未采用的同类索引与核实说明
 - `NOTIFY.md` — 已通知作者表
 - 脚本：`scripts/find-candidates.py`（每日/每周候选扫描）、`scripts/check-counts.py`（计数一致性，CI）、`scripts/check-links.sh`（失效链接扫描）、`scripts/check-links.sh` 的每周 CI 在 `.github/workflows/link-check.yml`
 
